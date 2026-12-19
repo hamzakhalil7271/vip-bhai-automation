@@ -19,6 +19,9 @@ if [ -f "$MARKER" ]; then
   if [ -n "$V" ] && [ ! -f "$V" ]; then echo "earlier build file is gone: rebuilding"; rm -f "$MARKER"; fi
 fi
 python "$VIP" build --date "$DATE" --slot "$SLOT" || { echo "BUILD FAILED"; exit 1; }
+if [ "$MODE" = dryrun ]; then
+  python "$VIP_FAIDA_DIR/_pipeline/publishing/publish.py" --workspace "$VIP_WS" doctor | python -c "import json,sys;d=json.load(sys.stdin);[print('login', p, v.get('status'), v.get('reasons')) for p,v in (d.get('platforms') or d).items() if p in ('youtube','instagram','facebook')]"
+fi
 if [ "$MODE" = dryrun ]; then python "$VIP" publish --date "$DATE" --slot "$SLOT" --dry; exit $?; fi
 WAIT=$(( $(date -d "$DATE $HHMM" +%s) - $(date +%s) ))
 if [ "$WAIT" -gt 0 ]; then echo "waiting ${WAIT}s until $HHMM"; sleep "$WAIT"; fi
