@@ -1,0 +1,181 @@
+{
+ "id": "rs06",
+ "title": "VIP Bhai ne gift mein rose diya... kahan se laya? 😂",
+ "hook": "ROSE KAHAN SE?",
+ "question": "Us dost ko tag karo jo sabse kanjoos gift deta hai! 👇",
+ "tags": [
+  "Gift",
+  "Rose"
+ ],
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Yeh lo! Tumhare liye special laal gulaab!",
+   "ur": "یہ لو! تمہارے لیے اسپیشل لال گلاب!",
+   "pose": "offer",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool",
+   "sfx": [
+    "chime"
+   ],
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "rose"
+    },
+    {
+     "do": "give",
+     "item": "rose",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aww! Kitna pyaara! Kahan se liya?",
+   "ur": "آو! کتنا پیارا! کہاں سے لیا؟",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Mehngi dukaan se! VIP choice!",
+   "ur": "مہنگی دکان سے! وی آئی پی چوائس!",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "Is pe to Khala ke gamle ki mitti lagi hai!",
+   "ur": "اس پہ تو خالہ کے گملے کی مٹی لگی ہے!",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh... dukaan Khala ke ghar ke paas thi.",
+   "ur": "وہ... دکان خالہ کے گھر کے پاس تھی۔",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Chori ka gulaab? Khala aa rahi hain!",
+   "ur": "چوری کا گلاب؟ خالہ آ رہی ہیں!",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "wide",
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110
+  },
+  {
+   "who": "vip",
+   "say": "Bachao! Kehna gulaab khud chal ke aaya!",
+   "ur": "بچاؤ! کہنا گلاب خود چل کے آیا!",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "glasses": "up"
+  },
+  {
+   "gag": "chappal",
+   "text": "KHALA KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Gulaab free, chappal bonus!",
+   "ur": "ہاہاہا! گلاب فری، چپل بونس!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
+  }
+ ]
+}

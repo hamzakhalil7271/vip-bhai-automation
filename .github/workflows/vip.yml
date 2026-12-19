@@ -16,9 +16,14 @@ on:
         description: "morning (17:00) or evening (21:00); empty = by time of day"
         required: false
         default: ""
+      force_writer:
+        description: "test the AI story writer (skip the backlog)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: vip-bhai
@@ -68,11 +73,22 @@ jobs:
       - name: Run
         id: run
         if: steps.gate.outputs.go == 'true'
+        env:
+          VIP_FORCE_WRITER: ${{ github.event.inputs.force_writer == 'true' && '1' || '' }}
         run: bash cloud/run.sh "${{ github.event.inputs.mode || 'slot' }}" "${{ github.event.inputs.slot }}"
 
       - name: Save state back to the repo
         if: always() && steps.gate.outputs.go == 'true' && github.event.inputs.mode != 'dryrun'
         run: bash cloud/sync-back.sh
+
+      - name: Open an issue (GitHub emails you) if a scheduled run failed
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAIL="$(tail -n 25 /home/runner/vip-ws/_logs/vip-*.log 2>/dev/null | grep -viE 'token|secret|bearer' | tail -n 25)"
+          gh issue create -R "$GITHUB_REPOSITORY" --title "VIP Bhai run failed: $(TZ=Asia/Karachi date '+%F %H:%M') PKT" \
+            --body "$(printf 'The scheduled VIP Bhai run failed, so this slot was probably not posted.\n\nRun: %s/%s/actions/runs/%s\n\nLast log lines:\n```\n%s\n```\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" "$TAIL")"
 
       - name: Keep logs and the video (7 days)
         if: always() && steps.gate.outputs.go == 'true'

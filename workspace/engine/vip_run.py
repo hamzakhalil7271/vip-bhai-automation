@@ -146,13 +146,24 @@ def write_episode(used_titles):
 # ---------------- episode selection ----------------
 def next_episode():
     used = rj(STATE / 'used.json', {'ids': [], 'titles': []})
-    for p in sorted((ENGINE / 'backlog').glob('ep*.json')):
-        ep = rj(p)
-        if ep and ep['id'] not in used['ids'] and ep['title'] not in used['titles']:
-            return sanitize(ep)
-    ep = write_episode(used['titles'])
-    ep['id'] = f"ai{now():%Y%m%d%H%M}"
-    return ep
+    def unused(folder):
+        for p in sorted((ENGINE / folder).glob('*.json')):
+            ep = rj(p)
+            if ep and ep.get('id') and ep['id'] not in used['ids'] and ep.get('title') not in used['titles']:
+                return sanitize(ep)
+        return None
+    if not os.environ.get('VIP_FORCE_WRITER'):
+        ep = unused('backlog')
+        if ep: return ep
+    try:
+        ep = write_episode(used['titles'])
+        ep['id'] = f"ai{now():%Y%m%d%H%M}"
+        return ep
+    except Exception as e:
+        log(f'AI writer failed ({e}); using a reserve episode')
+        ep = unused('reserve')
+        if ep: return ep
+        raise RuntimeError('AI writer failed and no unused reserve episode is left')
 
 def mark_used(ep):
     used = rj(STATE / 'used.json', {'ids': [], 'titles': []})

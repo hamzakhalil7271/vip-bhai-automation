@@ -1,0 +1,170 @@
+{
+ "id": "rs02",
+ "title": "VIP Bhai ne khana banaya... phir kitchen ka haal? 😂",
+ "hook": "MASTER CHEF?",
+ "question": "Ghar mein sabse bura khana kaun banata hai? Tag karo! 👇",
+ "tags": [
+  "Khana",
+  "Desi"
+ ],
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Aaj main biryani banaunga! Master chef style!",
+   "ur": "آج میں بریانی بناؤں گا! ماسٹر شیف اسٹائل!",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "chime"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Tumhe to chai bhi nahi banani aati!",
+   "ur": "تمہیں تو چائے بھی نہیں بنانی آتی!",
+   "pose": "cross",
+   "eyes": "sus",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Maine YouTube pe poori video dekhi hai, madam!",
+   "ur": "میں نے یوٹیوب پہ پوری ویڈیو دیکھی ہے، میڈم!",
+   "pose": "point",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "To biryani kahan hai? Aur yeh dhuan kaisa?",
+   "ur": "تو بریانی کہاں ہے؟ اور یہ دھواں کیسا؟",
+   "pose": "think",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Video aadhi dekhi thi... chawal jal gaye.",
+   "ur": "ویڈیو آدھی دیکھی تھی... چاول جل گئے۔",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Ammi ki nayi degchi bhi jala di?",
+   "ur": "امی کی نئی دیگچی بھی جلا دی؟",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110
+  },
+  {
+   "who": "vip",
+   "say": "Shhh! Kehna degchi khud hi kaali thi!",
+   "ur": "شش! کہنا دیگچی خود ہی کالی تھی!",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "glasses": "up"
+  },
+  {
+   "gag": "chappal",
+   "text": "AMMI KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Master chef nahi, disaster chef!",
+   "ur": "ہاہاہا! ماسٹر شیف نہیں، ڈیزاسٹر شیف!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
+  }
+ ]
+}

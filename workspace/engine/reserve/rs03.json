@@ -1,0 +1,165 @@
+{
+ "id": "rs03",
+ "title": "VIP Bhai ka online order... parcel khula to? 😂",
+ "hook": "ORDER YA DHOKA?",
+ "question": "Aap ka sabse bura online order kya tha? 👇",
+ "tags": [
+  "OnlineShopping",
+  "Order"
+ ],
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Maine online branded joote mangwaye hain!",
+   "ur": "میں نے آن لائن برانڈڈ جوتے منگوائے ہیں!",
+   "pose": "hold_up",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool",
+   "sfx": [
+    "pop"
+   ],
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "box"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Waah! Kitne ke mile?",
+   "ur": "واہ! کتنے کے ملے؟",
+   "pose": "cheeks",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Sirf paanch sau! VIP deal hai!",
+   "ur": "صرف پانچ سو! وی آئی پی ڈیل ہے!",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "Paanch sau mein branded? Kholo zara!",
+   "ur": "پانچ سو میں برانڈڈ؟ کھولو ذرا!",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "shake_box",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Yeh... yeh to ek hi joota hai!",
+   "ur": "یہ... یہ تو ایک ہی جوتا ہے!",
+   "pose": "shake_box",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "shakebox",
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Aur woh bhi ulta pair ka!",
+   "ur": "اور وہ بھی الٹے پیر کا!",
+   "pose": "point",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Koi baat nahi! VIP log ek pair mein chalte hain!",
+   "ur": "کوئی بات نہیں! وی آئی پی لوگ ایک پیر میں چلتے ہیں!",
+   "pose": "scratch",
+   "eyes": "normal",
+   "expr": "nervous",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Branded nahi, bandar deal!",
+   "ur": "ہاہاہا! برانڈڈ نہیں، بندر ڈیل!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
+  }
+ ]
+}

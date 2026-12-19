@@ -1,0 +1,163 @@
+{
+ "id": "rs04",
+ "title": "VIP Bhai cricket mein hero... phir pehli ball? 😂",
+ "hook": "SIXER YA OUT?",
+ "question": "Gali cricket mein aap kis number pe khelte ho? 👇",
+ "tags": [
+  "Cricket",
+  "GaliCricket"
+ ],
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Aaj ke match mein main chhakke maarunga!",
+   "ur": "آج کے میچ میں میں چھکے ماروں گا!",
+   "pose": "arms_up",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Pichhli dafa to zero pe out hue the!",
+   "ur": "پچھلی دفعہ تو زیرو پہ آؤٹ ہوئے تھے!",
+   "pose": "cross",
+   "eyes": "sus",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh practice thi! Aaj asli VIP batting!",
+   "ur": "وہ پریکٹس تھی! آج اصلی وی آئی پی بیٹنگ!",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "Achha? To score kya hua?",
+   "ur": "اچھا؟ تو اسکور کیا ہوا؟",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Pehli ball pe... padosi ka sheesha toot gaya.",
+   "ur": "پہلی بال پہ... پڑوسی کا شیشہ ٹوٹ گیا۔",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "thud",
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Aur ball kahan hai?",
+   "ur": "اور بال کہاں ہے؟",
+   "pose": "hands_hips",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Padosi ke paas... aur woh Abbu ko bula rahe hain!",
+   "ur": "پڑوسی کے پاس... اور وہ ابو کو بلا رہے ہیں!",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "glasses": "up"
+  },
+  {
+   "gag": "chappal",
+   "text": "ABBU AA GAYE!"
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Chhakka nahi, chappal ka chhakka!",
+   "ur": "ہاہاہا! چھکا نہیں، چپل کا چھکا!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
+  }
+ ]
+}
