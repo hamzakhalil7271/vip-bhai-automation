@@ -28,3 +28,7 @@ print('config ok')
 PYEOF
 echo "opencode: $(command -v opencode || echo missing)"
 python "$GITHUB_WORKSPACE/cloud/bootstrap.py" || { [ "${VIP_MODE:-slot}" = dryrun ] && echo "no logins: ok for a dry-run"; }
+# the npm opencode CLI has no --archived flag (the laptop's desktop CLI does): drop it on this runner only
+sed -i 's/"run", "-m", model, "--archived", /"run", "-m", model, /' "$VIP_FAIDA_DIR/_pipeline/authoring/mfm_authoring/provider.py"
+grep -c -- '--archived' "$VIP_FAIDA_DIR/_pipeline/authoring/mfm_authoring/provider.py" || true
+opencode run --help 2>&1 | grep -E -- '--(format|title|model)' | head -5 || true
