@@ -1,0 +1,194 @@
+{
+ "id": "ep006",
+ "title": "VIP Bhai ke paas 5000... paise kahan se aaye? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Dekho! Aaj mere paas poore paanch hazaar hain!",
+   "ur": "دیکھو! آج میرے پاس پورے پانچ ہزار ہیں!",
+   "pose": "hold_up",
+   "expr": "smug",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "money"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "listener": {
+    "pose": "idle"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Waah! To aaj pizza tumhari taraf se!",
+   "ur": "واہ! تو آج پیزا تمہاری طرف سے!",
+   "pose": "cheeks",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Bilkul! VIP kabhi peeche nahi hatta.",
+   "ur": "بالکل! وی آئی پی کبھی پیچھے نہیں ہٹتا۔",
+   "pose": "glasses",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "happy"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Ruko... yeh paise aaye kahan se?",
+   "ur": "رکو... یہ پیسے آئے کہاں سے؟",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Woh... Abbu ke batwe se udhaar liye hain.",
+   "ur": "وہ... ابو کے بٹوے سے ادھار لیے ہیں۔",
+   "pose": "scratch",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "sfx": [
+    "trombone"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Chori ko udhaar kehte ho?",
+   "ur": "چوری کو ادھار کہتے ہو؟",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "cam": "wide",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "lean": -8
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Shhh! Abbu ko pata chala to meri khair nahi!",
+   "ur": "شش! ابو کو پتا چلا تو میری خیر نہیں!",
+   "pose": "hands_up",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "sweat",
+    "tremble"
+   ],
+   "dx": -40,
+   "lean": -10,
+   "voice": "panic",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "ABBU NE SUN LIYA!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ],
+   "cam": "wide",
+   "listener": {}
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Pizza cancel, chappal confirm!",
+   "ur": "ہاہاہا! پیزا کینسل، چپل کنفرم!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "voice": "laugh",
+   "pad": 0.6
+  }
+ ],
+ "hook": "5000 KAHAN SE?",
+ "question": "Abbu ki chappal se kabhi bache ho? Comment karo! 👇",
+ "tags": [
+  "Paise",
+  "Abbu"
+ ]
+}

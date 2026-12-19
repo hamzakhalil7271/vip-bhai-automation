@@ -1,0 +1,13 @@
+{
+ "schema": "mfm-brand-v1",
+ "name": "VIP Bhai",
+ "youtube_handle": "",
+ "hashtags": [
+  "#VIPBhai",
+  "#Comedy",
+  "#FunnyUrdu"
+ ],
+ "title_suffix": " | VIP Bhai",
+ "add_title_suffix_when_fits": false,
+ "description_footer": "VIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!"
+}

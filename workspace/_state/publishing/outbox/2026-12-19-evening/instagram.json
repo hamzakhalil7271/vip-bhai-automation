@@ -1,0 +1,29 @@
+{
+  "schema": "mfm-publish-payload-v1",
+  "created": "2026-12-19T21:03:27+05:00",
+  "mode": "dry_run",
+  "platform": "instagram",
+  "payload": {
+    "slug": "vip-bhai-ka-naya-iphone",
+    "title": "VIP Bhai ka Naya iPhone",
+    "caption": "VIP Bhai ka Naya iPhone 😂\n\nVIP Bhai ki ek aur kahani! Aap ko kaisi lagi? Comment mein batayein aur dosto ko tag karein.\n\nRoz nayi funny kahani: dopahar 1 baje aur raat 9 baje.\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu",
+    "hashtags": "#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu",
+    "tags": [
+      "VIPBhai",
+      "Comedy",
+      "FunnyUrdu",
+      "Funny",
+      "Urdu"
+    ],
+    "video_path": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-19-2100-vip-bhai-ka-naya-iphone\\vip-bhai-ka-naya-iphone.mp4",
+    "cover_path": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-19-2100-vip-bhai-ka-naya-iphone\\vip-bhai-ka-naya-iphone-cover.jpg",
+    "sha256": "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802",
+    "duration": 31.65,
+    "public_video_url": "",
+    "brand": "VIP Bhai",
+    "platform": "instagram",
+    "description": "VIP Bhai ka Naya iPhone 😂\n\nVIP Bhai ki ek aur kahani! Aap ko kaisi lagi? Comment mein batayein aur dosto ko tag karein.\n\nRoz nayi funny kahani: dopahar 1 baje aur raat 9 baje.\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu",
+    "upload_mode": "resumable"
+  },
+  "note": "dry-run only: no network call, no upload, no post id"
+}

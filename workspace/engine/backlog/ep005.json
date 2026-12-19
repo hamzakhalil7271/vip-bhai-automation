@@ -1,0 +1,216 @@
+{
+ "id": "ep005",
+ "title": "Birthday gift khola to andar... aadha burger 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "girl",
+   "say": "Aaj meri birthday hai! Mera gift kahan hai?",
+   "ur": "آج میری سالگرہ ہے! میرا گفٹ کہاں ہے؟",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Yeh lo! Bohat mehnga gift hai, sambhal ke kholna.",
+   "ur": "یہ لو! بہت مہنگا گفٹ ہے، سنبھال کے کھولنا۔",
+   "pose": "offer",
+   "expr": "smug",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "gift"
+    },
+    {
+     "do": "give",
+     "item": "gift",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    "pop",
+    [
+     "whoosh",
+     0.7
+    ]
+   ],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Waah! Kya hai is mein? Diamond ring?",
+   "ur": "واہ! کیا ہے اس میں؟ ڈائمنڈ رنگ؟",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Yeh to aadha khaya hua burger hai!",
+   "ur": "یہ تو آدھا کھایا ہوا برگر ہے!",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "events": [
+    {
+     "do": "reveal",
+     "from": "girl",
+     "to": "girl",
+     "item": "burger",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    "chime",
+    "boing"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Raste mein bhook lag gayi thi... aadha tumhara hai na!",
+   "ur": "راستے میں بھوک لگ گئی تھی... آدھا تمہارا ہے نا!",
+   "pose": "scratch",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "sfx": [
+    "trombone"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold_up",
+    "eyes": "angry",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Birthday pe jhoota burger? Sharam karo!",
+   "ur": "سالگرہ پہ جھوٹا برگر؟ شرم کرو!",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Pyaar baantne se barhta hai! Burger bhi!",
+   "ur": "پیار بانٹنے سے بڑھتا ہے! برگر بھی!",
+   "pose": "shrug",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ],
+   "cam": "wide",
+   "listener": {}
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Kanjoos VIP!",
+   "ur": "ہاہاہا! کنجوس وی آئی پی!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "voice": "laugh",
+   "pad": 0.6
+  }
+ ],
+ "hook": "MEHNGA GIFT?",
+ "question": "Aap ke kanjoos dost ko tag karo jo aisa gift deta! 👇",
+ "tags": [
+  "Birthday",
+  "Gift"
+ ]
+}

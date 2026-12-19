@@ -1,0 +1,274 @@
+{
+ "id": "ep001",
+ "title": "VIP Bhai ne iPhone dikhaya... dabbe mein kya nikla? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "line": 0,
+   "say": "Suno! Maine aaj naya iPhone 16 Pro Max liya hai!",
+   "pose": "hold_up",
+   "expr": "smug",
+   "glasses": "on",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "box"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool",
+   "ur": "سنو! میں نے آج نیا آئی فون سکسٹین پرو میکس لیا ہے۔"
+  },
+  {
+   "who": "girl",
+   "line": 1,
+   "say": "Sach mein? Dikhao zara!",
+   "pose": "cheeks",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   },
+   "ur": "سچ میں؟ دکھاؤ ذرا!"
+  },
+  {
+   "who": "vip",
+   "line": 2,
+   "say": "Yeh dekho! Asli Apple ka dabba!",
+   "pose": "offer",
+   "expr": "grin",
+   "cam": "wide",
+   "events": [
+    {
+     "do": "give",
+     "item": "box",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "ur": "یہ دیکھو! اصلی ایپل کا ڈبہ!"
+  },
+  {
+   "who": "girl",
+   "line": 3,
+   "say": "Dabba to bohat halka lag raha hai...",
+   "pose": "shake_box",
+   "eyes": "sus",
+   "expr": "frown",
+   "fx": [
+    "shakebox"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "ur": "ڈبہ تو بہت ہلکا لگ رہا ہے۔"
+  },
+  {
+   "who": "vip",
+   "line": 4,
+   "say": "Premium cheezein halki hoti hain, madam.",
+   "pose": "glasses",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "voice": "cool",
+   "ur": "پریمیم چیزیں ہلکی ہوتی ہیں، میڈم۔"
+  },
+  {
+   "who": "girl",
+   "line": 5,
+   "say": "Is mein to sirf COVER hai!",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "events": [
+    {
+     "do": "reveal",
+     "from": "girl",
+     "to": "girl",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    "chime",
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "voice": "shout",
+   "ur": "اس میں تو صرف کور ہے!"
+  },
+  {
+   "who": "vip",
+   "line": 6,
+   "say": "Haan... phone agle mahine ki tankhwah se aayega.",
+   "pose": "scratch",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold_up",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "voice": "panic",
+   "ur": "ہاں، فون اگلے مہینے کی تنخواہ سے آئے گا۔"
+  },
+  {
+   "who": "girl",
+   "line": 7,
+   "say": "Waah! Yani cover ki qist bhi abhi baqi hai?",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "cam": "wide",
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "lean": -8
+   },
+   "voice": "shout",
+   "ur": "واہ! یعنی کور کی قسط بھی ابھی باقی ہے؟"
+  },
+  {
+   "who": "vip",
+   "line": 8,
+   "say": "Aahista bolo! Ammi ko mat batana!",
+   "pose": "hands_up",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "sweat",
+    "tremble"
+   ],
+   "dx": -40,
+   "lean": -10,
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   },
+   "voice": "panic",
+   "ur": "آہستہ بولو! امی کو مت بتانا!"
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ],
+   "cam": "wide",
+   "who": "girl",
+   "listener": {},
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open"
+  },
+  {
+   "who": "girl",
+   "line": 9,
+   "say": "Hahaha! VIP Bhai... cover wale!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "pad": 0.6,
+   "voice": "laugh",
+   "ur": "ہاہاہا! وی آئی پی بھائی، کور والے!"
+  }
+ ],
+ "hook": "IPHONE YA DHOKA?",
+ "question": "Aap ke dost mein bhi aisa show-off VIP Bhai hai? Tag karo! 👇",
+ "tags": [
+  "iPhone",
+  "Mobile"
+ ]
+}

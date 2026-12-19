@@ -1,0 +1,217 @@
+{
+ "id": "ep002",
+ "title": "VIP Bhai topper bana... phir result dekha 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Result aa gaya! Main to topper hoon, obviously.",
+   "ur": "رزلٹ آ گیا! میں تو ٹاپر ہوں، ظاہر ہے۔",
+   "pose": "hold_up",
+   "expr": "smug",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "paper"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Achha? Zara number to dikhao.",
+   "ur": "اچھا؟ ذرا نمبر تو دکھاؤ۔",
+   "pose": "hands_hips",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Number ka kya karna, feeling dekho!",
+   "ur": "نمبر کا کیا کرنا، فیلنگ دیکھو!",
+   "pose": "offer",
+   "expr": "grin",
+   "events": [
+    {
+     "do": "give",
+     "item": "paper",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ],
+   "listener": {
+    "pose": "offer",
+    "eyes": "sus"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Yeh to laal gola hai! ZERO!",
+   "ur": "یہ تو لال گولا ہے! زیرو!",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "chime",
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Woh... teacher ne pyaar se gola banaya hai.",
+   "ur": "وہ... ٹیچر نے پیار سے گولا بنایا ہے۔",
+   "pose": "scratch",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "cam": "speaker",
+   "voice": "panic",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hold_up",
+    "eyes": "angry",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Pyaar se? Abbu ko dikhaun?",
+   "ur": "پیار سے؟ ابو کو دکھاؤں؟",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "voice": "shout",
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "lean": -8
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Nahi nahi! Abbu ko nahi! Unki chappal bohat tez hai!",
+   "ur": "نہیں نہیں! ابو کو نہیں! ان کی چپل بہت تیز ہے!",
+   "pose": "hands_up",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "sweat",
+    "tremble"
+   ],
+   "dx": -40,
+   "lean": -10,
+   "cam": "speaker",
+   "voice": "panic",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "ABBU AA GAYE!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ],
+   "cam": "wide",
+   "listener": {}
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Topper sahab, zero wale!",
+   "ur": "ہاہاہا! ٹاپر صاحب، زیرو والے!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "voice": "laugh",
+   "pad": 0.6
+  }
+ ],
+ "hook": "TOPPER YA ZERO?",
+ "question": "Result wale din aap ne kya bahana banaya tha? Comment karo! 👇",
+ "tags": [
+  "Result",
+  "Exam"
+ ]
+}

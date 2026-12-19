@@ -1,0 +1,191 @@
+{
+ "id": "ep003",
+ "title": "VIP Bhai ka phone 100% charge... phir bijli gayi 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Mera phone sau percent charge hai! Bijli jaye ya rahe!",
+   "ur": "میرا فون سو فیصد چارج ہے! بجلی جائے یا رہے!",
+   "pose": "hold_up",
+   "expr": "smug",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "listener": {
+    "pose": "idle"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Itna ghamand? Load shedding ka time ho gaya hai.",
+   "ur": "اتنا گھمنڈ؟ لوڈ شیڈنگ کا ٹائم ہو گیا ہے۔",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "VIP log load shedding se nahi darte, madam.",
+   "ur": "وی آئی پی لوگ لوڈ شیڈنگ سے نہیں ڈرتے، میڈم۔",
+   "pose": "glasses",
+   "expr": "smug",
+   "cam": "speaker",
+   "voice": "cool",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "sus"
+   }
+  },
+  {
+   "gag": "lightsout",
+   "dur": 2.2,
+   "text": "BIJLI GAYI!",
+   "who": "girl",
+   "pose": "idle",
+   "eyes": "wide",
+   "expr": "open",
+   "sfx": [
+    [
+     "thud",
+     0.12
+    ],
+    [
+     "trombone",
+     0.4
+    ]
+   ],
+   "cam": "wide",
+   "listener": {
+    "eyes": "wide"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Ammi! Andhera! Torch kahan hai?",
+   "ur": "امی! اندھیرا! ٹارچ کہاں ہے؟",
+   "pose": "hands_up",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "tremble",
+    "sweat"
+   ],
+   "cam": "speaker",
+   "voice": "panic",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "sus"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Phone ki torch jala lo, VIP sahab.",
+   "ur": "فون کی ٹارچ جلا لو، وی آئی پی صاحب۔",
+   "pose": "hands_hips",
+   "eyes": "sus",
+   "expr": "smile",
+   "cam": "speaker",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Woh... phone mein to battery ek percent hai.",
+   "ur": "وہ... فون میں تو بیٹری ایک فیصد ہے۔",
+   "pose": "scratch",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "sfx": [
+    "trombone"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Abhi to sau percent bata rahe the!",
+   "ur": "ابھی تو سو فیصد بتا رہے تھے!",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -100,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ]
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Woh sau percent... confidence tha!",
+   "ur": "وہ سو فیصد... کانفیڈنس تھا!",
+   "pose": "shrug",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Confidence full, battery zero!",
+   "ur": "ہاہاہا! کانفیڈنس فل، بیٹری زیرو!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "voice": "laugh",
+   "pad": 0.6
+  }
+ ],
+ "hook": "BIJLI GAYI TO?",
+ "question": "Load shedding mein aap ka phone kitne percent pe hota hai? 👇",
+ "tags": [
+  "LoadShedding",
+  "Bijli"
+ ]
+}

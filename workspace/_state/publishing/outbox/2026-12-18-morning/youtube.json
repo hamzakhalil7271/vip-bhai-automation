@@ -1,0 +1,32 @@
+{
+  "schema": "mfm-publish-payload-v1",
+  "created": "2026-12-19T21:31:55+05:00",
+  "mode": "dry_run",
+  "platform": "youtube",
+  "payload": {
+    "slug": "vip-bhai-topper-bana-phir-result-dekha",
+    "title": "VIP Bhai topper bana... phir result dekha 😂",
+    "caption": "VIP Bhai topper bana... phir result dekha 😂\n\nResult wale din aap ne kya bahana banaya tha? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nRoz nayi funny kahani: shaam 5 baje aur raat 9 baje.\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!",
+    "hashtags": "#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Result #Exam #Shorts",
+    "tags": [
+      "VIPBhai",
+      "Comedy",
+      "FunnyUrdu",
+      "Funny",
+      "Urdu",
+      "Pakistan",
+      "Result",
+      "Exam",
+      "Shorts"
+    ],
+    "video_path": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-18-1700-vip-bhai-topper-bana-phir-result-dekha\\vip-bhai-topper-bana-phir-result-dekha.mp4",
+    "cover_path": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-18-1700-vip-bhai-topper-bana-phir-result-dekha\\vip-bhai-topper-bana-phir-result-dekha-cover.jpg",
+    "sha256": "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c",
+    "duration": 28.62,
+    "public_video_url": "",
+    "brand": "VIP Bhai",
+    "platform": "youtube",
+    "description": "VIP Bhai topper bana... phir result dekha 😂\n\nResult wale din aap ne kya bahana banaya tha? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nRoz nayi funny kahani: shaam 5 baje aur raat 9 baje.\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Result #Exam #Shorts"
+  },
+  "note": "dry-run only: no network call, no upload, no post id"
+}

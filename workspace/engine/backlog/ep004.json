@@ -1,0 +1,202 @@
+{
+ "id": "ep004",
+ "title": "Mohalle ki mashhoor chai... ek ghoont aur THOO! 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Meri banayi hui chai poore mohalle mein mashhoor hai!",
+   "ur": "میری بنائی ہوئی چائے پورے محلے میں مشہور ہے!",
+   "pose": "hold_up",
+   "expr": "smug",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "chai"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "listener": {
+    "pose": "idle"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Waah! Ek ghoont mujhe bhi do!",
+   "ur": "واہ! ایک گھونٹ مجھے بھی دو!",
+   "pose": "cheeks",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Lo! VIP special chai.",
+   "ur": "لو! وی آئی پی اسپیشل چائے۔",
+   "pose": "offer",
+   "expr": "grin",
+   "events": [
+    {
+     "do": "give",
+     "item": "chai",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Thoo! Is mein cheeni ki jagah namak hai!",
+   "ur": "تھو! اس میں چینی کی جگہ نمک ہے!",
+   "pose": "hold",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Namak? Woh dabba to cheeni ka tha!",
+   "ur": "نمک؟ وہ ڈبہ تو چینی کا تھا!",
+   "pose": "scratch",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "sfx": [
+    "trombone"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold",
+    "eyes": "angry",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Isi liye poora mohalla tum se door bhagta hai!",
+   "ur": "اسی لیے پورا محلہ تم سے دور بھاگتا ہے!",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Mashhoor to hoon na! Badnaam hi sahi!",
+   "ur": "مشہور تو ہوں نا! بدنام ہی سہی!",
+   "pose": "shrug",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ],
+   "cam": "wide",
+   "listener": {}
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! VIP Bhai, namak wali chai!",
+   "ur": "ہاہاہا! وی آئی پی بھائی، نمک والی چائے!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "voice": "laugh",
+   "pad": 0.6
+  }
+ ],
+ "hook": "MASHHOOR CHAI!",
+ "question": "Ghar mein sabse buri chai kaun banata hai? Tag karo! 👇",
+ "tags": [
+  "Chai",
+  "Desi"
+ ]
+}

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# VIP Bhai - one cloud run.
+#   dryrun : build the slot's video, publisher dry-run (nothing posts, no state saved)
+#   slot   : build, wait for the slot time, publish (live only if all live gates are on)
+set -uo pipefail
+MODE="${1:-slot}"; SLOT="${2:-}"
+VIP="$VIP_WS/engine/vip_run.py"
+if [ -f "$VIP_WS/_state/PAUSED" ]; then echo "PAUSED file present: nothing to do"; exit 0; fi
+if [ -z "$SLOT" ]; then if [ "$(date +%H)" -lt 19 ]; then SLOT=morning; else SLOT=evening; fi; fi
+DATE="$(date +%F)"; HHMM=$([ "$SLOT" = morning ] && echo 17:00 || echo 21:00)
+echo "run: mode=$MODE $DATE $SLOT ($HHMM PKT)"
+MARKER="$VIP_WS/_state/runs/$DATE-$SLOT.json"
+state() { python -c "import json,sys;d=json.load(open(sys.argv[1],encoding='utf-8'));print(d.get('state',''), 'dryok' if d.get('dry_run_ok') else '')" "$MARKER" 2>/dev/null; }
+if [ -f "$MARKER" ]; then
+  S="$(state)"
+  case "$S" in published*|skipped*) echo "slot already ${S%% *}: nothing to do"; exit 0;; esac
+  # a fresh runner has no video files: forget an earlier build whose file is gone
+  V="$(python -c "import json,sys;print((json.load(open(sys.argv[1],encoding='utf-8')).get('video') or {}).get('path',''))" "$MARKER")"
+  if [ -n "$V" ] && [ ! -f "$V" ]; then echo "earlier build file is gone: rebuilding"; rm -f "$MARKER"; fi
+fi
+python "$VIP" build --date "$DATE" --slot "$SLOT" || { echo "BUILD FAILED"; exit 1; }
+if [ "$MODE" = dryrun ]; then python "$VIP" publish --date "$DATE" --slot "$SLOT" --dry; exit $?; fi
+WAIT=$(( $(date -d "$DATE $HHMM" +%s) - $(date +%s) ))
+if [ "$WAIT" -gt 0 ]; then echo "waiting ${WAIT}s until $HHMM"; sleep "$WAIT"; fi
+for i in 1 2 3; do
+  python "$VIP" publish --date "$DATE" --slot "$SLOT"
+  S="$(state)"
+  case "$S" in published*|*dryok*) echo "publish done ($S)"; exit 0;; esac
+  echo "publish attempt $i did not finish; retrying"; sleep $((60 * i))
+done
+exit 1

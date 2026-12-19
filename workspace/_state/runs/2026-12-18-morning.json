@@ -1,0 +1,16 @@
+{
+ "state": "skipped",
+ "slug": "vip-bhai-topper-bana-phir-result-dekha",
+ "output_dir": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-18-1700-vip-bhai-topper-bana-phir-result-dekha",
+ "title": "VIP Bhai topper bana... phir result dekha 😂",
+ "episode_id": "ep002",
+ "built": "2026-12-19T19:59:13.319199",
+ "video": {
+  "path": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-18-1700-vip-bhai-topper-bana-phir-result-dekha\\vip-bhai-topper-bana-phir-result-dekha.mp4",
+  "sha256": "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c",
+  "duration": 28.62,
+  "bytes": 15251541
+ },
+ "dry_run_ok": "2026-12-19T21:31:55.324759",
+ "skip_reason": "pre-live test/old style; never post"
+}

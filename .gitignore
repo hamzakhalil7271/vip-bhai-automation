@@ -1,0 +1,11 @@
+# never commit logins or runner output
+**/tokens/
+**/oauth-pending/
+**/locks/
+**/__pycache__/
+*.mp4
+*.wav
+*.mp3
+*.bak*
+_logs/
+videos/

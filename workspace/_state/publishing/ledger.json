@@ -1,0 +1,83 @@
+{
+  "schema": "mfm-publish-ledger-v2",
+  "entries": {
+    "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802|youtube": {
+      "status": "dry_run",
+      "platform": "youtube",
+      "date": "2026-12-19",
+      "slot": "evening",
+      "sha256": "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802",
+      "slug": "vip-bhai-ka-naya-iphone",
+      "payload_path": "D:\\Documents\\Stickman Comedy\\_state\\publishing\\outbox\\2026-12-19-evening\\youtube.json",
+      "attempts": 0,
+      "updated": "2026-12-19T21:03:27+05:00",
+      "post_id": "",
+      "url": ""
+    },
+    "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802|instagram": {
+      "status": "dry_run",
+      "platform": "instagram",
+      "date": "2026-12-19",
+      "slot": "evening",
+      "sha256": "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802",
+      "slug": "vip-bhai-ka-naya-iphone",
+      "payload_path": "D:\\Documents\\Stickman Comedy\\_state\\publishing\\outbox\\2026-12-19-evening\\instagram.json",
+      "attempts": 0,
+      "updated": "2026-12-19T21:03:27+05:00",
+      "post_id": "",
+      "url": ""
+    },
+    "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802|facebook": {
+      "status": "dry_run",
+      "platform": "facebook",
+      "date": "2026-12-19",
+      "slot": "evening",
+      "sha256": "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802",
+      "slug": "vip-bhai-ka-naya-iphone",
+      "payload_path": "D:\\Documents\\Stickman Comedy\\_state\\publishing\\outbox\\2026-12-19-evening\\facebook.json",
+      "attempts": 0,
+      "updated": "2026-12-19T21:03:27+05:00",
+      "post_id": "",
+      "url": ""
+    },
+    "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c|youtube": {
+      "status": "dry_run",
+      "platform": "youtube",
+      "date": "2026-12-18",
+      "slot": "morning",
+      "sha256": "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c",
+      "slug": "vip-bhai-topper-bana-phir-result-dekha",
+      "payload_path": "D:\\Documents\\Stickman Comedy\\_state\\publishing\\outbox\\2026-12-18-morning\\youtube.json",
+      "attempts": 0,
+      "updated": "2026-12-19T21:31:55+05:00",
+      "post_id": "",
+      "url": ""
+    },
+    "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c|instagram": {
+      "status": "dry_run",
+      "platform": "instagram",
+      "date": "2026-12-18",
+      "slot": "morning",
+      "sha256": "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c",
+      "slug": "vip-bhai-topper-bana-phir-result-dekha",
+      "payload_path": "D:\\Documents\\Stickman Comedy\\_state\\publishing\\outbox\\2026-12-18-morning\\instagram.json",
+      "attempts": 0,
+      "updated": "2026-12-19T21:31:55+05:00",
+      "post_id": "",
+      "url": ""
+    },
+    "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c|facebook": {
+      "status": "dry_run",
+      "platform": "facebook",
+      "date": "2026-12-18",
+      "slot": "morning",
+      "sha256": "f3204cb373541245fd72dc359b66b6bc6e748e631cf55e6b4acf6184df29a10c",
+      "slug": "vip-bhai-topper-bana-phir-result-dekha",
+      "payload_path": "D:\\Documents\\Stickman Comedy\\_state\\publishing\\outbox\\2026-12-18-morning\\facebook.json",
+      "attempts": 0,
+      "updated": "2026-12-19T21:31:55+05:00",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}

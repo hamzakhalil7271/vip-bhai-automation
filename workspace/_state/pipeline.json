@@ -1,0 +1,28 @@
+{
+ "schema": "vip-bhai-pipeline-v1",
+ "brand": "VIP Bhai",
+ "timezone": "Asia/Karachi",
+ "slots": {
+  "morning": "17:00",
+  "evening": "21:00"
+ },
+ "dry_run": false,
+ "runtime": {
+  "python": "set-by-cloud-prepare",
+  "render_python": "D:\\Documents\\Stickman Comedy\\.venv\\Scripts\\python.exe",
+  "ffmpeg_dir": "D:\\ffmpeg\\ffmpeg-9.0.2-full_build\\bin"
+ },
+ "publish": {
+  "platforms": [
+   "youtube",
+   "instagram",
+   "facebook"
+  ],
+  "dry_run": false,
+  "max_per_day": 2
+ },
+ "publishing": {
+  "live": true
+ },
+ "note": "Live posting needs publishing.live=true, publish.dry_run=false here AND live=true, dry_run=false in publishing.json."
+}

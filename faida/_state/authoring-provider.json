@@ -1,0 +1,19 @@
+{
+    "schema":  "mfm-authoring-provider-v1",
+    "enabled":  true,
+    "mode":  "opencode-cli",
+    "model":  "opencode/deepseek-v4.1-flash-free",
+    "binary":  "",
+    "argv_prefix":  [
+
+                    ],
+    "max_attempts":  3,
+    "attempt_timeout_seconds":  240,
+    "base_backoff_seconds":  2,
+    "require_two_sources":  true,
+    "edge_voice":  "ur-PK-AsadNeural",
+    "speed":  1.12,
+    "quarantine_dir":  "_state/authoring/quarantine",
+    "work_dir":  "_state/authoring/provider-work",
+    "notes":  "Uses an already-authenticated OpenCode CLI. No key is stored here. Keep enabled=false until a dry provider test has passed."
+}

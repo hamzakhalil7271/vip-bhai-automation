@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "live": true,
+  "dry_run": false,
+  "require_confirm": true,
+  "ledger": "_state\\publishing\\ledger.json",
+  "outbox": "_state\\publishing\\outbox",
+  "tokens": "_state\\publishing\\tokens",
+  "lock": "_state\\locks\\publishing.lock",
+  "max_attempts": 3,
+  "backoff_seconds": [
+    15,
+    60,
+    300
+  ],
+  "token_refresh_skew_seconds": 300,
+  "platforms": {
+    "youtube": {
+      "enabled": true,
+      "api": "YouTube Data API v3",
+      "upload_endpoint": "https://www.googleapis.com/upload/youtube/v3/videos",
+      "verify_endpoint": "https://www.googleapis.com/youtube/v3/videos",
+      "scopes": [
+        "https://www.googleapis.com/auth/youtube.upload",
+        "https://www.googleapis.com/auth/youtube.readonly"
+      ],
+      "privacy_status": "public",
+      "category_id": "23",
+      "max_title_chars": 100,
+      "max_description_chars": 5000,
+      "search_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "chunk_size_bytes": 8388608,
+      "refresh_token_max_days": 7,
+      "refresh_token_note": "Google OAuth app is in Testing: refresh token dies 7 days after login. Set to 0 once the app is In production."
+    },
+    "instagram": {
+      "enabled": true,
+      "api": "Instagram Graph API v21.0",
+      "graph_base": "https://graph.facebook.com/v21.0",
+      "scopes": [
+        "instagram_basic",
+        "instagram_content_publish",
+        "pages_read_engagement",
+        "pages_show_list"
+      ],
+      "optional_scopes": [
+        "business_management"
+      ],
+      "optional_scopes_note": "business_management (and ads_management/ads_read) are only needed when the Page role comes from Business Manager",
+      "require_public_url": false,
+      "max_caption_chars": 2200,
+      "container_polls": 30,
+      "poll_seconds": 10,
+      "ig_user_id": "",
+      "media_host": {},
+      "upload_mode": "auto",
+      "upload_mode_note": "auto = upload from this laptop (rupload, Facebook Login token) unless a public URL is given; url = needs media_host/public URL; resumable = always from laptop"
+    },
+    "facebook": {
+      "enabled": true,
+      "api": "Facebook Graph API v21.0 video_reels",
+      "graph_base": "https://graph.facebook.com/v21.0",
+      "upload_base": "https://rupload.facebook.com/video-upload/v21.0",
+      "scopes": [
+        "pages_show_list",
+        "pages_read_engagement",
+        "pages_manage_posts"
+      ],
+      "optional_scopes": [
+        "business_management"
+      ],
+      "page_id_env": "MFM_FB_PAGE_ID",
+      "max_description_chars": 5000,
+      "page_id": ""
+    },
+    "tiktok": {
+      "enabled": false,
+      "api": "TikTok Content Posting API v2",
+      "init_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+      "status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+      "creator_info_endpoint": "https://open.tiktokapis.com/v2/post/publish/creator_info/query/",
+      "scopes": [
+        "user.info.basic",
+        "video.publish"
+      ],
+      "inbox_scope_note": "video.upload is only needed for the inbox/upload flow, not Direct Post; requesting an unapproved scope breaks the whole authorization",
+      "privacy_level": "SELF_ONLY",
+      "max_title_chars": 2200,
+      "status_polls": 60,
+      "poll_seconds": 10,
+      "username": "",
+      "disabled_note": "2026-12-18: owner does not want TikTok posting for now"
+    },
+    "linkedin": {
+      "enabled": false,
+      "api": "LinkedIn Videos API + Posts API (rest)",
+      "api_base": "https://api.linkedin.com/rest",
+      "api_version": "202609",
+      "scopes": [
+        "openid",
+        "profile",
+        "w_member_social"
+      ],
+      "visibility": "PUBLIC",
+      "max_commentary_chars": 3000,
+      "status_polls": 60,
+      "poll_seconds": 10,
+      "products_needed": [
+        "Share on LinkedIn",
+        "Sign In with LinkedIn using OpenID Connect"
+      ],
+      "token_note": "standard apps get a 60-day token without refresh; reconnect every ~2 months"
+    }
+  },
+  "stale_in_flight_minutes": 45,
+  "require_verified_post_id": true,
+  "ai_disclosure": true,
+  "stagger_seconds": 20,
+  "max_per_day": 2,
+  "max_per_slot": 1,
+  "media_host": {
+    "backend": "explicit",
+    "bucket": "",
+    "region": "auto",
+    "public_base": "",
+    "key_prefix": "mfm",
+    "path_style": true,
+    "note": "s3 uses MFM_S3_ENDPOINT/MFM_S3_ACCESS_KEY/MFM_S3_SECRET_KEY; http uses MFM_MEDIA_UPLOAD_URL/MFM_MEDIA_TOKEN"
+  }
+}

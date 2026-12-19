@@ -1,0 +1,16 @@
+{
+ "state": "skipped",
+ "slug": "vip-bhai-ka-naya-iphone",
+ "output_dir": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-19-2100-vip-bhai-ka-naya-iphone",
+ "title": "VIP Bhai ka Naya iPhone",
+ "episode_id": "ep001",
+ "built": "2026-12-19T18:24:31.231157",
+ "video": {
+  "path": "D:\\Documents\\Stickman Comedy\\videos\\2026-12-19-2100-vip-bhai-ka-naya-iphone\\vip-bhai-ka-naya-iphone.mp4",
+  "sha256": "ccfd7efb37cb2da0f4d9d2dbf8f774291692d13f45fee6fee576e3a8ea1d3802",
+  "duration": 31.65,
+  "bytes": 16134800
+ },
+ "dry_run_ok": "2026-12-19T21:03:27.200723",
+ "skip_reason": "pre-live test/old style; never post"
+}

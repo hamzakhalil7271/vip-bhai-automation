@@ -1,0 +1,185 @@
+{
+ "id": "ep007",
+ "title": "1000 likes ka dawa... selfie mein sirf naak! 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Meri selfie pe aaj hazaar likes aayenge, likh ke le lo!",
+   "ur": "میری سیلفی پہ آج ہزار لائکس آئیں گے، لکھ کے لے لو!",
+   "pose": "hold_up",
+   "expr": "smug",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "listener": {
+    "pose": "idle"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Hazaar? Tumhare to sirf das followers hain!",
+   "ur": "ہزار؟ تمہارے تو صرف دس فالوورز ہیں!",
+   "pose": "hands_hips",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hold",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Quality dekho, quantity nahi! Yeh dekho meri selfie!",
+   "ur": "کوالٹی دیکھو، کوانٹٹی نہیں! یہ دیکھو میری سیلفی!",
+   "pose": "offer",
+   "expr": "grin",
+   "voice": "cool",
+   "events": [
+    {
+     "do": "give",
+     "item": "phone",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ],
+   "listener": {
+    "pose": "offer",
+    "eyes": "sus"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Yeh kya? Is mein to sirf tumhari naak hai!",
+   "ur": "یہ کیا؟ اس میں تو صرف تمہاری ناک ہے!",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Haan to? Naak bhi VIP hai!",
+   "ur": "ہاں تو؟ ناک بھی وی آئی پی ہے!",
+   "pose": "glasses",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold_up",
+    "eyes": "sus"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Is pe to ek bhi like nahi aaya. Zero!",
+   "ur": "اس پہ تو ایک بھی لائک نہیں آیا۔ زیرو!",
+   "pose": "hold_up",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Kya? Ammi ne bhi like nahi kiya?",
+   "ur": "کیا؟ امی نے بھی لائک نہیں کیا؟",
+   "pose": "hands_up",
+   "glasses": "up",
+   "eyes": "wide",
+   "expr": "open",
+   "fx": [
+    "tremble"
+   ],
+   "voice": "panic",
+   "sfx": [
+    "trombone"
+   ],
+   "cam": "speaker",
+   "listener": {
+    "pose": "hold_up",
+    "eyes": "happy"
+   }
+  },
+  {
+   "gag": "lightsout",
+   "dur": 2.2,
+   "text": "BIJLI BHI GAYI!",
+   "who": "girl",
+   "pose": "idle",
+   "eyes": "wide",
+   "expr": "open",
+   "sfx": [
+    [
+     "thud",
+     0.12
+    ],
+    [
+     "trombone",
+     0.4
+    ]
+   ],
+   "cam": "wide",
+   "listener": {
+    "eyes": "wide"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Selfie king, zero likes!",
+   "ur": "ہاہاہا! سیلفی کنگ، زیرو لائکس!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "cam": "wide",
+   "voice": "laugh",
+   "pad": 0.6
+  }
+ ],
+ "hook": "1000 LIKES?",
+ "question": "Us dost ko tag karo jo selfie ka deewana hai! 👇",
+ "tags": [
+  "Selfie",
+  "Instagram"
+ ]
+}

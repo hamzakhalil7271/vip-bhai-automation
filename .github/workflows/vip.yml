@@ -1,0 +1,87 @@
+name: VIP Bhai
+
+on:
+  schedule:
+    # Pakistan time = UTC+5. Start ~25 min early (render takes ~3 min on Linux): setup + render, then wait for the slot.
+    - cron: "35 11 * * *"   # ~16:35 PKT -> posts 17:00 PKT
+    - cron: "35 15 * * *"   # ~20:35 PKT -> posts 21:00 PKT
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dryrun = build + publisher dry-run (nothing posts), slot = build and post"
+        type: choice
+        options: [dryrun, slot]
+        default: dryrun
+      slot:
+        description: "morning (17:00) or evening (21:00); empty = by time of day"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vip-bhai
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      LIVE_ENABLED: ${{ vars.LIVE_ENABLED }}
+      TZ: Asia/Karachi
+      PYTHONIOENCODING: utf-8
+      VIP_WS: /home/runner/vip-ws
+      VIP_FAIDA_DIR: /home/runner/vip-faida
+      MFM_CREDENTIAL_DIR: /home/runner/vip-creds
+      MFM_OPENCODE_SKIP_AUTH: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip scheduled run while cloud posting is off
+        id: gate
+        run: |
+          if [ "$LIVE_ENABLED" = "true" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+          echo "LIVE_ENABLED=$LIVE_ENABLED event=${{ github.event_name }}"
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'true'
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.go == 'true'
+        with:
+          node-version: "22"
+
+      - name: Install OpenCode CLI (free AI writer, used when the backlog is empty)
+        if: steps.gate.outputs.go == 'true'
+        run: npm install -g opencode-ai --silent
+
+      - name: Prepare runner
+        if: steps.gate.outputs.go == 'true'
+        env:
+          VIP_CLOUD_BUNDLE: ${{ secrets.VIP_CLOUD_BUNDLE }}
+        run: VIP_MODE="${{ github.event.inputs.mode || 'slot' }}" bash cloud/prepare.sh
+
+      - name: Run
+        id: run
+        if: steps.gate.outputs.go == 'true'
+        run: bash cloud/run.sh "${{ github.event.inputs.mode || 'slot' }}" "${{ github.event.inputs.slot }}"
+
+      - name: Save state back to the repo
+        if: always() && steps.gate.outputs.go == 'true' && github.event.inputs.mode != 'dryrun'
+        run: bash cloud/sync-back.sh
+
+      - name: Keep logs and the video (7 days)
+        if: always() && steps.gate.outputs.go == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: vip-${{ github.run_id }}
+          retention-days: 7
+          path: |
+            /home/runner/vip-ws/_logs/**
+            /home/runner/vip-ws/videos/**/*.mp4
+            /home/runner/vip-ws/_state/publishing/outbox/**
+          if-no-files-found: ignore
