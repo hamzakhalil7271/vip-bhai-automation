@@ -133,7 +133,7 @@ def write_episode(used_titles):
     for attempt in range(1, 4):
         res = pv._run_cli(binary, model, prompt, work, 300)
         if not res.get('ok'):
-            log(f'writer attempt {attempt} failed: code={res.get("code")} {res.get("errors")}'); time.sleep(5); continue
+            log(f'writer attempt {attempt} failed: code={res.get("code")} {res.get("errors")} stderr={(res.get("stderr_tail") or "")[-300:]!r}'); time.sleep(5); continue
         try:
             ep = sanitize(pv.extract_json_object(res['text']))
             if ep['title'] in used_titles: raise ValueError('duplicate title')
