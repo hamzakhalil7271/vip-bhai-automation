@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-20T17:06:33+05:00",
+  "date": "2026-12-20",
+  "slot": "morning",
+  "slug": "vip-bhai-ne-iphone-dikhaya-dabbe-mein-kya-nikla",
+  "sha256": "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "iEiamkAC9L4",
+      "url": "https://youtube.com/shorts/iEiamkAC9L4"
+    },
+    "instagram": {
+      "status": "published",
+      "post_id": "17925688200465585",
+      "url": "https://www.instagram.com/reel/DhK3K4Cg7jy/"
+    },
+    "facebook": {
+      "status": "published",
+      "post_id": "1885905762759458",
+      "url": "https://www.facebook.com/reel/1885905762759458/"
+    }
+  }
+}

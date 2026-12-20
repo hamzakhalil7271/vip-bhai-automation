@@ -78,6 +78,110 @@
       "updated": "2026-12-19T21:31:55+05:00",
       "post_id": "",
       "url": ""
+    },
+    "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-20",
+      "slot": "morning",
+      "sha256": "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96",
+      "slug": "vip-bhai-ne-iphone-dikhaya-dabbe-mein-kya-nikla",
+      "post_id": "iEiamkAC9L4",
+      "url": "https://youtube.com/shorts/iEiamkAC9L4",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-20T17:04:38+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "AE7N0ALsn8zJIVZxaqUwJz4jjao",
+        "id": "iEiamkAC9L4",
+        "snippet": {
+          "publishedAt": "2026-12-20T12:04:36Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ne iPhone dikhaya... dabbe mein kya nikla? 😂",
+          "description": "VIP Bhai ne iPhone dikhaya... dabbe mein kya nikla? 😂\n\nAap ke dost mein bhi aisa show-off VIP Bhai hai? Tag karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #iPhone #Mobile #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/iEiamkAC9L4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/iEiamkAC9L4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/iEiamkAC9L4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Mobile",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai",
+            "iPhone"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ne iPhone dikhaya... dabbe mein kya nikla? 😂",
+            "description": "VIP Bhai ne iPhone dikhaya... dabbe mein kya nikla? 😂\n\nAap ke dost mein bhi aisa show-off VIP Bhai hai? Tag karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #iPhone #Mobile #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    },
+    "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96|instagram": {
+      "status": "published",
+      "platform": "instagram",
+      "date": "2026-12-20",
+      "slot": "morning",
+      "sha256": "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96",
+      "slug": "vip-bhai-ne-iphone-dikhaya-dabbe-mein-kya-nikla",
+      "post_id": "17925688200465585",
+      "url": "https://www.instagram.com/reel/DhK3K4Cg7jy/",
+      "state": "PUBLISHED",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-20T17:05:44+05:00",
+      "raw": {
+        "id": "17925688200465585"
+      }
+    },
+    "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96|facebook": {
+      "status": "published",
+      "platform": "facebook",
+      "date": "2026-12-20",
+      "slot": "morning",
+      "sha256": "ad4eedc53e8a5ffb962ce8b130eadb42eb4e157845910ff38b6908eac14ced96",
+      "slug": "vip-bhai-ne-iphone-dikhaya-dabbe-mein-kya-nikla",
+      "post_id": "1885905762759458",
+      "url": "https://www.facebook.com/reel/1885905762759458/",
+      "state": "ready",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-20T17:06:33+05:00",
+      "raw": {
+        "success": true,
+        "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+        "post_id": "122108394417579136"
+      }
     }
   }
 }
