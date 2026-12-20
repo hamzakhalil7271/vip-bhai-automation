@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-20T21:33:22+05:00",
+  "date": "2026-12-20",
+  "slot": "evening",
+  "slug": "vip-bhai-topper-bana-phir-result-dekha",
+  "sha256": "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "CSwZQWgtXuI",
+      "url": "https://youtube.com/shorts/CSwZQWgtXuI"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}

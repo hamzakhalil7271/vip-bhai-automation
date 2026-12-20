@@ -182,6 +182,102 @@
         "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
         "post_id": "122108394417579136"
       }
+    },
+    "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-20",
+      "slot": "evening",
+      "sha256": "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc",
+      "slug": "vip-bhai-topper-bana-phir-result-dekha",
+      "post_id": "CSwZQWgtXuI",
+      "url": "https://youtube.com/shorts/CSwZQWgtXuI",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-20T21:25:50+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "nKv0cBtc5W5q1u2OCKTP_raxgT0",
+        "id": "CSwZQWgtXuI",
+        "snippet": {
+          "publishedAt": "2026-12-20T16:25:48Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai topper bana... phir result dekha 😂",
+          "description": "VIP Bhai topper bana... phir result dekha 😂\n\nResult wale din aap ne kya bahana banaya tha? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Result #Exam #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/CSwZQWgtXuI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/CSwZQWgtXuI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/CSwZQWgtXuI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Exam",
+            "Funny",
+            "FunnyUrdu",
+            "Pakistan",
+            "Result",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai topper bana... phir result dekha 😂",
+            "description": "VIP Bhai topper bana... phir result dekha 😂\n\nResult wale din aap ne kya bahana banaya tha? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Result #Exam #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    },
+    "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc|instagram": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "instagram",
+      "date": "2026-12-20",
+      "slot": "evening",
+      "sha256": "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc",
+      "slug": "vip-bhai-topper-bana-phir-result-dekha",
+      "attempts": 3,
+      "updated": "2026-12-20T21:27:26+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: instagram container failed: http=401 {'error': {'message': 'You cannot access the app till you log in to www.facebook.com and follow the instructions given.', 'code': 190, 'type': 'OAuthException', 'error_data': '{\"checkpoint_url\":\"https:\\\\/\\\\/www.facebook.com\"}', 'error_subcode': 459, 'fbtrace_id': 'A6jOAkS3kohi--rTfGIsAIw'}}"
+    },
+    "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc|facebook": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "facebook",
+      "date": "2026-12-20",
+      "slot": "evening",
+      "sha256": "36522ac32045aa0733023e983e9edbefee5d9deae9ca631fed9ef4b5a9fc88cc",
+      "slug": "vip-bhai-topper-bana-phir-result-dekha",
+      "attempts": 3,
+      "updated": "2026-12-20T21:29:02+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'You cannot access the app till you log in to www.facebook.com and follow the instructions given.', 'type': 'OAuthException', 'code': 190, 'error_data': '{\"checkpoint_url\":\"https:\\\\/\\\\/www.facebook.com\"}', 'error_subcode': 459, 'fbtrace_id': 'ADHPiqwSpwHxg4NPSBnShbG'}}"
     }
   }
 }
