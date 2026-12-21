@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-21T21:30:47+05:00",
+  "date": "2026-12-21",
+  "slot": "evening",
+  "slug": "mohalle-ki-mashhoor-chai-ek-ghoont-aur-thoo",
+  "sha256": "b96169911f1725b24d1e469aaad5cbcbd7de123e3106b0e33a3bfb5dba455ae6",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "7_llj9ZNNmU",
+      "url": "https://youtube.com/shorts/7_llj9ZNNmU"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}
