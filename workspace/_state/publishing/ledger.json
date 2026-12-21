@@ -278,6 +278,102 @@
       "post_id": "",
       "url": "",
       "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'You cannot access the app till you log in to www.facebook.com and follow the instructions given.', 'type': 'OAuthException', 'code': 190, 'error_data': '{\"checkpoint_url\":\"https:\\\\/\\\\/www.facebook.com\"}', 'error_subcode': 459, 'fbtrace_id': 'ADHPiqwSpwHxg4NPSBnShbG'}}"
+    },
+    "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-21",
+      "slot": "morning",
+      "sha256": "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1",
+      "slug": "vip-bhai-ka-phone-100-charge-phir-bijli-gayi",
+      "post_id": "OTfef5qu7I0",
+      "url": "https://youtube.com/shorts/OTfef5qu7I0",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-21T17:22:14+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "ILr1Bjl6oLvssV1WnL4IyKIiDaA",
+        "id": "OTfef5qu7I0",
+        "snippet": {
+          "publishedAt": "2026-12-21T12:22:12Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ka phone 100% charge... phir bijli gayi 😂",
+          "description": "VIP Bhai ka phone 100% charge... phir bijli gayi 😂\n\nLoad shedding mein aap ka phone kitne percent pe hota hai? 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #LoadShedding #Bijli #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/OTfef5qu7I0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/OTfef5qu7I0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/OTfef5qu7I0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Bijli",
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "LoadShedding",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ka phone 100% charge... phir bijli gayi 😂",
+            "description": "VIP Bhai ka phone 100% charge... phir bijli gayi 😂\n\nLoad shedding mein aap ka phone kitne percent pe hota hai? 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #LoadShedding #Bijli #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    },
+    "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1|instagram": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "instagram",
+      "date": "2026-12-21",
+      "slot": "morning",
+      "sha256": "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1",
+      "slug": "vip-bhai-ka-phone-100-charge-phir-bijli-gayi",
+      "attempts": 3,
+      "updated": "2026-12-21T17:23:50+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: instagram container failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AOjA-0DFWEL-pIp3zO271-3'}}"
+    },
+    "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1|facebook": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "facebook",
+      "date": "2026-12-21",
+      "slot": "morning",
+      "sha256": "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1",
+      "slug": "vip-bhai-ka-phone-100-charge-phir-bijli-gayi",
+      "attempts": 3,
+      "updated": "2026-12-21T17:25:25+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'A9W4wd8MUMFyvnuY3Ss2Hyp'}}"
     }
   }
 }

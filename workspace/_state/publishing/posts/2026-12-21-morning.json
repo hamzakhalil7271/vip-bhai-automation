@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-21T17:29:45+05:00",
+  "date": "2026-12-21",
+  "slot": "morning",
+  "slug": "vip-bhai-ka-phone-100-charge-phir-bijli-gayi",
+  "sha256": "59c7e87235bf628b13ee45e55b9ec5c05ff118389945ae03169f92ec71e278a1",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "OTfef5qu7I0",
+      "url": "https://youtube.com/shorts/OTfef5qu7I0"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}
