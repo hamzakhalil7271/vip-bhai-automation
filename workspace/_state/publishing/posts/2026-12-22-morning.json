@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-22T17:25:58+05:00",
+  "date": "2026-12-22",
+  "slot": "morning",
+  "slug": "birthday-gift-khola-to-andar-aadha-burger",
+  "sha256": "262f08603a4b098f4f70fb81460529785fa386e570fde336a2a64a5ff8b6a4a5",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "36VJGOnN0TQ",
+      "url": "https://youtube.com/shorts/36VJGOnN0TQ"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}
