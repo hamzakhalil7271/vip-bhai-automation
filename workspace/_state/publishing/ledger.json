@@ -566,6 +566,102 @@
       "post_id": "",
       "url": "",
       "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'AsxWKmOIpB5Xf_LWWpyruB5'}}"
+    },
+    "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-22",
+      "slot": "evening",
+      "sha256": "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6",
+      "slug": "vip-bhai-ke-paas-5000-paise-kahan-se-aaye",
+      "post_id": "9CxVtIPwMe8",
+      "url": "https://youtube.com/shorts/9CxVtIPwMe8",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-22T21:27:57+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "52xJ05PjjZieaF8NnK5J3lKf1mY",
+        "id": "9CxVtIPwMe8",
+        "snippet": {
+          "publishedAt": "2026-12-22T16:27:55Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ke paas 5000... paise kahan se aaye? 😂",
+          "description": "VIP Bhai ke paas 5000... paise kahan se aaye? 😂\n\nAbbu ki chappal se kabhi bache ho? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Paise #Abbu #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/9CxVtIPwMe8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/9CxVtIPwMe8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/9CxVtIPwMe8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Abbu",
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Paise",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ke paas 5000... paise kahan se aaye? 😂",
+            "description": "VIP Bhai ke paas 5000... paise kahan se aaye? 😂\n\nAbbu ki chappal se kabhi bache ho? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Paise #Abbu #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    },
+    "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6|instagram": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "instagram",
+      "date": "2026-12-22",
+      "slot": "evening",
+      "sha256": "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6",
+      "slug": "vip-bhai-ke-paas-5000-paise-kahan-se-aaye",
+      "attempts": 3,
+      "updated": "2026-12-22T21:29:32+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: instagram container failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AV9K1UinfNpio9qGs_WYET7'}}"
+    },
+    "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6|facebook": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "facebook",
+      "date": "2026-12-22",
+      "slot": "evening",
+      "sha256": "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6",
+      "slug": "vip-bhai-ke-paas-5000-paise-kahan-se-aaye",
+      "attempts": 3,
+      "updated": "2026-12-22T21:31:07+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'A6CmMpMFs-yy_HyMTaYc5tL'}}"
     }
   }
 }

@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-22T21:35:28+05:00",
+  "date": "2026-12-22",
+  "slot": "evening",
+  "slug": "vip-bhai-ke-paas-5000-paise-kahan-se-aaye",
+  "sha256": "61c54c964d0c1e9c413412100cad7ab1322a229065e3be14bba93735bf0833a6",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "9CxVtIPwMe8",
+      "url": "https://youtube.com/shorts/9CxVtIPwMe8"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}
