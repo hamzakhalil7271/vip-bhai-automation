@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-23T17:25:53+05:00",
+  "date": "2026-12-23",
+  "slot": "morning",
+  "slug": "1000-likes-ka-dawa-selfie-mein-sirf-naak",
+  "sha256": "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "mZSS4JIK8-4",
+      "url": "https://youtube.com/shorts/mZSS4JIK8-4"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}

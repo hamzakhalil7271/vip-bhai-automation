@@ -1,0 +1,14 @@
+{
+ "state": "built",
+ "slug": "1000-likes-ka-dawa-selfie-mein-sirf-naak",
+ "output_dir": "/home/runner/vip-ws/videos/2026-12-23-1700-1000-likes-ka-dawa-selfie-mein-sirf-naak",
+ "title": "1000 likes ka dawa... selfie mein sirf naak! 😂",
+ "episode_id": "ep007",
+ "built": "2026-12-23T17:18:20.305698",
+ "video": {
+  "path": "/home/runner/vip-ws/videos/2026-12-23-1700-1000-likes-ka-dawa-selfie-mein-sirf-naak/1000-likes-ka-dawa-selfie-mein-sirf-naak.mp4",
+  "sha256": "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68",
+  "duration": 30.87,
+  "bytes": 12955278
+ }
+}

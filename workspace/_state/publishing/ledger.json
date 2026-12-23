@@ -662,6 +662,102 @@
       "post_id": "",
       "url": "",
       "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'A6CmMpMFs-yy_HyMTaYc5tL'}}"
+    },
+    "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-23",
+      "slot": "morning",
+      "sha256": "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68",
+      "slug": "1000-likes-ka-dawa-selfie-mein-sirf-naak",
+      "post_id": "mZSS4JIK8-4",
+      "url": "https://youtube.com/shorts/mZSS4JIK8-4",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-23T17:18:22+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "HgQ9FXqwS2WjHRUaGAwdYPAXBxk",
+        "id": "mZSS4JIK8-4",
+        "snippet": {
+          "publishedAt": "2026-12-23T12:18:20Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "1000 likes ka dawa... selfie mein sirf naak! 😂",
+          "description": "1000 likes ka dawa... selfie mein sirf naak! 😂\n\nUs dost ko tag karo jo selfie ka deewana hai! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Selfie #Instagram #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/mZSS4JIK8-4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/mZSS4JIK8-4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/mZSS4JIK8-4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Instagram",
+            "Pakistan",
+            "Selfie",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "1000 likes ka dawa... selfie mein sirf naak! 😂",
+            "description": "1000 likes ka dawa... selfie mein sirf naak! 😂\n\nUs dost ko tag karo jo selfie ka deewana hai! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Selfie #Instagram #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    },
+    "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68|instagram": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "instagram",
+      "date": "2026-12-23",
+      "slot": "morning",
+      "sha256": "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68",
+      "slug": "1000-likes-ka-dawa-selfie-mein-sirf-naak",
+      "attempts": 3,
+      "updated": "2026-12-23T17:19:58+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: instagram container failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'ARkfvRD_6f-0PUFPxCsdX5u'}}"
+    },
+    "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68|facebook": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "facebook",
+      "date": "2026-12-23",
+      "slot": "morning",
+      "sha256": "f812781efd9982497136bbbc4456e5723dddeed1df40c301e192298c2575cb68",
+      "slug": "1000-likes-ka-dawa-selfie-mein-sirf-naak",
+      "attempts": 3,
+      "updated": "2026-12-23T17:21:33+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'AeYO5CNxGlpIUdC2ZlKHPJU'}}"
     }
   }
 }
