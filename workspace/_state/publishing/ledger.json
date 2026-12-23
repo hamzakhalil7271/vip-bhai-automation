@@ -758,6 +758,102 @@
       "post_id": "",
       "url": "",
       "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'AeYO5CNxGlpIUdC2ZlKHPJU'}}"
+    },
+    "41e18d49be4f14bd6bf69a5b7d8b252ce23fcc7f49a7e8ee1af9d921b01ebbcb|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-23",
+      "slot": "evening",
+      "sha256": "41e18d49be4f14bd6bf69a5b7d8b252ce23fcc7f49a7e8ee1af9d921b01ebbcb",
+      "slug": "vip-bhai-ne-century-maari-asli-score-kya-tha",
+      "post_id": "WB-Y4LD5jxw",
+      "url": "https://youtube.com/shorts/WB-Y4LD5jxw",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-23T21:26:57+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "VqcbGPWaHgeAQpTeQIyBCA68AUY",
+        "id": "WB-Y4LD5jxw",
+        "snippet": {
+          "publishedAt": "2026-12-23T16:26:55Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ne century maari... asli score kya tha? 😂",
+          "description": "VIP Bhai ne century maari... asli score kya tha? 😂\n\nAap ke mohalle ka cricket champion kaun hai? Tag karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Cricket #Century #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/WB-Y4LD5jxw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/WB-Y4LD5jxw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/WB-Y4LD5jxw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Century",
+            "Comedy",
+            "Cricket",
+            "Funny",
+            "FunnyUrdu",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ne century maari... asli score kya tha? 😂",
+            "description": "VIP Bhai ne century maari... asli score kya tha? 😂\n\nAap ke mohalle ka cricket champion kaun hai? Tag karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Cricket #Century #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    },
+    "41e18d49be4f14bd6bf69a5b7d8b252ce23fcc7f49a7e8ee1af9d921b01ebbcb|instagram": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "instagram",
+      "date": "2026-12-23",
+      "slot": "evening",
+      "sha256": "41e18d49be4f14bd6bf69a5b7d8b252ce23fcc7f49a7e8ee1af9d921b01ebbcb",
+      "slug": "vip-bhai-ne-century-maari-asli-score-kya-tha",
+      "attempts": 3,
+      "updated": "2026-12-23T21:28:33+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: instagram container failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AVZ5LYl3EHkRlHqiXodAjtn'}}"
+    },
+    "41e18d49be4f14bd6bf69a5b7d8b252ce23fcc7f49a7e8ee1af9d921b01ebbcb|facebook": {
+      "status": "failed",
+      "phase": "upload",
+      "platform": "facebook",
+      "date": "2026-12-23",
+      "slot": "evening",
+      "sha256": "41e18d49be4f14bd6bf69a5b7d8b252ce23fcc7f49a7e8ee1af9d921b01ebbcb",
+      "slug": "vip-bhai-ne-century-maari-asli-score-kya-tha",
+      "attempts": 3,
+      "updated": "2026-12-23T21:30:08+05:00",
+      "post_id": "",
+      "url": "",
+      "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'AGazqvawdS1mQ83YhVgFajv'}}"
     }
   }
 }
