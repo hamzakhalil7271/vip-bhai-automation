@@ -1,0 +1,14 @@
+{
+ "state": "built",
+ "slug": "vip-bhai-ko-gulaab-mila-kahaan-se-aaya",
+ "output_dir": "/home/runner/vip-ws/videos/2026-12-24-2100-vip-bhai-ko-gulaab-mila-kahaan-se-aaya",
+ "title": "VIP Bhai ko gulaab mila... kahaan se aaya? 😂",
+ "episode_id": "ai202612242122",
+ "built": "2026-12-24T21:24:27.044976",
+ "video": {
+  "path": "/home/runner/vip-ws/videos/2026-12-24-2100-vip-bhai-ko-gulaab-mila-kahaan-se-aaya/vip-bhai-ko-gulaab-mila-kahaan-se-aaya.mp4",
+  "sha256": "d18e8ae0f333b509655b214bc06e1a901a8f4895fe6929bbca0ac00cb9292e56",
+  "duration": 30.8,
+  "bytes": 15230958
+ }
+}

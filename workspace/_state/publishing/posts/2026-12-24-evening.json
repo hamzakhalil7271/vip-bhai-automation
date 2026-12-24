@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-24T21:32:00+05:00",
+  "date": "2026-12-24",
+  "slot": "evening",
+  "slug": "vip-bhai-ko-gulaab-mila-kahaan-se-aaya",
+  "sha256": "d18e8ae0f333b509655b214bc06e1a901a8f4895fe6929bbca0ac00cb9292e56",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "Fz_4Uw4iJ20",
+      "url": "https://youtube.com/shorts/Fz_4Uw4iJ20"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}
