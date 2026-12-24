@@ -100,4 +100,5 @@ jobs:
             /home/runner/vip-ws/_logs/**
             /home/runner/vip-ws/videos/**/*.mp4
             /home/runner/vip-ws/_state/publishing/outbox/**
+            /home/runner/vip-ws/_state/episodes/**
           if-no-files-found: ignore

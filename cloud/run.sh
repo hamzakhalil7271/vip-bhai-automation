@@ -19,6 +19,9 @@ if [ -f "$MARKER" ]; then
   if [ -n "$V" ] && [ ! -f "$V" ]; then echo "earlier build file is gone: rebuilding"; rm -f "$MARKER"; fi
 fi
 python "$VIP" build --date "$DATE" --slot "$SLOT" || { echo "BUILD FAILED"; exit 1; }
+# keep the episode script (title + lines) in the repo so it can be reviewed later
+OD="$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8')).get('output_dir',''))" "$MARKER" 2>/dev/null)"
+if [ -n "$OD" ] && [ -f "$OD/episode.json" ]; then mkdir -p "$VIP_WS/_state/episodes"; cp "$OD/episode.json" "$VIP_WS/_state/episodes/$DATE-$SLOT.json"; fi
 if [ "$MODE" = dryrun ]; then
   python "$VIP_FAIDA_DIR/_pipeline/publishing/publish.py" --workspace "$VIP_WS" doctor | python -c "import json,sys;d=json.load(sys.stdin);[print('login', p, v.get('status'), v.get('reasons')) for p,v in (d.get('platforms') or d).items() if p in ('youtube','instagram','facebook')]"
 fi
