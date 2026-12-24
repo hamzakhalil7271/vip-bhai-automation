@@ -274,7 +274,16 @@ def build(ep, vdir):
 def main(epf, vdir, out):
     ep = json.load(open(epf, encoding='utf-8'))
     beats, clips, T = build(ep, vdir)
-    OUTRO = 2.4; total = T + OUTRO
+    OUTRO = 1.2; total = T + OUTRO
+    # cold-open teaser: the funniest moment (chappal hit / punch-zoom twist) is shown for 1s before the story
+    TEASE = 1.0
+    gb = next((b for b in beats if b.get('gag') == 'chappal'), None)
+    pb = next((b for b in beats if b.get('cam') == 'punch' and 'say' in b), None)
+    if gb: T0 = gb['t0'] + .15
+    elif pb: T0 = pb['t0']
+    else: T0 = [b for b in beats if 'say' in b][-2]['t0']
+    T0 = max(0.0, min(T0, T - TEASE))
+    FI_T0 = int(round(T0 * FPS))
     envs = {i: envelope(a) for i, a in clips.items()}
     # ---------- audio
     buf = np.zeros(int((total + 1) * M.SR), np.float32)
@@ -449,10 +458,18 @@ def main(epf, vdir, out):
             dr = ImageDraw.Draw(fr)
             dr.text((W / 2, 520), 'FOLLOW KARO!', font=font(max(10, int(118 * k_))), fill=(255, 222, 40), anchor='mm', stroke_width=12, stroke_fill=(0, 0, 0))
             dr.text((W / 2, 660), 'VIP Bhai ki agli kahani kal', font=font(max(10, int(64 * k_))), fill=(255, 255, 255), anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
-        if fi == 0: FIRST = fr.copy()
-        elif t > total - LOOP: fr = Image.blend(fr, FIRST, min(1.0, (t - (total - LOOP)) / LOOP))
+        if fi == FI_T0: FIRST = fr.copy()
+        if FIRST is not None and t > total - LOOP: fr = Image.blend(fr, FIRST, min(1.0, (t - (total - LOOP)) / LOOP))
         ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait(); os.remove(wav)
+    # prepend the teaser (cut from the rendered story) so the first second shows the twist
+    body = out + '.body.mp4'; os.replace(out, body)
+    fc = (f"[0:v]split[v1][v2];[0:a]asplit[a1][a2];"
+          f"[v1]trim=start={T0:.3f}:duration={TEASE},setpts=PTS-STARTPTS[tv];[a1]atrim=start={T0:.3f}:duration={TEASE},asetpts=PTS-STARTPTS,afade=t=out:st={TEASE - .12:.2f}:d=0.12[ta];"
+          f"[v2]setpts=PTS-STARTPTS[mv];[a2]asetpts=PTS-STARTPTS[ma];[tv][ta][mv][ma]concat=n=2:v=1:a=1[v][a]")
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', body, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16',
+                    '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], check=True)
+    os.remove(body); total += TEASE
     print('RENDERED', out, round(total, 1))
 
 TYPE = None
