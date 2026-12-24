@@ -1,0 +1,192 @@
+{
+ "id": "ep018",
+ "title": "VIP Bhai ki nayi bike... bilkul awaaz nahi karti? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Maine nayi bike li hai, bilkul awaaz nahi karti!",
+   "ur": "میں نے نئی بائیک لی ہے، بالکل آواز نہیں کرتی!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "say": "Wah! Start karo, ghumao mujhe!",
+   "ur": "واہ! سٹارٹ کرو، گھماؤ مجھے!"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Start karne ki zaroorat hi nahi, VIP tech!",
+   "ur": "سٹارٹ کرنے کی ضرورت ہی نہیں، وی آئی پی ٹیک!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Na petrol, na chaabi, na awaaz?",
+   "ur": "نہ پیٹرول، نہ چابی، نہ آواز؟"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "scratch",
+    "boing"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Is mein to pedal lage hain! Yeh cycle hai!",
+   "ur": "اس میں تو پیڈل لگے ہیں! یہ سائیکل ہے!"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Yeh... eco bike hai. Pairon se chalti hai.",
+   "ur": "یہ... ایکو بائیک ہے۔ پیروں سے چلتی ہے۔"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Aur ghanti bhi tum khud bajate ho!",
+   "ur": "اور گھنٹی بھی تم خود بجاتے ہو!"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Tring tring! VIP aa raha hai!",
+   "ur": "ٹرنگ ٹرنگ! وی آئی پی آ رہا ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Cycle wala VIP, petrol ki bachat!",
+   "ur": "سائیکل والا وی آئی پی، پیٹرول کی بچت!"
+  }
+ ],
+ "hook": "NAYI BIKE?",
+ "question": "Aap ki pehli \"bike\" kaun si thi? Comment karo! 👇",
+ "tags": [
+  "Bike",
+  "Mohalla"
+ ]
+}

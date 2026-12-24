@@ -1,0 +1,179 @@
+{
+ "id": "ep027",
+ "title": "VIP Bhai ki mehmaanon se English... sawal kya tha? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Aaj mehmaanon se main ne sirf English mein baat ki!",
+   "ur": "آج مہمانوں سے میں نے صرف انگلش میں بات کی!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "say": "Wah! Kya kya bola?",
+   "ur": "واہ! کیا کیا بولا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Yes, no, very good, thank you! Full fluent!",
+   "ur": "یس، نو، ویری گڈ، تھینک یو! فُل فلوئنٹ!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Aur unhon ne kya poocha tha?",
+   "ur": "اور انہوں نے کیا پوچھا تھا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Pata nahi... par main ne bola \"very good\".",
+   "ur": "پتا نہیں... پر میں نے بولا \"ویری گڈ\"۔"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "scratch",
+    "boing"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Unhon ne poocha tha, beta fail kyun hue?",
+   "ur": "انہوں نے پوچھا تھا، بیٹا فیل کیوں ہوئے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "tremble"
+   ],
+   "voice": "panic",
+   "cam": "punch",
+   "sfx": [
+    "scratch"
+   ],
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "open"
+   },
+   "say": "Aur main ne kaha... very good, thank you!",
+   "ur": "اور میں نے کہا... ویری گڈ، تھینک یو!"
+  },
+  {
+   "gag": "chappal",
+   "text": "AMMI KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Fail bhi very good! English VIP!",
+   "ur": "فیل بھی ویری گڈ! انگلش وی آئی پی!"
+  }
+ ],
+ "hook": "FAR FAR ENGLISH?",
+ "question": "Aap ke ghar mein English wala VIP kaun hai? Tag! 👇",
+ "tags": [
+  "Mehmaan",
+  "English"
+ ]
+}

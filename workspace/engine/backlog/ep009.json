@@ -1,0 +1,177 @@
+{
+ "id": "ep009",
+ "title": "VIP Bhai ke ghar UPS hai... bijli gayi to? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Hamare ghar bijli kabhi nahi jati, UPS hai!",
+   "ur": "ہمارے گھر بجلی کبھی نہیں جاتی، یو پی ایس ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Sach? Poore mohalle mein to roz jati hai.",
+   "ur": "سچ؟ پورے محلے میں تو روز جاتی ہے۔"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "VIP ghar mein andhera allowed nahi hai!",
+   "ur": "وی آئی پی گھر میں اندھیرا الاؤڈ نہیں ہے!"
+  },
+  {
+   "gag": "lightsout",
+   "text": "BIJLI GAYI!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "scratch",
+    "boing"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Haan bhai, ab batao, UPS kahan hai?",
+   "ur": "ہاں بھائی، اب بتاؤ، یو پی ایس کہاں ہے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "UPS charge ho raha tha... bijli se.",
+   "ur": "یو پی ایس چارج ہو رہا تھا... بجلی سے۔"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Bijli se UPS charge? Wah kya scientist ho!",
+   "ur": "بجلی سے یو پی ایس چارج؟ واہ کیا سائنٹسٹ ہو!"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Kal se mombatti wala UPS lagaunga!",
+   "ur": "کل سے موم بتی والا یو پی ایس لگاؤں گا!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "UPS bhi tumhari tarah, sirf naam ka VIP!",
+   "ur": "یو پی ایس بھی تمہاری طرح، صرف نام کا وی آئی پی!"
+  }
+ ],
+ "hook": "BIJLI KA DAR?",
+ "question": "Load shedding mein aap ka UPS chalta hai? Comment karo! 👇",
+ "tags": [
+  "LoadShedding",
+  "Bijli"
+ ]
+}

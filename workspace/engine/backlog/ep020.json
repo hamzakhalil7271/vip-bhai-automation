@@ -1,0 +1,191 @@
+{
+ "id": "ep020",
+ "title": "VIP Bhai ne saara homework khud kiya... teacher ne kya diya? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Maine saara homework khud kiya, raat bhar jaag ke!",
+   "ur": "میں نے سارا ہوم ورک خود کیا، رات بھر جاگ کے!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "say": "Wah! Teacher ne kya number diye?",
+   "ur": "واہ! ٹیچر نے کیا نمبر دیے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide"
+   },
+   "say": "Khud dekh lo, VIP ka result!",
+   "ur": "خود دیکھ لو، وی آئی پی کا رزلٹ!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "paper"
+    },
+    {
+     "do": "give",
+     "item": "paper",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "chime",
+    "boing"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ]
+   },
+   "say": "Zero! Aur upar naam bhi mera likha hai!",
+   "ur": "زیرو! اور اوپر نام بھی میرا لکھا ہے!"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Woh... tumhari copy se kiya tha. Poora.",
+   "ur": "وہ... تمہاری کاپی سے کیا تھا۔ پورا۔"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Naam bhi copy kar liya? Dimaag kahan hai?",
+   "ur": "نام بھی کاپی کر لیا؟ دماغ کہاں ہے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Imaandari se poora copy kiya, kuch nahi chhoda!",
+   "ur": "ایمانداری سے پورا کاپی کیا، کچھ نہیں چھوڑا!"
+  },
+  {
+   "gag": "chappal",
+   "text": "AMMI KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Copy VIP: mehnat poori, naam ghalat!",
+   "ur": "کاپی وی آئی پی: محنت پوری، نام غلط!"
+  }
+ ],
+ "hook": "KHUD KIYA?",
+ "question": "Aap ne kabhi kisi ka homework copy kiya? Sach! 👇",
+ "tags": [
+  "Homework",
+  "School"
+ ]
+}

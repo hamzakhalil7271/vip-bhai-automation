@@ -125,23 +125,48 @@ def write_episode(used_titles):
     pcfg = pv.load_provider_config(FAIDA)
     binary = (fcfg.get('runtime') or {}).get('opencode_cli') or pv.resolve_binary(pcfg)
     model = pcfg.get('model') or pv.DEFAULT_MODEL
-    ex1 = rj(ENGINE / 'backlog' / 'ep004.json'); ex2 = rj(ENGINE / 'backlog' / 'ep003.json')
+    ex1 = rj(ENGINE / 'backlog' / 'ep005.json'); ex2 = rj(ENGINE / 'backlog' / 'ep007.json')
     prompt = (ENGINE / 'writer_prompt.txt').read_text(encoding='utf-8')
     prompt = prompt.replace('{{USED}}', '\n'.join('- ' + t for t in used_titles[-60:]) or '- (none)')
     prompt = prompt.replace('{{EX1}}', json.dumps(ex1, ensure_ascii=False)).replace('{{EX2}}', json.dumps(ex2, ensure_ascii=False))
     work = STATE / 'writer-work'; work.mkdir(parents=True, exist_ok=True)
+    feedback = ''; best = None
     for attempt in range(1, 4):
-        res = pv._run_cli(binary, model, prompt, work, 300)
+        res = pv._run_cli(binary, model, prompt.replace('{{FEEDBACK}}', feedback), work, 300)
         if not res.get('ok'):
             log(f'writer attempt {attempt} failed: code={res.get("code")} {res.get("errors")} stderr={(res.get("stderr_tail") or "")[-300:]!r}'); time.sleep(5); continue
         try:
             ep = sanitize(pv.extract_json_object(res['text']))
             if ep['title'] in used_titles: raise ValueError('duplicate title')
-            log(f'writer ok: {ep["title"]}'); return ep
+            if sum(1 for b in ep['beats'] if 'line' in b) < 6: raise ValueError('too few lines')
         except Exception as e:
             (work / f'bad-{now():%Y%m%d-%H%M%S}-{attempt}.txt').write_text(res.get('text') or '', encoding='utf-8')
-            log(f'writer attempt {attempt} invalid: {e}')
+            log(f'writer attempt {attempt} invalid: {e}'); continue
+        score, fix = judge_episode(pv, binary, model, ep, work)
+        log(f'writer attempt {attempt}: "{ep["title"]}" funny score {score}/10')
+        if best is None or score > best[0]: best = (score, ep)
+        if score >= 7: log(f'writer ok: {ep["title"]}'); return ep
+        feedback = ('YOUR LAST SCRIPT WAS REJECTED AS NOT FUNNY ENOUGH (' + str(score) + '/10). Editor notes: ' + fix +
+                    '\nWrite a DIFFERENT, funnier episode that fixes this.')
+    if best and best[0] >= 6: log(f'writer ok (best try {best[0]}/10): {best[1]["title"]}'); return best[1]
     raise RuntimeError('AI writer failed 3 times')
+
+JUDGE = """You are a strict comedy editor for a Pakistani Urdu family comedy Shorts channel (VIP Bhai, a show-off who gets exposed by his smart friend).
+Score this 25-35 second script from 1 to 10 for how funny and share-worthy it is for a Pakistani audience. Be harsh: 5 = average, 7 = good enough to post, 9 = viral.
+Check: is the situation relatable daily life? Is the twist a visible surprise? Is VIP's excuse funny? Is the last line a quotable roast that calls back the first brag? Any boring filler lines? Does it make sense?
+Reply with ONLY JSON: {"score": <1-10>, "fix": "<one or two sentences on what would make it funnier>"}
+
+SCRIPT:
+"""
+
+def judge_episode(pv, binary, model, ep, work):
+    lines = '\n'.join((f"{b['who']}: {b['say']}" if 'line' in b else f"[{b['gag']}: {b.get('text','')}]") for b in ep['beats'] if 'line' in b or 'gag' in b)
+    try:
+        res = pv._run_cli(binary, model, JUDGE + 'Title: ' + ep['title'] + '\n' + lines, work, 180)
+        j = pv.extract_json_object(res.get('text') or '')
+        return max(1, min(10, int(float(j.get('score', 0))))), str(j.get('fix') or '')[:400]
+    except Exception as e:
+        log(f'judge failed ({e}); accepting the script'); return 7, ''
 
 # ---------------- episode selection ----------------
 def next_episode():

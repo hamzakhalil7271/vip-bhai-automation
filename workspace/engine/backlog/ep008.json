@@ -1,0 +1,214 @@
+{
+ "id": "ep008",
+ "title": "VIP Bhai ne khud biryani banayi... dabba khola to? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Aaj maine khud biryani banayi hai, chef VIP!",
+   "ur": "آج میں نے خود بریانی بنائی ہے، شیف وی آئی پی!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Tum? Kitchen mein? Tumhe to chai nahi aati!",
+   "ur": "تم؟ کچن میں؟ تمہیں تو چائے نہیں آتی!"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide"
+   },
+   "say": "Yeh lo, garam garam, pyaar se banayi hai.",
+   "ur": "یہ لو، گرم گرم، پیار سے بنائی ہے۔",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "box"
+    },
+    {
+     "do": "give",
+     "item": "box",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "expr": "smug"
+   },
+   "say": "Khushboo to bilkul hotel wali aa rahi hai...",
+   "ur": "خوشبو تو بالکل ہوٹل والی آ رہی ہے..."
+  },
+  {
+   "who": "girl",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "chime",
+    "boing"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ]
+   },
+   "say": "Yeh biryani hai? Is mein to burger hai!",
+   "ur": "یہ بریانی ہے؟ اس میں تو برگر ہے!",
+   "events": [
+    {
+     "do": "reveal",
+     "from": "girl",
+     "item": "burger"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Woh... yeh biryani burger hai! Naya fusion!",
+   "ur": "وہ... یہ بریانی برگر ہے! نیا فیوژن!"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Aur dabbe pe dukaan ka naam likha hai!",
+   "ur": "اور ڈبے پہ دکان کا نام لکھا ہے!",
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Dukaan bhi meri hai... dil se!",
+   "ur": "دکان بھی میری ہے... دل سے!"
+  },
+  {
+   "gag": "chappal",
+   "text": "AMMI KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Chef VIP: khana dukaan ka, naam apna!",
+   "ur": "شیف وی آئی پی: کھانا دکان کا، نام اپنا!"
+  }
+ ],
+ "hook": "KHUD BANAYI?",
+ "question": "Aap ke ghar mein bhi koi \"khud\" khana banata hai? Tag karo! 👇",
+ "tags": [
+  "Biryani",
+  "Khana"
+ ]
+}

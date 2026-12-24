@@ -30,7 +30,7 @@
       "max_description_chars": 5000,
       "search_endpoint": "https://www.googleapis.com/youtube/v3/search",
       "chunk_size_bytes": 8388608,
-      "refresh_token_max_days": 7,
+      "refresh_token_max_days": 0,
       "refresh_token_note": "Google OAuth app is in Testing: refresh token dies 7 days after login. Set to 0 once the app is In production."
     },
     "instagram": {
