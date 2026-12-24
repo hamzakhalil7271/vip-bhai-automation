@@ -14,12 +14,11 @@
  },
  "publish": {
   "platforms": [
-   "youtube",
-   "instagram",
-   "facebook"
+   "youtube"
   ],
   "dry_run": false,
-  "max_per_day": 2
+  "max_per_day": 2,
+  "_meta_paused": "facebook,instagram paused 2026-12-24 until the Meta account is secured and reconnected"
  },
  "publishing": {
   "live": true
