@@ -1,0 +1,25 @@
+{
+  "schema": "mfm-posts-v1",
+  "generated": "2026-12-24T17:28:35+05:00",
+  "date": "2026-12-24",
+  "slot": "morning",
+  "slug": "vip-bhai-gym-gaya-body-se-pehle-kya-hua",
+  "sha256": "fa2b01c7c744186c7e387988ac49de1f42e6ebd33344ba26dc09b71bb543087e",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "post_id": "uGH-ErYqLiY",
+      "url": "https://youtube.com/shorts/uGH-ErYqLiY"
+    },
+    "instagram": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    },
+    "facebook": {
+      "status": "failed",
+      "post_id": "",
+      "url": ""
+    }
+  }
+}
