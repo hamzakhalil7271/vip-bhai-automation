@@ -1,0 +1,218 @@
+{
+ "id": "ep009",
+ "title": "VIP Bhai ke ghar UPS hai... bijli gayi to? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Hamare ghar bijli kabhi nahi jati, UPS hai!",
+   "ur": "ہمارے گھر بجلی کبھی نہیں جاتی، یو پی ایس ہے!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Sach? Poore mohalle mein to roz jati hai.",
+   "ur": "سچ؟ پورے محلے میں تو روز جاتی ہے۔",
+   "line": 1,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "VIP ghar mein andhera allowed nahi hai!",
+   "ur": "وی آئی پی گھر میں اندھیرا الاؤڈ نہیں ہے!",
+   "line": 2,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "gag": "lightsout",
+   "dur": 2.2,
+   "text": "BIJLI GAYI!",
+   "who": "girl",
+   "pose": "idle",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "wide",
+   "listener": {
+    "eyes": "wide"
+   },
+   "sfx": [
+    [
+     "thud",
+     0.12
+    ],
+    [
+     "trombone",
+     0.4
+    ]
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Haan bhai, ab batao, UPS kahan hai?",
+   "ur": "ہاں بھائی، اب بتاؤ، یو پی ایس کہاں ہے؟",
+   "line": 3,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "UPS charge ho raha tha... bijli se.",
+   "ur": "یو پی ایس چارج ہو رہا تھا... بجلی سے۔",
+   "line": 4,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Bijli se UPS charge? Wah kya scientist ho!",
+   "ur": "بجلی سے یو پی ایس چارج؟ واہ کیا سائنٹسٹ ہو!",
+   "line": 5,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Kal se mombatti wala UPS lagaunga!",
+   "ur": "کل سے موم بتی والا یو پی ایس لگاؤں گا!",
+   "line": 6,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "who": "girl",
+   "say": "UPS bhi tumhari tarah, sirf naam ka VIP!",
+   "ur": "یو پی ایس بھی تمہاری طرح، صرف نام کا وی آئی پی!",
+   "line": 7,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "BIJLI KA DAR?",
+ "question": "Load shedding mein aap ka UPS chalta hai? Comment karo! 👇",
+ "tags": [
+  "LoadShedding",
+  "Bijli"
+ ]
+}

@@ -1114,6 +1114,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "1c5d313bab052621ec1d704db7cdd98f4da1e834e7dd7f93c072e2a43c62d3aa|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-25",
+      "slot": "evening",
+      "sha256": "1c5d313bab052621ec1d704db7cdd98f4da1e834e7dd7f93c072e2a43c62d3aa",
+      "slug": "vip-bhai-ke-ghar-ups-hai-bijli-gayi-to",
+      "post_id": "btNtlxOFin4",
+      "url": "https://youtube.com/shorts/btNtlxOFin4",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-25T21:25:15+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "6g4o3lOKyDUASQ9iaaP4Pst_l94",
+        "id": "btNtlxOFin4",
+        "snippet": {
+          "publishedAt": "2026-12-25T16:25:13Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ke ghar UPS hai... bijli gayi to? 😂",
+          "description": "VIP Bhai ke ghar UPS hai... bijli gayi to? 😂\n\nLoad shedding mein aap ka UPS chalta hai? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #LoadShedding #Bijli #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/btNtlxOFin4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/btNtlxOFin4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/btNtlxOFin4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Bijli",
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "LoadShedding",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ke ghar UPS hai... bijli gayi to? 😂",
+            "description": "VIP Bhai ke ghar UPS hai... bijli gayi to? 😂\n\nLoad shedding mein aap ka UPS chalta hai? Comment karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #LoadShedding #Bijli #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
