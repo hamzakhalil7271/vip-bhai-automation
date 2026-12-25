@@ -1,10 +1,16 @@
 {
  "id": "ep010",
- "title": "VIP Bhai diet pe hai... jeb mein kya mila? 😂",
+ "title": "VIP Bhai sirf salad khata hai... haath mein kya hai? 😂",
+ "hook": "DIET YA DHOKA?",
+ "question": "Aap ka diet kitne ghante chalta hai? Sach batao! 👇",
+ "tags": [
+  "Diet",
+  "Burger"
+ ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
@@ -17,16 +23,13 @@
    "fx": [
     "jump"
    ],
-   "sfx": [
-    "boing"
-   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Main ab strict diet pe hun, sirf salad!",
-   "ur": "میں اب سخت ڈائٹ پہ ہوں، صرف سلاد!"
+   "say": "Ab sirf salad! Body banani hai!",
+   "ur": "اب صرف سلاد! باڈی بنانی ہے!"
   },
   {
    "who": "girl",
@@ -37,15 +40,12 @@
     "jump"
    ],
    "cam": "speaker",
-   "sfx": [
-    "boing"
-   ],
    "listener": {
     "pose": "idle",
     "expr": "smug"
    },
-   "say": "Wah! Kitne din se?",
-   "ur": "واہ! کتنے دن سے؟"
+   "say": "Wah! Kab se diet pe ho?",
+   "ur": "واہ! کب سے ڈائٹ پہ ہو؟"
   },
   {
    "who": "vip",
@@ -59,42 +59,8 @@
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Poore do ghante se! Iron will hai mera.",
-   "ur": "پورے دو گھنٹے سے! آئرن ول ہے میرا۔"
-  },
-  {
-   "who": "girl",
-   "pose": "point",
-   "eyes": "sus",
-   "expr": "open",
-   "cam": "speaker",
-   "listener": {
-    "pose": "glasses",
-    "expr": "smug"
-   },
-   "say": "Phir tumhari jeb se cheese ki khushboo kyun aa rahi hai?",
-   "ur": "پھر تمہاری جیب سے چیز کی خوشبو کیوں آ رہی ہے؟"
-  },
-  {
-   "who": "vip",
-   "pose": "hands_up",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "tremble"
-   ],
-   "voice": "panic",
-   "cam": "punch",
-   "sfx": [
-    "scratch"
-   ],
-   "listener": {
-    "pose": "cheeks",
-    "eyes": "wide",
-    "expr": "open"
-   },
-   "say": "Kaun si jeb? Meri koi jeb nahi hai!",
-   "ur": "کون سی جیب؟ میری کوئی جیب نہیں ہے!",
+   "say": "Poore do ghante se! Iron will!",
+   "ur": "پورے دو گھنٹے سے! آئرن وِل!",
    "events": [
     {
      "do": "appear",
@@ -115,8 +81,12 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    "boing"
+    [
+     "boing",
+     0.25
+    ]
    ],
+   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -126,8 +96,8 @@
      "tremble"
     ]
    },
-   "say": "Yeh haath mein kya hai? Double cheese burger!",
-   "ur": "یہ ہاتھ میں کیا ہے؟ ڈبل چیز برگر!"
+   "say": "Toh yeh double cheese burger kya hai?",
+   "ur": "تو یہ ڈبل چیز برگر کیا ہے؟"
   },
   {
    "who": "vip",
@@ -147,8 +117,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Yeh... salad hai, burger ke kapde pehne hue.",
-   "ur": "یہ... سلاد ہے، برگر کے کپڑے پہنے ہوئے۔"
+   "say": "Yeh salad hai! Bas... burger ke kapde pehne hain.",
+   "ur": "یہ سلاد ہے! بس... برگر کے کپڑے پہنے ہیں۔"
   },
   {
    "who": "girl",
@@ -169,8 +139,24 @@
      "tremble"
     ]
    },
-   "say": "Salad mein double cheese? Sharam karo!",
-   "ur": "سلاد میں ڈبل چیز؟ شرم کرو!"
+   "say": "Salad mein cheese, sauce aur kabab?",
+   "ur": "سلاد میں چیز، ساس اور کباب؟"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Haan! Teen salad, ek bun mein!",
+   "ur": "ہاں! تین سلاد، ایک بن میں!"
   },
   {
    "who": "girl",
@@ -183,19 +169,16 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Diet VIP: din mein salad, raat ko burger!",
-   "ur": "ڈائٹ وی آئی پی: دن میں سلاد، رات کو برگر!"
+   "say": "Diet VIP: din mein salad, raat ko poora burger!",
+   "ur": "ڈائٹ وی آئی پی: دن میں سلاد، رات کو پورا برگر!"
   }
- ],
- "hook": "SIRF SALAD?",
- "question": "Aap ka diet kitne din chalta hai? Sach batao! 👇",
- "tags": [
-  "Diet",
-  "Burger"
  ]
 }

@@ -1,166 +1,180 @@
 {
  "id": "rs07",
- "title": "VIP Bhai ka exam ka plan... raat ko kya kiya? 😂",
- "hook": "EXAM KI TAYYARI?",
- "question": "Exam se pehli raat aap kya karte ho? Sach batao! 👇",
+ "title": "VIP Bhai ka raat bhar parhai ka plan... subah kya nikla? 😂",
+ "hook": "RAAT BHAR PARHAI?",
+ "question": "Exam se pehli raat aap kya karte ho? Sach! 👇",
  "tags": [
   "Exam",
-  "Students"
+  "Parhai"
  ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "say": "Kal exam hai, aaj raat poori kitaab parhunga!",
-   "ur": "کل امتحان ہے، آج رات پوری کتاب پڑھوں گا!",
-   "pose": "hold_up",
+   "pose": "hands_hips",
    "eyes": "normal",
    "expr": "smug",
-   "cam": "wide",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
    "voice": "cool",
-   "sfx": [
-    "pop"
+   "cam": "speaker",
+   "fx": [
+    "jump"
    ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Aaj raat bhar parhai! Kal topper pakka!",
+   "ur": "آج رات بھر پڑھائی! کل ٹاپر پکا!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Tum? Raat bhar? Kitaab khuli bhi hai?",
+   "ur": "تم؟ رات بھر؟ کتاب کھلی بھی ہے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Kitaab ke neeche phone nahi hai, pakka!",
+   "ur": "کتاب کے نیچے فون نہیں ہے، پکا!",
    "events": [
     {
      "do": "appear",
      "who": "vip",
-     "item": "paper"
+     "item": "phone"
     }
    ]
   },
   {
    "who": "girl",
-   "say": "Poori kitaab? Ek raat mein?",
-   "ur": "پوری کتاب؟ ایک رات میں؟",
-   "pose": "think",
-   "eyes": "sus",
-   "expr": "open",
-   "cam": "speaker",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
    "sfx": [
-    "dundun"
-   ]
+    "scratch",
+    [
+     "boing",
+     0.25
+    ]
+   ],
+   "pad": 0.35,
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Raat bhar cartoon dekhe tum ne!",
+   "ur": "رات بھر کارٹون دیکھے تم نے!"
   },
   {
    "who": "vip",
-   "say": "VIP dimaagh hai! Ek nazar, sab yaad!",
-   "ur": "وی آئی پی دماغ ہے! ایک نظر، سب یاد!",
-   "pose": "glasses",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Science ke cartoon the! Bohat educational!",
+   "ur": "سائنس کے کارٹون تھے! بہت ایجوکیشنل!"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
    "eyes": "normal",
    "expr": "smug",
-   "cam": "speaker",
+   "voice": "cool",
+   "sfx": [
+    [
+     "pop",
+     0.0
+    ],
+    [
+     "whoosh",
+     0.6
+    ]
+   ],
    "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
+    "pose": "offer",
+    "eyes": "wide"
    },
-   "voice": "cool"
+   "say": "Aur result bhi aa gaya...",
+   "ur": "اور رزلٹ بھی آ گیا...",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "paper"
+    },
+    {
+     "do": "give",
+     "item": "paper",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
   },
   {
    "who": "girl",
-   "say": "To phir subah tak kitna parha?",
-   "ur": "تو پھر صبح تک کتنا پڑھا؟",
-   "pose": "cross",
-   "eyes": "sus",
-   "expr": "frown",
-   "cam": "speaker",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
-   }
-  },
-  {
-   "who": "vip",
-   "say": "Pehla page... phir phone pe sirf paanch minute.",
-   "ur": "پہلا صفحہ... پھر فون پہ صرف پانچ منٹ۔",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "cam": "punch",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
    },
-   "voice": "panic",
-   "fx": [
-    "sweat"
-   ],
-   "sfx": [
-    "trombone"
-   ],
-   "glasses": "up"
-  },
-  {
-   "who": "girl",
-   "say": "Paanch minute? Ab to subah ho gayi!",
-   "ur": "پانچ منٹ؟ اب تو صبح ہو گئی!",
-   "pose": "point",
-   "eyes": "wide",
-   "expr": "shout",
-   "cam": "wide",
-   "listener": {
-    "pose": "hands_up",
-    "eyes": "wide",
-    "expr": "nervous"
-   },
-   "voice": "shout",
-   "fx": [
-    "anger"
-   ],
-   "dx": -110
-  },
-  {
-   "who": "vip",
-   "say": "Koi baat nahi! Paper mein bhi pehla page hi aayega!",
-   "ur": "کوئی بات نہیں! پیپر میں بھی پہلا صفحہ ہی آئے گا!",
-   "pose": "shrug",
-   "eyes": "normal",
-   "expr": "nervous",
-   "cam": "speaker",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "panic",
-   "fx": [
-    "sweat"
-   ]
-  },
-  {
-   "who": "girl",
-   "say": "Hahaha! VIP dimaagh, zero tayyari!",
-   "ur": "ہاہاہا! وی آئی پی دماغ، زیرو تیاری!",
-   "pose": "belly",
-   "eyes": "happy",
-   "expr": "laugh",
-   "cam": "wide",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "laugh",
-   "fx": [
-    "laugh"
-   ],
-   "pad": 0.6
+   "say": "Topper pakka: zero se bhi neeche!",
+   "ur": "ٹاپر پکا: زیرو سے بھی نیچے!"
   }
  ]
 }

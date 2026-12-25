@@ -1,163 +1,152 @@
 {
  "id": "rs04",
- "title": "VIP Bhai cricket mein hero... phir pehli ball? 😂",
- "hook": "SIXER YA OUT?",
- "question": "Gali cricket mein aap kis number pe khelte ho? 👇",
+ "title": "VIP Bhai team ka captain... pehli ball pe kya hua? 😂",
+ "hook": "CAPTAIN YA ZERO?",
+ "question": "Aap ki gali team ka sabse bara \"captain\" kaun hai? 👇",
  "tags": [
   "Cricket",
-  "GaliCricket"
+  "Captain"
  ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "say": "Aaj ke match mein main chhakke maarunga!",
-   "ur": "آج کے میچ میں میں چھکے ماروں گا!",
-   "pose": "arms_up",
+   "pose": "hands_hips",
    "eyes": "normal",
    "expr": "smug",
-   "cam": "wide",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
    "voice": "cool",
+   "cam": "speaker",
    "fx": [
     "jump"
    ],
-   "sfx": [
-    "pop"
-   ]
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Aaj se main team ka captain! Century pakki!",
+   "ur": "آج سے میں ٹیم کا کیپٹن! سنچری پکی!"
   },
   {
    "who": "girl",
-   "say": "Pichhli dafa to zero pe out hue the!",
-   "ur": "پچھلی دفعہ تو زیرو پہ آؤٹ ہوئے تھے!",
-   "pose": "cross",
-   "eyes": "sus",
-   "expr": "grin",
-   "cam": "speaker",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "sfx": [
-    "dundun"
-   ]
-  },
-  {
-   "who": "vip",
-   "say": "Woh practice thi! Aaj asli VIP batting!",
-   "ur": "وہ پریکٹس تھی! آج اصلی وی آئی پی بیٹنگ!",
-   "pose": "glasses",
-   "eyes": "normal",
-   "expr": "smug",
-   "cam": "speaker",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "cool"
-  },
-  {
-   "who": "girl",
-   "say": "Achha? To score kya hua?",
-   "ur": "اچھا؟ تو اسکور کیا ہوا؟",
    "pose": "think",
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
    "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous"
-   }
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Pichli dafa to pehli ball pe out the.",
+   "ur": "پچھلی دفعہ تو پہلی بال پہ آؤٹ تھے۔"
   },
   {
    "who": "vip",
-   "say": "Pehli ball pe... padosi ka sheesha toot gaya.",
-   "ur": "پہلی بال پہ... پڑوسی کا شیشہ ٹوٹ گیا۔",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "cam": "punch",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
    "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
    },
-   "voice": "panic",
-   "fx": [
-    "sweat"
-   ],
-   "sfx": [
-    "thud",
-    "trombone"
-   ],
-   "glasses": "up"
+   "say": "Woh practice thi! Aaj asli VIP!",
+   "ur": "وہ پریکٹس تھی! آج اصلی وی آئی پی!"
   },
   {
    "who": "girl",
-   "say": "Aur ball kahan hai?",
-   "ur": "اور بال کہاں ہے؟",
-   "pose": "hands_hips",
+   "pose": "point",
    "eyes": "wide",
-   "expr": "open",
-   "cam": "speaker",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "scratch",
+    [
+     "boing",
+     0.25
+    ]
+   ],
+   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
-    "expr": "nervous"
-   }
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Out! Phir pehli ball pe!",
+   "ur": "آؤٹ! پھر پہلی بال پہ!"
   },
   {
    "who": "vip",
-   "say": "Padosi ke paas... aur woh Abbu ko bula rahe hain!",
-   "ur": "پڑوسی کے پاس... اور وہ ابو کو بلا رہے ہیں!",
-   "pose": "hands_up",
+   "pose": "scratch",
    "eyes": "wide",
-   "expr": "open",
-   "cam": "speaker",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "panic",
+   "expr": "nervous",
    "fx": [
-    "tremble"
+    "sweat"
    ],
-   "glasses": "up"
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Ball ne dhoka diya! Seedhi aa gayi!",
+   "ur": "بال نے دھوکا دیا! سیدھی آ گئی!"
   },
   {
-   "gag": "chappal",
-   "text": "ABBU AA GAYE!"
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Captain ka kaam khelna nahi, cheekhna hai!",
+   "ur": "کیپٹن کا کام کھیلنا نہیں، چیخنا ہے!"
   },
   {
    "who": "girl",
-   "say": "Hahaha! Chhakka nahi, chappal ka chhakka!",
-   "ur": "ہاہاہا! چھکا نہیں، چپل کا چھکا!",
    "pose": "belly",
    "eyes": "happy",
    "expr": "laugh",
-   "cam": "wide",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "laugh",
    "fx": [
     "laugh"
    ],
-   "pad": 0.6
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Century nahi, zero ka captain!",
+   "ur": "سنچری نہیں، زیرو کا کیپٹن!"
   }
  ]
 }

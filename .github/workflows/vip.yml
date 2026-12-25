@@ -75,6 +75,7 @@ jobs:
         if: steps.gate.outputs.go == 'true'
         env:
           VIP_FORCE_WRITER: ${{ github.event.inputs.force_writer == 'true' && '1' || '' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: bash cloud/run.sh "${{ github.event.inputs.mode || 'slot' }}" "${{ github.event.inputs.slot }}"
 
       - name: Save state back to the repo

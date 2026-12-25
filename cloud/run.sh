@@ -18,7 +18,14 @@ if [ -f "$MARKER" ]; then
   V="$(python -c "import json,sys;print((json.load(open(sys.argv[1],encoding='utf-8')).get('video') or {}).get('path',''))" "$MARKER")"
   if [ -n "$V" ] && [ ! -f "$V" ]; then echo "earlier build file is gone: rebuilding"; rm -f "$MARKER"; fi
 fi
-python "$VIP" build --date "$DATE" --slot "$SLOT" || { echo "BUILD FAILED"; exit 1; }
+# build with retries: a voice/render/writer hiccup must not skip the slot; the last try uses a reserve episode
+BUILT=0
+for i in 1 2 3; do
+  if [ "$i" = 3 ]; then export VIP_USE_RESERVE=1; fi
+  if python "$VIP" build --date "$DATE" --slot "$SLOT"; then BUILT=1; break; fi
+  echo "build attempt $i failed; retrying"; sleep $((30 * i))
+done
+[ "$BUILT" = 1 ] || { echo "BUILD FAILED"; exit 1; }
 # keep the episode script (title + lines) in the repo so it can be reviewed later
 OD="$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8')).get('output_dir',''))" "$MARKER" 2>/dev/null)"
 if [ -n "$OD" ] && [ -f "$OD/episode.json" ]; then mkdir -p "$VIP_WS/_state/episodes"; cp "$OD/episode.json" "$VIP_WS/_state/episodes/$DATE-$SLOT.json"; fi

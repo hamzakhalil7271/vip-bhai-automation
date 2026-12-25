@@ -1,10 +1,16 @@
 {
  "id": "ep024",
- "title": "Ammi ne sabzi lene bheja... VIP Bhai ne kya bachat ki? 😂",
+ "title": "Ammi ne sabzi lene bheja... VIP Bhai kya laya? 😂",
+ "hook": "SABZI YA SAMOSE?",
+ "question": "Sabzi ke paison se aap kya khaate the? Sach batao! 👇",
+ "tags": [
+  "Ammi",
+  "Sabzi"
+ ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
@@ -17,50 +23,13 @@
    "fx": [
     "jump"
    ],
-   "sfx": [
-    "boing"
-   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Ammi ne hazar diye, main ne poore paanch sau bachaye!",
-   "ur": "امی نے ہزار دیے، میں نے پورے پانچ سو بچائے!"
-  },
-  {
-   "who": "girl",
-   "pose": "cheeks",
-   "eyes": "happy",
-   "expr": "smile",
-   "fx": [
-    "jump"
-   ],
-   "cam": "speaker",
-   "sfx": [
-    "boing"
-   ],
-   "listener": {
-    "pose": "idle",
-    "expr": "smug"
-   },
-   "say": "Wah! Itni bachat kaise?",
-   "ur": "واہ! اتنی بچت کیسے؟"
-  },
-  {
-   "who": "vip",
-   "pose": "glasses",
-   "eyes": "normal",
-   "expr": "smug",
-   "voice": "cool",
-   "cam": "speaker",
-   "listener": {
-    "pose": "think",
-    "eyes": "sus",
-    "expr": "frown"
-   },
-   "say": "Bargaining! Sabzi wala ro pada.",
-   "ur": "بارگیننگ! سبزی والا رو پڑا۔"
+   "say": "Ammi ke hazar mein se paanch sau bachaye!",
+   "ur": "امی کے ہزار میں سے پانچ سو بچائے!"
   },
   {
    "who": "girl",
@@ -72,8 +41,8 @@
     "pose": "glasses",
     "expr": "smug"
    },
-   "say": "Achha, phir baaki paanch sau kahan hain?",
-   "ur": "اچھا، پھر باقی پانچ سو کہاں ہیں؟"
+   "say": "Wah! Kaise? Aur sabzi kahan hai?",
+   "ur": "واہ! کیسے؟ اور سبزی کہاں ہے؟"
   },
   {
    "who": "vip",
@@ -93,8 +62,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Woh... bachat ki khushi mein samose kha liye.",
-   "ur": "وہ... بچت کی خوشی میں سموسے کھا لیے۔"
+   "say": "Bachat ki khushi mein... samose kha liye.",
+   "ur": "بچت کی خوشی میں... سموسے کھا لیے۔"
   },
   {
    "who": "girl",
@@ -108,8 +77,12 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    "boing"
+    [
+     "boing",
+     0.25
+    ]
    ],
+   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -119,29 +92,24 @@
      "tremble"
     ]
    },
-   "say": "Paanch sau ke samose? Aur sabzi kahan hai?",
-   "ur": "پانچ سو کے سموسے؟ اور سبزی کہاں ہے؟"
+   "say": "Hazar ke samose? Aur sabzi zero?",
+   "ur": "ہزار کے سموسے؟ اور سبزی زیرو؟"
   },
   {
    "who": "vip",
-   "pose": "hands_up",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "tremble"
-   ],
-   "voice": "panic",
-   "cam": "punch",
-   "sfx": [
-    "scratch"
-   ],
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
    "listener": {
-    "pose": "cheeks",
-    "eyes": "wide",
-    "expr": "open"
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
    },
-   "say": "Sabzi... samose mein aaloo tha na!",
-   "ur": "سبزی... سموسے میں آلو تھا نا!"
+   "say": "Samose mein aaloo, matar, pyaaz! Teen sabziyan!",
+   "ur": "سموسے میں آلو، مٹر، پیاز! تین سبزیاں!"
   },
   {
    "gag": "chappal",
@@ -158,19 +126,16 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Bachat VIP: sabzi zero, samose full!",
-   "ur": "بچت وی آئی پی: سبزی زیرو، سموسے فل!"
+   "say": "Bachat VIP: paise zero, samose full!",
+   "ur": "بچت وی آئی پی: پیسے زیرو، سموسے فُل!"
   }
- ],
- "hook": "BACHAT KI?",
- "question": "Sabzi ke paison se aap kya khaate the? Sach batao! 👇",
- "tags": [
-  "Ammi",
-  "Sabzi"
  ]
 }

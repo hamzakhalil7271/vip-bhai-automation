@@ -1,166 +1,165 @@
 {
  "id": "rs08",
- "title": "VIP Bhai ki nayi gaari... chabi lagi to? 😂",
+ "title": "VIP Bhai ki nayi gaari... chaabi lagi to? 😂",
  "hook": "NAYI GAARI?",
- "question": "Aap ke dost mein bhi aisa show-off hai? Tag karo! 👇",
+ "question": "Aap ke dost ki \"nayi gaari\" kaisi hai? Tag! 👇",
  "tags": [
-  "Car",
-  "ShowOff"
+  "Gaari",
+  "Car"
  ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "say": "Neeche dekho! Meri nayi gaari khadi hai!",
-   "ur": "نیچے دیکھو! میری نئی گاڑی کھڑی ہے!",
-   "pose": "point",
+   "pose": "hands_hips",
    "eyes": "normal",
    "expr": "smug",
-   "cam": "wide",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
    "voice": "cool",
+   "cam": "speaker",
    "fx": [
     "jump"
    ],
-   "sfx": [
-    "pop"
-   ]
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Nayi gaari li! Aaj tumhe long drive pe le jaunga!",
+   "ur": "نئی گاڑی لی! آج تمہیں لانگ ڈرائیو پہ لے جاؤں گا!"
   },
   {
    "who": "girl",
-   "say": "Sach mein? Chalo phir chakkar lagate hain!",
-   "ur": "سچ میں؟ چلو پھر چکر لگاتے ہیں!",
    "pose": "cheeks",
    "eyes": "happy",
-   "expr": "open",
-   "cam": "speaker",
-   "listener": {
-    "pose": "glasses",
-    "eyes": "normal",
-    "expr": "smug"
-   },
-   "sfx": [
-    "boing"
-   ]
-  },
-  {
-   "who": "vip",
-   "say": "Bilkul! VIP log gaari mein hi ghoomte hain!",
-   "ur": "بالکل! وی آئی پی لوگ گاڑی میں ہی گھومتے ہیں!",
-   "pose": "glasses",
-   "eyes": "normal",
-   "expr": "smug",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
    "cam": "speaker",
    "listener": {
     "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
+    "expr": "smug"
    },
-   "voice": "cool"
+   "say": "Sach? Chalo, chaabi lagao!",
+   "ur": "سچ؟ چلو، چابی لگاؤ!"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "VIP gaari chaabi se nahi, dhakke se chalti hai!",
+   "ur": "وی آئی پی گاڑی چابی سے نہیں، دھکے سے چلتی ہے!"
   },
   {
    "who": "girl",
-   "say": "To chabi kahan hai?",
-   "ur": "تو چابی کہاں ہے؟",
-   "pose": "think",
-   "eyes": "sus",
-   "expr": "frown",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "scratch",
+    [
+     "boing",
+     0.25
+    ]
+   ],
+   "pad": 0.35,
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Matlab dhakka main lagaungi?",
+   "ur": "مطلب دھکا میں لگاؤں گی؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
    "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Long drive! Tum dhakka, main steering!",
+   "ur": "لانگ ڈرائیو! تم دھکا، میں سٹیئرنگ!"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Gaari nayi hai ya Abbu ki purani?",
+   "ur": "گاڑی نئی ہے یا ابو کی پرانی؟"
+  },
+  {
+   "gag": "chappal",
+   "text": "ABBU KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "voice": "laugh",
+   "cam": "wide",
+   "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "sfx": [
-    "dundun"
-   ]
-  },
-  {
-   "who": "vip",
-   "say": "Chabi... woh gaari ka maalik le gaya.",
-   "ur": "چابی... وہ گاڑی کا مالک لے گیا۔",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "cam": "punch",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "panic",
-   "fx": [
-    "sweat"
-   ],
-   "sfx": [
-    "trombone"
-   ],
-   "glasses": "up"
-  },
-  {
-   "who": "girl",
-   "say": "Maalik? Yani gaari tumhari hai hi nahi!",
-   "ur": "مالک؟ یعنی گاڑی تمہاری ہے ہی نہیں!",
-   "pose": "hands_hips",
-   "eyes": "angry",
-   "expr": "shout",
-   "cam": "wide",
-   "listener": {
-    "pose": "hands_up",
-    "eyes": "wide",
-    "expr": "nervous"
-   },
-   "voice": "shout",
-   "fx": [
-    "anger"
-   ],
-   "dx": -110
-  },
-  {
-   "who": "vip",
-   "say": "Maine bas us ke saath selfie li thi!",
-   "ur": "میں نے بس اس کے ساتھ سیلفی لی تھی!",
-   "pose": "hands_up",
-   "eyes": "wide",
-   "expr": "open",
-   "cam": "speaker",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "panic",
-   "fx": [
-    "tremble"
-   ],
-   "glasses": "up"
-  },
-  {
-   "who": "girl",
-   "say": "Hahaha! Gaari zero, selfie hero!",
-   "ur": "ہاہاہا! گاڑی زیرو، سیلفی ہیرو!",
-   "pose": "belly",
-   "eyes": "happy",
-   "expr": "laugh",
-   "cam": "wide",
-   "listener": {
-    "pose": "idle",
-    "eyes": "normal",
-    "expr": "smile"
-   },
-   "voice": "laugh",
-   "fx": [
-    "laugh"
-   ],
-   "pad": 0.6
+   "say": "Long drive: Abbu ki gaari, VIP ki pitai!",
+   "ur": "لانگ ڈرائیو: ابو کی گاڑی، وی آئی پی کی پٹائی!"
   }
  ]
 }

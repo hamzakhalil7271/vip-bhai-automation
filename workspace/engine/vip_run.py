@@ -60,10 +60,10 @@ def sanitize(ep):
     """Make any episode (hand-written or AI-written) safe for the renderer."""
     out = {'id': str(ep.get('id') or ''), 'title': str(ep.get('title') or 'VIP Bhai')[:70], 'beats': []}
     beats = ep.get('beats') or []
-    if not beats or not beats[0].get('walk_in'): out['beats'].append({'walk_in': 'vip', 'dur': 1.6, 'cam': 'wide'})
+    if not beats or not beats[0].get('walk_in'): out['beats'].append({'walk_in': 'vip', 'dur': 0.45, 'cam': 'wide'})
     holding = {'vip': None, 'girl': None}; n = 0
     for b in beats:
-        if b.get('walk_in'): out['beats'].append({'walk_in': 'vip', 'dur': 1.6, 'cam': 'wide'}); continue
+        if b.get('walk_in'): out['beats'].append({'walk_in': 'vip', 'dur': 0.45, 'cam': 'wide'}); continue
         if b.get('gag') in ('chappal', 'lightsout'):
             g = {'gag': b['gag'], 'dur': 1.9 if b['gag'] == 'chappal' else 2.2, 'text': str(b.get('text') or '')[:24].upper(),
                  'who': 'girl', 'pose': 'cheeks' if b['gag'] == 'chappal' else 'idle', 'eyes': 'shockhands' if b['gag'] == 'chappal' else 'wide',
@@ -118,6 +118,41 @@ def sanitize(ep):
     return out
 
 # ---------------- AI writer (free OpenCode model, same as Faida Funda) ----------------
+# ---------------- Gemini (free API key in GEMINI_API_KEY) with the OpenCode CLI as fallback ----------------
+GEMINI_MODELS = [m.strip() for m in (os.environ.get('VIP_GEMINI_MODELS') or 'gemini-3.8-flash,gemini-3.1-flash-lite,gemini-2.5-flash').split(',') if m.strip()]
+_gem_dead = set()
+
+def gemini(prompt, timeout=120):
+    """Return text from the first Gemini model that answers, or None. The key goes in a header, never in a URL or a log."""
+    key = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not key: return None
+    import urllib.request, urllib.error
+    body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
+                       'generationConfig': {'temperature': 1.0, 'responseMimeType': 'application/json'}}).encode()
+    for m in GEMINI_MODELS:
+        if m in _gem_dead: continue
+        req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent', data=body,
+                                     headers={'Content-Type': 'application/json', 'x-goog-api-key': key})
+        for a in range(2):
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r: d = json.loads(r.read().decode('utf-8'))
+                txt = ''.join(pt.get('text', '') for c in d.get('candidates', [])[:1] for pt in (c.get('content') or {}).get('parts', []))
+                if txt.strip(): log(f'gemini {m} ok'); return txt
+                log(f'gemini {m}: empty answer'); break
+            except urllib.error.HTTPError as e:
+                log(f'gemini {m}: http {e.code}')
+                if e.code in (400, 403, 404): _gem_dead.add(m); break
+                time.sleep(8 * (a + 1))
+            except Exception as e:
+                log(f'gemini {m}: {type(e).__name__}'); time.sleep(5)
+    return None
+
+def ask_llm(pv, binary, model, prompt, work, timeout):
+    """Gemini first, then the free OpenCode model. Returns {'ok', 'text', ...} like _run_cli."""
+    txt = gemini(prompt)
+    if txt: return {'ok': True, 'text': txt, 'via': 'gemini'}
+    res = pv._run_cli(binary, model, prompt, work, timeout); res['via'] = 'opencode'; return res
+
 def write_episode(used_titles):
     sys.path.insert(0, str(FAIDA / '_pipeline' / 'authoring'))
     from mfm_authoring import provider as pv
@@ -125,14 +160,14 @@ def write_episode(used_titles):
     pcfg = pv.load_provider_config(FAIDA)
     binary = (fcfg.get('runtime') or {}).get('opencode_cli') or pv.resolve_binary(pcfg)
     model = pcfg.get('model') or pv.DEFAULT_MODEL
-    ex1 = rj(ENGINE / 'backlog' / 'ep005.json'); ex2 = rj(ENGINE / 'backlog' / 'ep007.json')
+    ex1 = rj(ENGINE / 'backlog' / 'ep008.json'); ex2 = rj(ENGINE / 'backlog' / 'ep014.json')
     prompt = (ENGINE / 'writer_prompt.txt').read_text(encoding='utf-8')
     prompt = prompt.replace('{{USED}}', '\n'.join('- ' + t for t in used_titles[-60:]) or '- (none)')
     prompt = prompt.replace('{{EX1}}', json.dumps(ex1, ensure_ascii=False)).replace('{{EX2}}', json.dumps(ex2, ensure_ascii=False))
     work = STATE / 'writer-work'; work.mkdir(parents=True, exist_ok=True)
     feedback = ''; best = None
     for attempt in range(1, 4):
-        res = pv._run_cli(binary, model, prompt.replace('{{FEEDBACK}}', feedback), work, 300)
+        res = ask_llm(pv, binary, model, prompt.replace('{{FEEDBACK}}', feedback), work, 300)
         if not res.get('ok'):
             log(f'writer attempt {attempt} failed: code={res.get("code")} {res.get("errors")} stderr={(res.get("stderr_tail") or "")[-300:]!r}'); time.sleep(5); continue
         try:
@@ -152,8 +187,12 @@ def write_episode(used_titles):
     raise RuntimeError('AI writer failed 3 times')
 
 JUDGE = """You are a strict comedy editor for a Pakistani Urdu family comedy Shorts channel (VIP Bhai, a show-off who gets exposed by his smart friend).
-Score this 25-35 second script from 1 to 10 for how funny and share-worthy it is for a Pakistani audience. Be harsh: 5 = average, 7 = good enough to post, 9 = viral.
-Check: is the situation relatable daily life? Is the twist a visible surprise? Is VIP's excuse funny? Is the last line a quotable roast that calls back the first brag? Any boring filler lines? Does it make sense?
+Score this 20-28 second script from 1 to 10 for how funny and share-worthy it is for a Pakistani audience. Be harsh: 5 = average, 7 = good enough to post, 9 = viral.
+Score it LOW (5 or less) if any of these fail:
+1. The hook is a short clear QUESTION that names the conflict (e.g. "BIRYANI YA BURGER?").
+2. There is a VISUAL twist (item reveal, chappal, lights out, zoom) that reverses the brag, not just a line saying "you lied".
+3. The LAST line roasts and calls back VIP's FIRST brag.
+Also check: relatable daily-life situation, VIP's excuse is itself funny (rule of three works well), no filler lines, 6-8 short lines.
 Reply with ONLY JSON: {"score": <1-10>, "fix": "<one or two sentences on what would make it funnier>"}
 
 SCRIPT:
@@ -162,7 +201,7 @@ SCRIPT:
 def judge_episode(pv, binary, model, ep, work):
     lines = '\n'.join((f"{b['who']}: {b['say']}" if 'line' in b else f"[{b['gag']}: {b.get('text','')}]") for b in ep['beats'] if 'line' in b or 'gag' in b)
     try:
-        res = pv._run_cli(binary, model, JUDGE + 'Title: ' + ep['title'] + '\n' + lines, work, 180)
+        res = ask_llm(pv, binary, model, JUDGE + 'Hook: ' + ep.get('hook', '') + ' | Title: ' + ep['title'] + '\n' + lines, work, 180)
         j = pv.extract_json_object(res.get('text') or '')
         return max(1, min(10, int(float(j.get('score', 0))))), str(j.get('fix') or '')[:400]
     except Exception as e:
@@ -177,6 +216,9 @@ def next_episode():
             if ep and ep.get('id') and ep['id'] not in used['ids'] and ep.get('title') not in used['titles']:
                 return sanitize(ep)
         return None
+    if os.environ.get('VIP_USE_RESERVE'):
+        ep = unused('reserve')
+        if ep: log('using a reserve episode after a failed build'); return ep
     if not os.environ.get('VIP_FORCE_WRITER'):
         ep = unused('backlog')
         if ep: return ep

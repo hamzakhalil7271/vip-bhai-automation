@@ -1,10 +1,16 @@
 {
  "id": "ep012",
- "title": "VIP Bhai ka gali cricket mein chakka... ball kahan gayi? 😂",
+ "title": "VIP Bhai ka gali mein chakka... ball kahan giri? 😂",
+ "hook": "CHAKKA YA KHIRKI?",
+ "question": "Gali cricket mein khirki kis ne todi thi? Tag karo! 👇",
+ "tags": [
+  "Cricket",
+  "Gali"
+ ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
@@ -17,50 +23,13 @@
    "fx": [
     "jump"
    ],
-   "sfx": [
-    "boing"
-   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Aaj gali mein main ne aisa chakka maara!",
-   "ur": "آج گلی میں میں نے ایسا چھکا مارا!"
-  },
-  {
-   "who": "girl",
-   "pose": "cheeks",
-   "eyes": "happy",
-   "expr": "smile",
-   "fx": [
-    "jump"
-   ],
-   "cam": "speaker",
-   "sfx": [
-    "boing"
-   ],
-   "listener": {
-    "pose": "idle",
-    "expr": "smug"
-   },
-   "say": "Kitna door gayi ball?",
-   "ur": "کتنی دور گئی بال؟"
-  },
-  {
-   "who": "vip",
-   "pose": "glasses",
-   "eyes": "normal",
-   "expr": "smug",
-   "voice": "cool",
-   "cam": "speaker",
-   "listener": {
-    "pose": "think",
-    "eyes": "sus",
-    "expr": "frown"
-   },
-   "say": "Seedhi aasmaan mein! Aaj tak wapas nahi aayi.",
-   "ur": "سیدھی آسمان میں! آج تک واپس نہیں آئی۔"
+   "say": "Aaj aisa chakka maara, ball aasmaan mein!",
+   "ur": "آج ایسا چھکا مارا، بال آسمان میں!"
   },
   {
    "who": "girl",
@@ -68,15 +37,12 @@
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
-   "sfx": [
-    "dundun"
-   ],
    "listener": {
     "pose": "hands_hips",
     "expr": "smug"
    },
-   "say": "Achha? Aur Uncle ki khirki kis ne todi?",
-   "ur": "اچھا؟ اور انکل کی کھڑکی کس نے توڑی؟"
+   "say": "Achha? Phir Uncle ki khirki kis ne todi?",
+   "ur": "اچھا؟ پھر انکل کی کھڑکی کس نے توڑی؟"
   },
   {
    "who": "vip",
@@ -88,9 +54,6 @@
    ],
    "voice": "panic",
    "cam": "punch",
-   "sfx": [
-    "scratch"
-   ],
    "listener": {
     "pose": "cheeks",
     "eyes": "wide",
@@ -111,8 +74,12 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    "boing"
+    [
+     "boing",
+     0.25
+    ]
    ],
+   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -122,8 +89,8 @@
      "tremble"
     ]
    },
-   "say": "Abhi to bola chakka tum ne maara!",
-   "ur": "ابھی تو بولا چھکا تم نے مارا!"
+   "say": "Abhi bola chakka tum ne maara!",
+   "ur": "ابھی بولا چھکا تم نے مارا!"
   },
   {
    "who": "vip",
@@ -143,8 +110,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Woh... ball ne khud direction badli!",
-   "ur": "وہ... بال نے خود ڈائریکشن بدلی!"
+   "say": "Chakka maine maara... khirki ball ne todi!",
+   "ur": "چھکا میں نے مارا... کھڑکی بال نے توڑی!"
   },
   {
    "gag": "chappal",
@@ -161,19 +128,16 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Ball aasmaan mein nahi, Uncle ke ghar mein!",
-   "ur": "بال آسمان میں نہیں، انکل کے گھر میں!"
+   "say": "Ball aasmaan mein nahi, Uncle ke drawing room mein!",
+   "ur": "بال آسمان میں نہیں، انکل کے ڈرائنگ روم میں!"
   }
- ],
- "hook": "CHAKKA YA DHOKA?",
- "question": "Gali cricket mein khirki kis ne todi thi? Tag karo! 👇",
- "tags": [
-  "Cricket",
-  "Gali"
  ]
 }

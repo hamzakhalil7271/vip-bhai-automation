@@ -1,10 +1,16 @@
 {
  "id": "ep021",
- "title": "Mehmaan aaye to VIP Bhai ne biscuit bachaye... dabba khola to? 😂",
+ "title": "VIP Bhai ne mehmaanon se biscuit bachaye... dabbe mein kya? 😂",
+ "hook": "BISCUIT KAHAN GAYE?",
+ "question": "Mehmaanon wale biscuit kaun khata hai aap ke ghar? 👇",
+ "tags": [
+  "Mehmaan",
+  "Biscuit"
+ ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 1.6,
+   "dur": 0.45,
    "cam": "wide"
   },
   {
@@ -17,16 +23,13 @@
    "fx": [
     "jump"
    ],
-   "sfx": [
-    "boing"
-   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Mehmaan aaye, par main ne saare biscuit bacha liye!",
-   "ur": "مہمان آئے، پر میں نے سارے بسکٹ بچا لیے!"
+   "say": "Mehmaan aaye, par saare biscuit bacha liye!",
+   "ur": "مہمان آئے، پر سارے بسکٹ بچا لیے!"
   },
   {
    "who": "girl",
@@ -37,15 +40,12 @@
     "jump"
    ],
    "cam": "speaker",
-   "sfx": [
-    "boing"
-   ],
    "listener": {
     "pose": "idle",
     "expr": "smug"
    },
-   "say": "Shabash! Kahan rakhe hain?",
-   "ur": "شاباش! کہاں رکھے ہیں؟"
+   "say": "Shabash! Kahan hain?",
+   "ur": "شاباش! کہاں ہیں؟"
   },
   {
    "who": "vip",
@@ -53,12 +53,22 @@
    "eyes": "normal",
    "expr": "smug",
    "voice": "cool",
+   "sfx": [
+    [
+     "pop",
+     0.0
+    ],
+    [
+     "whoosh",
+     0.6
+    ]
+   ],
    "listener": {
     "pose": "offer",
     "eyes": "wide"
    },
-   "say": "Is dabbe mein, VIP locker!",
-   "ur": "اس ڈبے میں، وی آئی پی لاکر!",
+   "say": "VIP locker mein! Lo!",
+   "ur": "وی آئی پی لاکر میں! لو!",
    "events": [
     {
      "do": "appear",
@@ -76,22 +86,6 @@
   },
   {
    "who": "girl",
-   "pose": "think",
-   "eyes": "sus",
-   "expr": "frown",
-   "cam": "speaker",
-   "sfx": [
-    "dundun"
-   ],
-   "listener": {
-    "pose": "hands_hips",
-    "expr": "smug"
-   },
-   "say": "Itna halka kyun hai yeh dabba?",
-   "ur": "اتنا ہلکا کیوں ہے یہ ڈبہ؟"
-  },
-  {
-   "who": "girl",
    "pose": "hold_up",
    "eyes": "wide",
    "expr": "shout",
@@ -101,9 +95,13 @@
    "cam": "punch",
    "voice": "shout",
    "sfx": [
-    "chime",
-    "boing"
+    "scratch",
+    [
+     "boing",
+     0.25
+    ]
    ],
+   "pad": 0.35,
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -112,8 +110,8 @@
      "sweat"
     ]
    },
-   "say": "Is mein to sirf khaali cover hai!",
-   "ur": "اس میں تو صرف خالی کور ہے!",
+   "say": "Khaali cover! Ek bhi biscuit nahi!",
+   "ur": "خالی کور! ایک بھی بسکٹ نہیں!",
    "events": [
     {
      "do": "reveal",
@@ -140,36 +138,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Bachaye the na... mehmaanon se.",
-   "ur": "بچائے تھے نا... مہمانوں سے۔"
-  },
-  {
-   "who": "girl",
-   "pose": "hands_hips",
-   "eyes": "angry",
-   "expr": "shout",
-   "fx": [
-    "anger"
-   ],
-   "voice": "shout",
-   "dx": -110,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Aur khud saare kha gaye!",
-   "ur": "اور خود سارے کھا گئے!",
-   "events": [
-    {
-     "do": "drop",
-     "who": "girl"
-    }
-   ]
+   "say": "Bachaye the na... mehmaanon se!",
+   "ur": "بچائے تھے نا... مہمانوں سے!"
   },
   {
    "who": "vip",
@@ -184,8 +154,8 @@
      "anger"
     ]
    },
-   "say": "Sabse safe jagah... VIP ka pet!",
-   "ur": "سب سے سیف جگہ... وی آئی پی کا پیٹ!"
+   "say": "Sabse safe locker: VIP ka pet!",
+   "ur": "سب سے سیف لاکر: وی آئی پی کا پیٹ!"
   },
   {
    "who": "girl",
@@ -198,19 +168,16 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
+   "sfx": [
+    "rimshot"
+   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Biscuit locker ki chaabi: VIP ka pet!",
-   "ur": "بسکٹ لاکر کی چابی: وی آئی پی کا پیٹ!"
+   "say": "Mehmaan bhookhe, locker full!",
+   "ur": "مہمان بھوکے، لاکر فُل!"
   }
- ],
- "hook": "BISCUIT BACHAYE?",
- "question": "Mehmaanon wale biscuit kaun khata hai aap ke ghar? 👇",
- "tags": [
-  "Mehmaan",
-  "Biscuit"
  ]
 }
