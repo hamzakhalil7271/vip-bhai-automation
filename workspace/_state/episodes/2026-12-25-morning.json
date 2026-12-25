@@ -1,0 +1,265 @@
+{
+ "id": "ep008",
+ "title": "VIP Bhai ne khud biryani banayi... dabba khola to? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Aaj maine khud biryani banayi hai, chef VIP!",
+   "ur": "آج میں نے خود بریانی بنائی ہے، شیف وی آئی پی!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Tum? Kitchen mein? Tumhe to chai nahi aati!",
+   "ur": "تم؟ کچن میں؟ تمہیں تو چائے نہیں آتی!",
+   "line": 1,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Yeh lo, garam garam, pyaar se banayi hai.",
+   "ur": "یہ لو، گرم گرم، پیار سے بنائی ہے۔",
+   "line": 2,
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "box"
+    },
+    {
+     "do": "give",
+     "item": "box",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Khushboo to bilkul hotel wali aa rahi hai...",
+   "ur": "خوشبو تو بالکل ہوٹل والی آ رہی ہے...",
+   "line": 3,
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Yeh biryani hai? Is mein to burger hai!",
+   "ur": "یہ بریانی ہے؟ اس میں تو برگر ہے!",
+   "line": 4,
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ],
+    "glasses": "up"
+   },
+   "events": [
+    {
+     "do": "reveal",
+     "from": "girl",
+     "to": "girl",
+     "item": "burger",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    "chime",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh... yeh biryani burger hai! Naya fusion!",
+   "ur": "وہ... یہ بریانی برگر ہے! نیا فیوژن!",
+   "line": 5,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aur dabbe pe dukaan ka naam likha hai!",
+   "ur": "اور ڈبے پہ دکان کا نام لکھا ہے!",
+   "line": 6,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Dukaan bhi meri hai... dil se!",
+   "ur": "دکان بھی میری ہے... دل سے!",
+   "line": 7,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "cam": "wide",
+   "listener": {},
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Chef VIP: khana dukaan ka, naam apna!",
+   "ur": "شیف وی آئی پی: کھانا دکان کا، نام اپنا!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "KHUD BANAYI?",
+ "question": "Aap ke ghar mein bhi koi \"khud\" khana banata hai? Tag karo! 👇",
+ "tags": [
+  "Biryani",
+  "Khana"
+ ]
+}

@@ -1046,6 +1046,74 @@
       "post_id": "",
       "url": "",
       "detail": "PublishError: facebook start failed: http=401 {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 460, 'fbtrace_id': 'A56olWxkrKsiqdlQ2QXY47Y'}}"
+    },
+    "95718d602f24d2230369354db006755ad3d52791b1cb266fc8c92822297773ac|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-25",
+      "slot": "morning",
+      "sha256": "95718d602f24d2230369354db006755ad3d52791b1cb266fc8c92822297773ac",
+      "slug": "vip-bhai-ne-khud-biryani-banayi-dabba-khola-to",
+      "post_id": "UUR3rgATe8k",
+      "url": "https://youtube.com/shorts/UUR3rgATe8k",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-25T17:14:07+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "OkmzjqA0nH0kw2uj_2VRoAnK9WI",
+        "id": "UUR3rgATe8k",
+        "snippet": {
+          "publishedAt": "2026-12-25T12:14:06Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ne khud biryani banayi... dabba khola to? 😂",
+          "description": "VIP Bhai ne khud biryani banayi... dabba khola to? 😂\n\nAap ke ghar mein bhi koi \"khud\" khana banata hai? Tag karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Biryani #Khana #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/UUR3rgATe8k/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/UUR3rgATe8k/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/UUR3rgATe8k/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Biryani",
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Khana",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ne khud biryani banayi... dabba khola to? 😂",
+            "description": "VIP Bhai ne khud biryani banayi... dabba khola to? 😂\n\nAap ke ghar mein bhi koi \"khud\" khana banata hai? Tag karo! 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Biryani #Khana #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
