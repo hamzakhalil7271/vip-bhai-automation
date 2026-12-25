@@ -1,16 +1,10 @@
 {
  "id": "ep013",
- "title": "VIP Bhai ka \"5G\" phone... WiFi kis ka hai? 😂",
- "hook": "SUPER FAST 5G?",
- "question": "Aap bhi padosi ka WiFi use karte ho? Sach batao! 👇",
- "tags": [
-  "WiFi",
-  "Mobile"
- ],
+ "title": "VIP Bhai ka 5G phone... video kab chali? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,20 +17,16 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Mera phone 5G! Video ek second mein!",
-   "ur": "میرا فون فائیو جی! ویڈیو ایک سیکنڈ میں!",
-   "events": [
-    {
-     "do": "appear",
-     "who": "vip",
-     "item": "phone"
-    }
-   ]
+   "say": "Mera phone 5G hai, video ek second mein!",
+   "ur": "میرا فون فائیو جی ہے، ویڈیو ایک سیکنڈ میں!"
   },
   {
    "who": "girl",
@@ -48,53 +38,44 @@
     "pose": "glasses",
     "expr": "smug"
    },
-   "say": "Chalao phir! Abhi!",
-   "ur": "چلاؤ پھر! ابھی!"
+   "say": "Achha? Chalao zara, abhi!",
+   "ur": "اچھا؟ چلاؤ ذرا، ابھی!"
   },
   {
    "who": "vip",
-   "pose": "glasses",
+   "pose": "offer",
    "eyes": "normal",
    "expr": "smug",
    "voice": "cool",
-   "cam": "speaker",
    "listener": {
-    "pose": "think",
-    "eyes": "sus",
-    "expr": "frown"
+    "pose": "offer",
+    "eyes": "wide"
    },
-   "say": "Bas aa rahi hai... aa rahi hai... aa...",
-   "ur": "بس آ رہی ہے... آ رہی ہے... آ..."
+   "say": "Dekho... bas aa rahi hai... aa rahi hai...",
+   "ur": "دیکھو... بس آ رہی ہے... آ رہی ہے...",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ]
   },
   {
    "who": "girl",
-   "pose": "point",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "shake"
-   ],
-   "cam": "punch",
-   "voice": "shout",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
    "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "dundun"
    ],
-   "pad": 0.35,
    "listener": {
-    "pose": "hands_up",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
+    "pose": "hands_hips",
+    "expr": "smug"
    },
-   "say": "WiFi ka naam hai: \"Chor Mat Karo Uncle\"!",
-   "ur": "وائی فائی کا نام ہے: چوری مت کرو انکل!"
+   "say": "Yeh gola to do minute se ghoom raha hai!",
+   "ur": "یہ گولہ تو دو منٹ سے گھوم رہا ہے!"
   },
   {
    "who": "vip",
@@ -114,8 +95,50 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Uncle ka WiFi nahi... share kar raha hun!",
-   "ur": "انکل کا وائی فائی نہیں... شیئر کر رہا ہوں!"
+   "say": "WiFi wale Uncle so gaye hain shayad.",
+   "ur": "وائی فائی والے انکل سو گئے ہیں شاید۔"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "fx": [
+    "shake"
+   ],
+   "cam": "punch",
+   "voice": "shout",
+   "sfx": [
+    "scratch",
+    "boing"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Matlab tum padosi ka WiFi chura rahe ho!",
+   "ur": "مطلب تم پڑوسی کا وائی فائی چرا رہے ہو!"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Chura nahi raha, share kar raha hun!",
+   "ur": "چرا نہیں رہا، شیئر کر رہا ہوں!"
   },
   {
    "who": "girl",
@@ -150,16 +173,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "5G nahi, Free G VIP!",
-   "ur": "فائیو جی نہیں، فری جی وی آئی پی!"
+   "say": "Free WiFi wala VIP!",
+   "ur": "فری وائی فائی والا وی آئی پی!"
   }
+ ],
+ "hook": "SUPER FAST?",
+ "question": "Aap bhi padosi ka WiFi use karte ho? Sach batao! 👇",
+ "tags": [
+  "WiFi",
+  "Mobile"
  ]
 }

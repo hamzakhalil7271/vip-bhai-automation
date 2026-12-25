@@ -1,16 +1,10 @@
 {
  "id": "ep026",
  "title": "VIP Bhai bhooton se nahi darta... phir bijli gayi 😂",
- "hook": "DAR NAHI LAGTA?",
- "question": "Bijli jaane pe aap ki bhi cheekh nikalti hai? 👇",
- "tags": [
-  "Bhoot",
-  "Bijli"
- ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,16 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Main bhooton se nahi darta! Bhoot mujh se darte hain!",
-   "ur": "میں بھوتوں سے نہیں ڈرتا! بھوت مجھ سے ڈرتے ہیں!"
+   "say": "Main bhooton se bilkul nahi darta, VIP hun!",
+   "ur": "میں بھوتوں سے بالکل نہیں ڈرتا، وی آئی پی ہوں!"
   },
   {
    "who": "girl",
@@ -37,12 +34,30 @@
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
    "listener": {
     "pose": "hands_hips",
     "expr": "smug"
    },
-   "say": "Andhere mein bhi?",
-   "ur": "اندھیرے میں بھی؟"
+   "say": "Pakka? Andhere mein bhi nahi?",
+   "ur": "پکا؟ اندھیرے میں بھی نہیں؟"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Bhoot mujhe dekh ke darte hain!",
+   "ur": "بھوت مجھے دیکھ کے ڈرتے ہیں!"
   },
   {
    "gag": "lightsout",
@@ -58,13 +73,16 @@
    ],
    "voice": "panic",
    "cam": "punch",
+   "sfx": [
+    "scratch"
+   ],
    "listener": {
     "pose": "cheeks",
     "eyes": "wide",
     "expr": "open"
    },
-   "say": "Ammiiii! Bachao! Main chhota sa bacha hun!",
-   "ur": "امیییی! بچاؤ! میں چھوٹا سا بچہ ہوں!"
+   "say": "Ammiiii! Bachao! Koi hai?",
+   "ur": "امیییی! بچاؤ! کوئی ہے؟"
   },
   {
    "who": "girl",
@@ -78,12 +96,8 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -93,8 +107,8 @@
      "tremble"
     ]
    },
-   "say": "Yeh baarik si cheekh kis ki thi?",
-   "ur": "یہ باریک سی چیخ کس کی تھی؟"
+   "say": "Yeh ladkiyon jaisi cheekh kis ki thi?",
+   "ur": "یہ لڑکیوں جیسی چیخ کس کی تھی؟"
   },
   {
    "who": "vip",
@@ -114,8 +128,30 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Bhoot ki! Mujh se dar gaya bechara!",
-   "ur": "بھوت کی! مجھ سے ڈر گیا بیچارہ!"
+   "say": "Woh... bhoot ki thi. Mujh se dar gaya.",
+   "ur": "وہ... بھوت کی تھی۔ مجھ سے ڈر گیا۔"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Bhoot tumhari Ammi ko bula raha tha?",
+   "ur": "بھوت تمہاری امی کو بلا رہا تھا؟"
   },
   {
    "who": "girl",
@@ -128,9 +164,6 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -139,5 +172,11 @@
    "say": "Bahadur VIP: andhera aaya, Ammi yaad aayi!",
    "ur": "بہادر وی آئی پی: اندھیرا آیا، امی یاد آئی!"
   }
+ ],
+ "hook": "DAR NAHI LAGTA?",
+ "question": "Bijli jaane pe aap ki bhi cheekh nikalti hai? 👇",
+ "tags": [
+  "Bhoot",
+  "Bijli"
  ]
 }

@@ -1,8 +1,8 @@
 {
  "id": "rs01",
- "title": "VIP Bhai gym ka \"bodybuilder\"... pehla dumbbell? 😂",
- "hook": "BODY YA DRAMA?",
- "question": "Gym ke pehle din aap ka kya haal tha? 👇",
+ "title": "VIP Bhai gym gaya... pehle din kya hua? 😂",
+ "hook": "GYM YA DRAMA?",
+ "question": "Aap ka gym kitne din chala? Sach batana! 👇",
  "tags": [
   "Gym",
   "Fitness"
@@ -10,165 +10,158 @@
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "pose": "hands_hips",
+   "say": "Aaj se main gym jaunga! Six pack pakka!",
+   "ur": "آج سے میں جم جاؤں گا! سکس پیک پکا!",
+   "pose": "arms_up",
    "eyes": "normal",
    "expr": "smug",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
    "voice": "cool",
-   "cam": "speaker",
    "fx": [
     "jump"
    ],
-   "listener": {
-    "pose": "cross",
-    "eyes": "sus",
-    "expr": "frown"
-   },
-   "say": "Gym ka pehla din! Aaj body ban jayegi!",
-   "ur": "جم کا پہلا دن! آج باڈی بن جائے گی!"
+   "sfx": [
+    "pop"
+   ]
   },
   {
    "who": "girl",
+   "say": "Tum? Gym? Pehle seedhiyan to chadh lo!",
+   "ur": "تم؟ جم؟ پہلے سیڑھیاں تو چڑھ لو!",
+   "pose": "hands_hips",
+   "eyes": "sus",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "VIP log ek din mein body bana lete hain!",
+   "ur": "وی آئی پی لوگ ایک دن میں باڈی بنا لیتے ہیں!",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "Achha? To kal gym mein kya kiya?",
+   "ur": "اچھا؟ تو کل جم میں کیا کیا؟",
    "pose": "think",
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
    "listener": {
-    "pose": "hands_hips",
-    "expr": "smug"
-   },
-   "say": "Ek din mein body?",
-   "ur": "ایک دن میں باڈی؟"
-  },
-  {
-   "who": "vip",
-   "pose": "glasses",
-   "eyes": "normal",
-   "expr": "smug",
-   "voice": "cool",
-   "cam": "speaker",
-   "listener": {
-    "pose": "think",
-    "eyes": "sus",
-    "expr": "frown"
-   },
-   "say": "VIP log fast hote hain! Sau kilo uthaunga!",
-   "ur": "وی آئی پی لوگ فاسٹ ہوتے ہیں! سو کلو اٹھاؤں گا!"
-  },
-  {
-   "who": "girl",
-   "pose": "point",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "shake"
-   ],
-   "cam": "punch",
-   "voice": "shout",
-   "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
-   ],
-   "pad": 0.35,
-   "listener": {
-    "pose": "hands_up",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Do kilo ka dumbbell, aur tum gir gaye!",
-   "ur": "دو کلو کا ڈمبل، اور تم گر گئے!"
-  },
-  {
-   "who": "vip",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "fx": [
-    "sweat"
-   ],
-   "voice": "panic",
-   "cam": "speaker",
-   "sfx": [
-    "trombone"
-   ],
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "expr": "frown"
-   },
-   "say": "Yeh... warm up tha! Zameen ko check kar raha tha!",
-   "ur": "یہ... وارم اپ تھا! زمین کو چیک کر رہا تھا!"
-  },
-  {
-   "who": "girl",
-   "pose": "hands_hips",
-   "eyes": "angry",
-   "expr": "shout",
-   "fx": [
-    "anger"
-   ],
-   "voice": "shout",
-   "dx": -110,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Aur gym ki fees teen mahine ki di?",
-   "ur": "اور جم کی فیس تین مہینے کی دی؟"
-  },
-  {
-   "who": "vip",
-   "pose": "shrug",
-   "eyes": "normal",
-   "expr": "grin",
-   "cam": "speaker",
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "fx": [
-     "anger"
-    ]
-   },
-   "say": "Haan! Teen mahine aaram karna hai ab!",
-   "ur": "ہاں! تین مہینے آرام کرنا ہے اب!"
-  },
-  {
-   "who": "girl",
-   "pose": "belly",
-   "eyes": "happy",
-   "expr": "laugh",
-   "fx": [
-    "laugh"
-   ],
-   "voice": "laugh",
-   "cam": "wide",
-   "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
-   "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Woh... wahan ki selfie li, aur so gaya.",
+   "ur": "وہ... وہاں کی سیلفی لی، اور سو گیا۔",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Body nahi bani, kamar toot gayi!",
-   "ur": "باڈی نہیں بنی، کمر ٹوٹ گئی!"
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Gym mein so gaye? Fees bhi Abbu ki thi!",
+   "ur": "جم میں سو گئے؟ فیس بھی ابو کی تھی!",
+   "pose": "point",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110
+  },
+  {
+   "who": "vip",
+   "say": "Aahista! Abbu ko lagta hai main roz jata hoon!",
+   "ur": "آہستہ! ابو کو لگتا ہے میں روز جاتا ہوں!",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "glasses": "up"
+  },
+  {
+   "gag": "chappal",
+   "text": "ABBU NE SUN LIYA!"
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Six pack nahi, chappal pack!",
+   "ur": "ہاہاہا! سکس پیک نہیں، چپل پیک!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
   }
  ]
 }

@@ -1,186 +1,165 @@
 {
  "id": "rs03",
- "title": "VIP Bhai ka online \"iPhone\" order... parcel khula to? 😂",
- "hook": "IPHONE YA DHOKA?",
- "question": "Aap ke saath kabhi online dhoka hua? Batao! 👇",
+ "title": "VIP Bhai ka online order... parcel khula to? 😂",
+ "hook": "ORDER YA DHOKA?",
+ "question": "Aap ka sabse bura online order kya tha? 👇",
  "tags": [
-  "Online",
+  "OnlineShopping",
   "Order"
  ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "pose": "hands_hips",
+   "say": "Maine online branded joote mangwaye hain!",
+   "ur": "میں نے آن لائن برانڈڈ جوتے منگوائے ہیں!",
+   "pose": "hold_up",
    "eyes": "normal",
    "expr": "smug",
-   "voice": "cool",
-   "cam": "speaker",
-   "fx": [
-    "jump"
-   ],
+   "cam": "wide",
    "listener": {
-    "pose": "cross",
-    "eyes": "sus",
-    "expr": "frown"
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Sale mein iPhone mangwaya, sirf do hazar ka!",
-   "ur": "سیل میں آئی فون منگوایا، صرف دو ہزار کا!"
-  },
-  {
-   "who": "girl",
-   "pose": "think",
-   "eyes": "sus",
-   "expr": "frown",
-   "cam": "speaker",
-   "listener": {
-    "pose": "hands_hips",
-    "expr": "smug"
-   },
-   "say": "Do hazar ka iPhone? Pakka?",
-   "ur": "دو ہزار کا آئی فون؟ پکا؟"
-  },
-  {
-   "who": "vip",
-   "pose": "offer",
-   "eyes": "normal",
-   "expr": "smug",
    "voice": "cool",
    "sfx": [
-    [
-     "pop",
-     0.0
-    ],
-    [
-     "whoosh",
-     0.6
-    ]
+    "pop"
    ],
-   "listener": {
-    "pose": "offer",
-    "eyes": "wide"
-   },
-   "say": "Khud kholo, VIP deal!",
-   "ur": "خود کھولو، وی آئی پی ڈیل!",
    "events": [
     {
      "do": "appear",
      "who": "vip",
      "item": "box"
-    },
-    {
-     "do": "give",
-     "item": "box",
-     "from": "vip",
-     "to": "girl",
-     "at": 0.6
     }
    ]
   },
   {
    "who": "girl",
-   "pose": "hold_up",
+   "say": "Waah! Kitne ke mile?",
+   "ur": "واہ! کتنے کے ملے؟",
+   "pose": "cheeks",
    "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "shake"
-   ],
-   "cam": "punch",
-   "voice": "shout",
-   "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
-   ],
-   "pad": 0.35,
+   "expr": "open",
+   "cam": "speaker",
    "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat"
-    ]
+    "pose": "hold",
+    "eyes": "normal",
+    "expr": "smug"
    },
-   "say": "Phone nahi, sirf phone ka cover!",
-   "ur": "فون نہیں، صرف فون کا کور!",
-   "events": [
-    {
-     "do": "reveal",
-     "from": "girl",
-     "item": "cover"
-    }
+   "sfx": [
+    "boing"
    ]
   },
   {
    "who": "vip",
-   "pose": "scratch",
+   "say": "Sirf paanch sau! VIP deal hai!",
+   "ur": "صرف پانچ سو! وی آئی پی ڈیل ہے!",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "Paanch sau mein branded? Kholo zara!",
+   "ur": "پانچ سو میں برانڈڈ؟ کھولو ذرا!",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "shake_box",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Yeh... yeh to ek hi joota hai!",
+   "ur": "یہ... یہ تو ایک ہی جوتا ہے!",
+   "pose": "shake_box",
    "eyes": "wide",
-   "expr": "nervous",
+   "expr": "open",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
    "fx": [
+    "shakebox",
     "sweat"
    ],
-   "voice": "panic",
-   "cam": "speaker",
    "sfx": [
     "trombone"
    ],
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "expr": "frown"
-   },
-   "say": "Phone... agle parcel mein aayega!",
-   "ur": "فون... اگلے پارسل میں آئے گا!"
+   "glasses": "up"
   },
   {
    "who": "girl",
-   "pose": "hands_hips",
-   "eyes": "angry",
-   "expr": "shout",
-   "fx": [
-    "anger"
-   ],
-   "voice": "shout",
-   "dx": -110,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Aur do hazar kis ne diye? Tum ne!",
-   "ur": "اور دو ہزار کس نے دیے؟ تم نے!"
-  },
-  {
-   "who": "girl",
-   "pose": "belly",
+   "say": "Aur woh bhi ulta pair ka!",
+   "ur": "اور وہ بھی الٹے پیر کا!",
+   "pose": "point",
    "eyes": "happy",
-   "expr": "laugh",
-   "fx": [
-    "laugh"
-   ],
-   "voice": "laugh",
-   "cam": "wide",
-   "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
+   "expr": "grin",
+   "cam": "speaker",
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Koi baat nahi! VIP log ek pair mein chalte hain!",
+   "ur": "کوئی بات نہیں! وی آئی پی لوگ ایک پیر میں چلتے ہیں!",
+   "pose": "scratch",
+   "eyes": "normal",
+   "expr": "nervous",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "iPhone nahi, VIP ka I-cover!",
-   "ur": "آئی فون نہیں، وی آئی پی کا آئی کور!"
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Branded nahi, bandar deal!",
+   "ur": "ہاہاہا! برانڈڈ نہیں، بندر ڈیل!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
   }
  ]
 }

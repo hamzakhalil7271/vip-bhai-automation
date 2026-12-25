@@ -1,16 +1,10 @@
 {
  "id": "ep011",
- "title": "Rishte wale VIP Bhai pe fida... par kis wajah se? 😂",
- "hook": "RISHTA YA NAUKRI?",
- "question": "Rishte walon ke saamne aap ne kya kiya tha? 👇",
- "tags": [
-  "Rishta",
-  "Shaadi"
- ],
+ "title": "Rishte wale VIP Bhai se impress... asal baat kya thi? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,16 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Rishte wale mujh pe fida ho gaye!",
-   "ur": "رشتے والے مجھ پہ فدا ہو گئے!"
+   "say": "Rishte wale mujhe dekh ke impress ho gaye!",
+   "ur": "رشتے والے مجھے دیکھ کے امپریس ہو گئے!"
   },
   {
    "who": "girl",
@@ -40,12 +37,51 @@
     "jump"
    ],
    "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "idle",
     "expr": "smug"
    },
-   "say": "Sach? Kya taareef ki?",
-   "ur": "سچ؟ کیا تعریف کی؟"
+   "say": "Sach? Kya bola unhon ne?",
+   "ur": "سچ؟ کیا بولا انہوں نے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide"
+   },
+   "say": "Bole, larka chai bohat achi laata hai!",
+   "ur": "بولے، لڑکا چائے بہت اچھی لاتا ہے!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "chai"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Ruko... tum hi chai le ke gaye the?",
+   "ur": "رکو... تم ہی چائے لے کے گئے تھے؟"
   },
   {
    "who": "vip",
@@ -59,15 +95,8 @@
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Bole, larka chai bohat style se laata hai!",
-   "ur": "بولے، لڑکا چائے بہت سٹائل سے لاتا ہے!",
-   "events": [
-    {
-     "do": "appear",
-     "who": "vip",
-     "item": "chai"
-    }
-   ]
+   "say": "Haan, tray mein, poore style se!",
+   "ur": "ہاں، ٹرے میں، پورے سٹائل سے!"
   },
   {
    "who": "girl",
@@ -81,12 +110,8 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -96,8 +121,8 @@
      "tremble"
     ]
    },
-   "say": "Pagal! Woh tumhe naukar samjhe!",
-   "ur": "پاگل! وہ تمہیں نوکر سمجھے!"
+   "say": "Pagal! Woh tumhe naukar samajh rahe the!",
+   "ur": "پاگل! وہ تمہیں نوکر سمجھ رہے تھے!"
   },
   {
    "who": "vip",
@@ -117,24 +142,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Isi liye jaate hue sau rupay tip di!",
-   "ur": "اسی لیے جاتے ہوئے سو روپے ٹپ دی!"
-  },
-  {
-   "who": "vip",
-   "pose": "shrug",
-   "eyes": "normal",
-   "expr": "grin",
-   "cam": "speaker",
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "fx": [
-     "anger"
-    ]
-   },
-   "say": "Aur kal se kapde bhi dhulwane hain!",
-   "ur": "اور کل سے کپڑے بھی دھلوانے ہیں!"
+   "say": "Isi liye unhon ne pachaas rupay tip di!",
+   "ur": "اسی لیے انہوں نے پچاس روپے ٹپ دی!"
   },
   {
    "gag": "chappal",
@@ -151,16 +160,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Rishta nahi, naukri pakki ho gayi!",
-   "ur": "رشتہ نہیں، نوکری پکی ہو گئی!"
+   "say": "Rishta nahi, chai wale ki naukri pakki!",
+   "ur": "رشتہ نہیں، چائے والے کی نوکری پکی!"
   }
+ ],
+ "hook": "RISHTA PAKKA?",
+ "question": "Rishte walon ke saamne aap ne kya kiya tha? 👇",
+ "tags": [
+  "Rishta",
+  "Shaadi"
  ]
 }

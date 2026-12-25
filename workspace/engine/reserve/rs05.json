@@ -1,8 +1,8 @@
 {
  "id": "rs05",
- "title": "VIP Bhai ki shaadi mein \"hero\" entry... phir? 😂",
+ "title": "VIP Bhai ki shaadi wali entry... phir kya hua? 😂",
  "hook": "HERO ENTRY?",
- "question": "Shaadi mein sabse bura dance kaun karta hai? Tag! 👇",
+ "question": "Shaadi mein aap ka sabse bura dance move? 👇",
  "tags": [
   "Shaadi",
   "Dance"
@@ -10,57 +10,93 @@
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "pose": "hands_hips",
-   "eyes": "normal",
-   "expr": "smug",
+   "say": "Aaj shaadi mein meri entry dekhna! Full hero!",
+   "ur": "آج شادی میں میری انٹری دیکھنا! فل ہیرو!",
+   "pose": "arms_up",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
    "voice": "cool",
-   "cam": "speaker",
    "fx": [
     "jump"
    ],
-   "listener": {
-    "pose": "cross",
-    "eyes": "sus",
-    "expr": "frown"
-   },
-   "say": "Shaadi mein meri hero entry hogi! Sab dekhenge!",
-   "ur": "شادی میں میری ہیرو انٹری ہوگی! سب دیکھیں گے!"
+   "sfx": [
+    "chime"
+   ]
   },
   {
    "who": "girl",
-   "pose": "cheeks",
-   "eyes": "happy",
-   "expr": "smile",
-   "fx": [
-    "jump"
-   ],
+   "say": "Pichhli shaadi mein to stage se gir gaye the!",
+   "ur": "پچھلی شادی میں تو اسٹیج سے گر گئے تھے!",
+   "pose": "hands_hips",
+   "eyes": "sus",
+   "expr": "grin",
    "cam": "speaker",
    "listener": {
     "pose": "idle",
-    "expr": "smug"
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Kaisi entry?",
-   "ur": "کیسی انٹری؟"
+   "sfx": [
+    "dundun"
+   ]
   },
   {
    "who": "vip",
+   "say": "Woh dance step tha, madam! Naya style!",
+   "ur": "وہ ڈانس اسٹیپ تھا، میڈم! نیا اسٹائل!",
    "pose": "glasses",
    "eyes": "normal",
    "expr": "smug",
-   "voice": "cool",
    "cam": "speaker",
    "listener": {
-    "pose": "think",
-    "eyes": "sus",
-    "expr": "frown"
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Andhere mein! Spotlight sirf mujh pe!",
-   "ur": "اندھیرے میں! سپاٹ لائٹ صرف مجھ پہ!"
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "To aaj ka naya style kya hai?",
+   "ur": "تو آج کا نیا اسٹائل کیا ہے؟",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "happy",
+    "expr": "grin"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Bijli wala dance! Lights ke saath!",
+   "ur": "بجلی والا ڈانس! لائٹس کے ساتھ!",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ]
   },
   {
    "gag": "lightsout",
@@ -68,76 +104,55 @@
   },
   {
    "who": "girl",
+   "say": "Lo! Tumhare dance se bijli bhi bhaag gayi!",
+   "ur": "لو! تمہارے ڈانس سے بجلی بھی بھاگ گئی!",
    "pose": "point",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "shake"
-   ],
-   "cam": "punch",
-   "voice": "shout",
-   "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
-   ],
-   "pad": 0.35,
-   "listener": {
-    "pose": "hands_up",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Spotlight to gayi, poori bijli gayi!",
-   "ur": "سپاٹ لائٹ تو گئی، پوری بجلی گئی!"
-  },
-  {
-   "who": "vip",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "fx": [
-    "sweat"
-   ],
-   "voice": "panic",
-   "cam": "speaker",
-   "sfx": [
-    "trombone"
-   ],
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "expr": "frown"
-   },
-   "say": "Mera dance itna garam tha... fuse ur gaya!",
-   "ur": "میرا ڈانس اتنا گرم تھا... فیوز اڑ گیا!"
-  },
-  {
-   "who": "girl",
-   "pose": "belly",
    "eyes": "happy",
-   "expr": "laugh",
-   "fx": [
-    "laugh"
-   ],
-   "voice": "laugh",
-   "cam": "wide",
-   "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
+   "expr": "grin",
+   "cam": "speaker",
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Andhere mein koi dekh nahi raha... perfect!",
+   "ur": "اندھیرے میں کوئی دیکھ نہیں رہا... پرفیکٹ!",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Hero entry, zero bijli!",
-   "ur": "ہیرو انٹری، زیرو بجلی!"
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Hero entry, bijli exit!",
+   "ur": "ہاہاہا! ہیرو انٹری، بجلی ایگزٹ!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
   }
  ]
 }

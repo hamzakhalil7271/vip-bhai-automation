@@ -1,35 +1,35 @@
 {
  "id": "rs06",
- "title": "VIP Bhai ne gulaab diya... kis ke gamle se? 😂",
- "hook": "GULAAB KAHAN SE?",
- "question": "Aap ne kabhi kisi ko chura ke phool diya? 👇",
+ "title": "VIP Bhai ne gift mein rose diya... kahan se laya? 😂",
+ "hook": "ROSE KAHAN SE?",
+ "question": "Us dost ko tag karo jo sabse kanjoos gift deta hai! 👇",
  "tags": [
-  "Gulaab",
-  "Gift"
+  "Gift",
+  "Rose"
  ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "pose": "hands_hips",
-   "eyes": "normal",
-   "expr": "smug",
-   "voice": "cool",
-   "cam": "speaker",
-   "fx": [
-    "jump"
-   ],
+   "say": "Yeh lo! Tumhare liye special laal gulaab!",
+   "ur": "یہ لو! تمہارے لیے اسپیشل لال گلاب!",
+   "pose": "offer",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "wide",
    "listener": {
-    "pose": "cross",
-    "eyes": "sus",
-    "expr": "frown"
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Tumhare liye mehnga gulaab, VIP style!",
-   "ur": "تمہارے لیے مہنگا گلاب، وی آئی پی سٹائل!",
+   "voice": "cool",
+   "sfx": [
+    "chime"
+   ],
    "events": [
     {
      "do": "appear",
@@ -47,132 +47,135 @@
   },
   {
    "who": "girl",
+   "say": "Aww! Kitna pyaara! Kahan se liya?",
+   "ur": "آو! کتنا پیارا! کہاں سے لیا؟",
    "pose": "cheeks",
    "eyes": "happy",
-   "expr": "smile",
-   "fx": [
-    "jump"
-   ],
+   "expr": "open",
    "cam": "speaker",
    "listener": {
-    "pose": "idle",
+    "pose": "glasses",
+    "eyes": "normal",
     "expr": "smug"
    },
-   "say": "Haaye! Kahan se liya?",
-   "ur": "ہائے! کہاں سے لیا؟"
+   "sfx": [
+    "boing"
+   ]
   },
   {
    "who": "vip",
+   "say": "Mehngi dukaan se! VIP choice!",
+   "ur": "مہنگی دکان سے! وی آئی پی چوائس!",
    "pose": "glasses",
    "eyes": "normal",
    "expr": "smug",
-   "voice": "cool",
    "cam": "speaker",
    "listener": {
-    "pose": "think",
-    "eyes": "sus",
-    "expr": "frown"
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Bahar ki sabse mehngi dukaan se!",
-   "ur": "باہر کی سب سے مہنگی دکان سے!"
+   "voice": "cool"
   },
   {
    "who": "girl",
-   "pose": "hold_up",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "shake"
-   ],
-   "cam": "punch",
-   "voice": "shout",
-   "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
-   ],
-   "pad": 0.35,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat"
-    ]
-   },
-   "say": "Is pe to mitti lagi hai... jarh ke saath!",
-   "ur": "اس پہ تو مٹی لگی ہے... جڑ کے ساتھ!"
-  },
-  {
-   "who": "vip",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "fx": [
-    "sweat"
-   ],
-   "voice": "panic",
+   "say": "Is pe to Khala ke gamle ki mitti lagi hai!",
+   "ur": "اس پہ تو خالہ کے گملے کی مٹی لگی ہے!",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
    "cam": "speaker",
-   "sfx": [
-    "trombone"
-   ],
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "expr": "frown"
-   },
-   "say": "Fresh hai na! Seedha zameen se!",
-   "ur": "فریش ہے نا! سیدھا زمین سے!"
-  },
-  {
-   "who": "girl",
-   "pose": "hands_hips",
-   "eyes": "angry",
-   "expr": "shout",
-   "fx": [
-    "anger"
-   ],
-   "voice": "shout",
-   "dx": -110,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Yeh to Aunty ke gamle wala hai!",
-   "ur": "یہ تو آنٹی کے گملے والا ہے!"
-  },
-  {
-   "gag": "chappal",
-   "text": "AUNTY KI CHAPPAL!"
-  },
-  {
-   "who": "girl",
-   "pose": "belly",
-   "eyes": "happy",
-   "expr": "laugh",
-   "fx": [
-    "laugh"
-   ],
-   "voice": "laugh",
-   "cam": "wide",
-   "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Mehnga gulaab: muft ka, chappal ke saath!",
-   "ur": "مہنگا گلاب: مفت کا، چپل کے ساتھ!"
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh... dukaan Khala ke ghar ke paas thi.",
+   "ur": "وہ... دکان خالہ کے گھر کے پاس تھی۔",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Chori ka gulaab? Khala aa rahi hain!",
+   "ur": "چوری کا گلاب؟ خالہ آ رہی ہیں!",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "wide",
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110
+  },
+  {
+   "who": "vip",
+   "say": "Bachao! Kehna gulaab khud chal ke aaya!",
+   "ur": "بچاؤ! کہنا گلاب خود چل کے آیا!",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "glasses": "up"
+  },
+  {
+   "gag": "chappal",
+   "text": "KHALA KI CHAPPAL!"
+  },
+  {
+   "who": "girl",
+   "say": "Hahaha! Gulaab free, chappal bonus!",
+   "ur": "ہاہاہا! گلاب فری، چپل بونس!",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6
   }
  ]
 }

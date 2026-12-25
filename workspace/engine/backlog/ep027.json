@@ -1,16 +1,10 @@
 {
  "id": "ep027",
  "title": "VIP Bhai ki mehmaanon se English... sawal kya tha? 😂",
- "hook": "FAR FAR ENGLISH?",
- "question": "Aap ke ghar mein English wala VIP kaun hai? Tag! 👇",
- "tags": [
-  "Mehmaan",
-  "English"
- ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,16 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Aaj mehmaanon se sirf English mein baat ki!",
-   "ur": "آج مہمانوں سے صرف انگلش میں بات کی!"
+   "say": "Aaj mehmaanon se main ne sirf English mein baat ki!",
+   "ur": "آج مہمانوں سے میں نے صرف انگلش میں بات کی!"
   },
   {
    "who": "girl",
@@ -40,6 +37,9 @@
     "jump"
    ],
    "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "idle",
     "expr": "smug"
@@ -59,21 +59,45 @@
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Yes! No! Very good! Thank you! Full fluent!",
-   "ur": "یس! نو! ویری گڈ! تھینک یو! فُل فلوئنٹ!"
+   "say": "Yes, no, very good, thank you! Full fluent!",
+   "ur": "یس، نو، ویری گڈ، تھینک یو! فُل فلوئنٹ!"
   },
   {
    "who": "girl",
-   "pose": "point",
+   "pose": "think",
    "eyes": "sus",
-   "expr": "open",
+   "expr": "frown",
    "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
    "listener": {
-    "pose": "glasses",
+    "pose": "hands_hips",
     "expr": "smug"
    },
    "say": "Aur unhon ne kya poocha tha?",
    "ur": "اور انہوں نے کیا پوچھا تھا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "fx": [
+    "sweat"
+   ],
+   "voice": "panic",
+   "cam": "speaker",
+   "sfx": [
+    "trombone"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Pata nahi... par main ne bola \"very good\".",
+   "ur": "پتا نہیں... پر میں نے بولا \"ویری گڈ\"۔"
   },
   {
    "who": "girl",
@@ -87,12 +111,8 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -102,8 +122,8 @@
      "tremble"
     ]
    },
-   "say": "Beta, exam mein fail kyun hue?",
-   "ur": "بیٹا، امتحان میں فیل کیوں ہوئے؟"
+   "say": "Unhon ne poocha tha, beta fail kyun hue?",
+   "ur": "انہوں نے پوچھا تھا، بیٹا فیل کیوں ہوئے؟"
   },
   {
    "who": "vip",
@@ -115,6 +135,9 @@
    ],
    "voice": "panic",
    "cam": "punch",
+   "sfx": [
+    "scratch"
+   ],
    "listener": {
     "pose": "cheeks",
     "eyes": "wide",
@@ -138,9 +161,6 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -149,5 +169,11 @@
    "say": "Fail bhi very good! English VIP!",
    "ur": "فیل بھی ویری گڈ! انگلش وی آئی پی!"
   }
+ ],
+ "hook": "FAR FAR ENGLISH?",
+ "question": "Aap ke ghar mein English wala VIP kaun hai? Tag! 👇",
+ "tags": [
+  "Mehmaan",
+  "English"
  ]
 }

@@ -1,16 +1,10 @@
 {
  "id": "ep020",
- "title": "VIP Bhai ne homework khud kiya... phir zero kyun? 😂",
- "hook": "KHUD KIYA?",
- "question": "Aap ne kabhi kisi ka homework copy kiya? Sach! 👇",
- "tags": [
-  "Homework",
-  "School"
- ],
+ "title": "VIP Bhai ne saara homework khud kiya... teacher ne kya diya? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,35 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Saara homework khud kiya, raat bhar jaag ke!",
-   "ur": "سارا ہوم ورک خود کیا، رات بھر جاگ کے!"
+   "say": "Maine saara homework khud kiya, raat bhar jaag ke!",
+   "ur": "میں نے سارا ہوم ورک خود کیا، رات بھر جاگ کے!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "say": "Wah! Teacher ne kya number diye?",
+   "ur": "واہ! ٹیچر نے کیا نمبر دیے؟"
   },
   {
    "who": "vip",
@@ -37,22 +53,12 @@
    "eyes": "normal",
    "expr": "smug",
    "voice": "cool",
-   "sfx": [
-    [
-     "pop",
-     0.0
-    ],
-    [
-     "whoosh",
-     0.6
-    ]
-   ],
    "listener": {
     "pose": "offer",
     "eyes": "wide"
    },
-   "say": "Dekho, teacher ka result!",
-   "ur": "دیکھو، ٹیچر کا رزلٹ!",
+   "say": "Khud dekh lo, VIP ka result!",
+   "ur": "خود دیکھ لو، وی آئی پی کا رزلٹ!",
    "events": [
     {
      "do": "appear",
@@ -79,13 +85,9 @@
    "cam": "punch",
    "voice": "shout",
    "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "chime",
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -94,7 +96,7 @@
      "sweat"
     ]
    },
-   "say": "Zero! Aur upar naam bhi MERA likha hai!",
+   "say": "Zero! Aur upar naam bhi mera likha hai!",
    "ur": "زیرو! اور اوپر نام بھی میرا لکھا ہے!"
   },
   {
@@ -115,8 +117,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Tumhari copy se kiya tha... poora... imaandari se!",
-   "ur": "تمہاری کاپی سے کیا تھا... پورا... ایمانداری سے!"
+   "say": "Woh... tumhari copy se kiya tha. Poora.",
+   "ur": "وہ... تمہاری کاپی سے کیا تھا۔ پورا۔"
   },
   {
    "who": "girl",
@@ -153,8 +155,8 @@
      "anger"
     ]
    },
-   "say": "Dimaag bhi tumhara copy karna tha!",
-   "ur": "دماغ بھی تمہارا کاپی کرنا تھا!"
+   "say": "Imaandari se poora copy kiya, kuch nahi chhoda!",
+   "ur": "ایمانداری سے پورا کاپی کیا، کچھ نہیں چھوڑا!"
   },
   {
    "gag": "chappal",
@@ -171,16 +173,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Khud kiya: naam mera, zero tumhara!",
-   "ur": "خود کیا: نام میرا، زیرو تمہارا!"
+   "say": "Copy VIP: mehnat poori, naam ghalat!",
+   "ur": "کاپی وی آئی پی: محنت پوری، نام غلط!"
   }
+ ],
+ "hook": "KHUD KIYA?",
+ "question": "Aap ne kabhi kisi ka homework copy kiya? Sach! 👇",
+ "tags": [
+  "Homework",
+  "School"
  ]
 }

@@ -1,16 +1,10 @@
 {
  "id": "ep023",
- "title": "VIP Bhai ne khud phone repair kiya... ab screen kidhar? 😂",
- "hook": "KHUD REPAIR?",
- "question": "Aap ke ghar ka \"engineer\" kaun hai? Tag karo! 👇",
- "tags": [
-  "Mobile",
-  "Repair"
- ],
+ "title": "VIP Bhai ne khud phone repair kiya... ab kaisa chalta hai? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,29 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Teen hazar bachaye! Phone khud repair kiya!",
-   "ur": "تین ہزار بچائے! فون خود ریپیئر کیا!"
+   "say": "Maine khud phone khol ke repair kar diya!",
+   "ur": "میں نے خود فون کھول کے ریپیئر کر دیا!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "expr": "smug"
+   },
+   "say": "Shop wale ne bola tha teen hazar lagenge!",
+   "ur": "شاپ والے نے بولا تھا تین ہزار لگیں گے!"
   },
   {
    "who": "vip",
@@ -37,22 +47,12 @@
    "eyes": "normal",
    "expr": "smug",
    "voice": "cool",
-   "sfx": [
-    [
-     "pop",
-     0.0
-    ],
-    [
-     "whoosh",
-     0.6
-    ]
-   ],
    "listener": {
     "pose": "offer",
     "eyes": "wide"
    },
-   "say": "VIP engineer ka kamaal, dekho!",
-   "ur": "وی آئی پی انجینئر کا کمال، دیکھو!",
+   "say": "VIP engineer ne muft mein kar diya, lo!",
+   "ur": "وی آئی پی انجینئر نے مفت میں کر دیا، لو!",
    "events": [
     {
      "do": "appear",
@@ -79,13 +79,9 @@
    "cam": "punch",
    "voice": "shout",
    "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "chime",
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -94,8 +90,8 @@
      "sweat"
     ]
    },
-   "say": "Screen ulti lagi hai!",
-   "ur": "سکرین الٹی لگی ہے!"
+   "say": "Is ki screen to ulti lagi hai!",
+   "ur": "اس کی سکرین تو الٹی لگی ہے!"
   },
   {
    "who": "vip",
@@ -115,8 +111,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Naya feature! Selfie ab peeche se aati hai!",
-   "ur": "نیا فیچر! سیلفی اب پیچھے سے آتی ہے!"
+   "say": "Naya feature hai! Ab selfie peeche se aati hai.",
+   "ur": "نیا فیچر ہے! اب سیلفی پیچھے سے آتی ہے۔"
   },
   {
    "who": "girl",
@@ -124,12 +120,15 @@
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
    "listener": {
     "pose": "hands_hips",
     "expr": "smug"
    },
-   "say": "Aur yeh teen screw kahan ke hain?",
-   "ur": "اور یہ تین سکرو کہاں کے ہیں؟"
+   "say": "Aur yeh do screw bach kaise gaye?",
+   "ur": "اور یہ دو سکرو بچ کیسے گئے؟"
   },
   {
    "who": "vip",
@@ -144,8 +143,30 @@
      "anger"
     ]
    },
-   "say": "Extra hain! Agle repair ke liye!",
-   "ur": "ایکسٹرا ہیں! اگلے ریپیئر کے لیے!"
+   "say": "Woh extra hain... agle repair ke liye!",
+   "ur": "وہ ایکسٹرا ہیں... اگلے ریپیئر کے لیے!"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Ab teen hazar ka naya phone lena padega!",
+   "ur": "اب تین ہزار کا نیا فون لینا پڑے گا!"
   },
   {
    "who": "girl",
@@ -158,16 +179,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Teen hazar bachaye, pachaas hazar ka phone gaya!",
-   "ur": "تین ہزار بچائے، پچاس ہزار کا فون گیا!"
+   "say": "Muft ka engineer, mehnga pada!",
+   "ur": "مفت کا انجینئر، مہنگا پڑا!"
   }
+ ],
+ "hook": "KHUD REPAIR?",
+ "question": "Aap ke ghar ka \"engineer\" kaun hai? Tag karo! 👇",
+ "tags": [
+  "Mobile",
+  "Repair"
  ]
 }

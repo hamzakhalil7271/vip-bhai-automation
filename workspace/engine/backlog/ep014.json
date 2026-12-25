@@ -1,16 +1,10 @@
 {
  "id": "ep014",
- "title": "VIP Bhai ko 10,000 Eidi mili... gine to? 😂",
- "hook": "10,000 EIDI?",
- "question": "Aap ki Eidi kahan khatam hoti hai? Comment karo! 👇",
- "tags": [
-  "Eid",
-  "Eidi"
- ],
+ "title": "VIP Bhai ko 10 hazar Eidi mili... kahan gayi? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,16 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Is Eid pe poore dus hazar Eidi!",
-   "ur": "اس عید پہ پورے دس ہزار عیدی!"
+   "say": "Is Eid pe mujhe dus hazar Eidi mili!",
+   "ur": "اس عید پہ مجھے دس ہزار عیدی ملی!"
   },
   {
    "who": "girl",
@@ -40,12 +37,15 @@
     "jump"
    ],
    "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "idle",
     "expr": "smug"
    },
-   "say": "Wah! Phir to treat pakki!",
-   "ur": "واہ! پھر تو ٹریٹ پکی!"
+   "say": "Wah! Phir to treat banti hai!",
+   "ur": "واہ! پھر تو ٹریٹ بنتی ہے!"
   },
   {
    "who": "vip",
@@ -53,22 +53,12 @@
    "eyes": "normal",
    "expr": "smug",
    "voice": "cool",
-   "sfx": [
-    [
-     "pop",
-     0.0
-    ],
-    [
-     "whoosh",
-     0.6
-    ]
-   ],
    "listener": {
     "pose": "offer",
     "eyes": "wide"
    },
-   "say": "Ginti kar lo, VIP ki Eidi!",
-   "ur": "گنتی کر لو، وی آئی پی کی عیدی!",
+   "say": "Yeh dekho, VIP ki Eidi!",
+   "ur": "یہ دیکھو، وی آئی پی کی عیدی!",
    "events": [
     {
      "do": "appear",
@@ -95,13 +85,9 @@
    "cam": "punch",
    "voice": "shout",
    "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "chime",
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -110,8 +96,8 @@
      "sweat"
     ]
    },
-   "say": "Teen note! Dus dus ke!",
-   "ur": "تین نوٹ! دس دس کے!"
+   "say": "Yeh to sirf teen dus dus ke note hain!",
+   "ur": "یہ تو صرف تین دس دس کے نوٹ ہیں!"
   },
   {
    "who": "vip",
@@ -135,6 +121,22 @@
    "ur": "باقی میں نے انویسٹ کر دیے..."
   },
   {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "expr": "smug"
+   },
+   "say": "Kahan invest kiye?",
+   "ur": "کہاں انویسٹ کیے؟"
+  },
+  {
    "who": "vip",
    "pose": "shrug",
    "eyes": "normal",
@@ -147,8 +149,8 @@
      "anger"
     ]
    },
-   "say": "Chips mein, gol gappon mein, aur ek aur gol gappon mein!",
-   "ur": "چپس میں، گول گپوں میں، اور ایک اور گول گپوں میں!"
+   "say": "Chips, cold drink aur gol gappay mein!",
+   "ur": "چپس، کولڈ ڈرنک اور گول گپے میں!"
   },
   {
    "who": "girl",
@@ -183,16 +185,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Dus hazar ka VIP, tees rupay ki Eidi!",
-   "ur": "دس ہزار کا وی آئی پی، تیس روپے کی عیدی!"
+   "say": "Tees rupay wala Eidi VIP!",
+   "ur": "تیس روپے والا عیدی وی آئی پی!"
   }
+ ],
+ "hook": "10,000 EIDI?",
+ "question": "Aap ki Eidi kahan khatam hoti hai? Comment karo! 👇",
+ "tags": [
+  "Eid",
+  "Eidi"
  ]
 }

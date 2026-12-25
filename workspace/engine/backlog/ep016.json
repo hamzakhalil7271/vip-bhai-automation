@@ -1,16 +1,10 @@
 {
  "id": "ep016",
- "title": "VIP Bhai ka 50 hazar ka chashma... sticker pe kya likha? 😂",
- "hook": "50,000 KA CHASHMA?",
- "question": "Aap ke dost ka \"original\" saaman kitne ka hota hai? 👇",
- "tags": [
-  "Fashion",
-  "Chashma"
- ],
+ "title": "VIP Bhai ka 50 hazar ka chashma... ghaur se dekha to? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -25,8 +19,48 @@
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Yeh chashma pachaas hazar ka! Original!",
-   "ur": "یہ چشمہ پچاس ہزار کا! اوریجنل!"
+   "say": "Yeh chashma pachaas hazar ka hai, original!",
+   "ur": "یہ چشمہ پچاس ہزار کا ہے، اوریجنل!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "say": "Wah! Zara qareeb se dikhao!",
+   "ur": "واہ! ذرا قریب سے دکھاؤ!"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Dekho, VIP log hi pehente hain aisa!",
+   "ur": "دیکھو، وی آئی پی لوگ ہی پہنتے ہیں ایسا!"
   },
   {
    "who": "girl",
@@ -34,12 +68,15 @@
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
    "listener": {
     "pose": "hands_hips",
     "expr": "smug"
    },
-   "say": "Ruko... iske andar sticker laga hai.",
-   "ur": "رکو... اس کے اندر سٹکر لگا ہے۔"
+   "say": "Ruko... is ke andar to sticker laga hai.",
+   "ur": "رکو... اس کے اندر تو سٹکر لگا ہے۔"
   },
   {
    "who": "girl",
@@ -53,12 +90,8 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -89,8 +122,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Discount mila tha! Thora sa!",
-   "ur": "ڈسکاؤنٹ ملا تھا! تھوڑا سا!"
+   "say": "Woh... discount mila tha. Bohat bara.",
+   "ur": "وہ... ڈسکاؤنٹ ملا تھا۔ بہت بڑا۔"
   },
   {
    "who": "girl",
@@ -127,8 +160,8 @@
      "anger"
     ]
    },
-   "say": "VIP bargaining! Dukaandaar ro pada!",
-   "ur": "وی آئی پی بارگیننگ! دکاندار رو پڑا!"
+   "say": "VIP ki bargaining skills, madam!",
+   "ur": "وی آئی پی کی بارگیننگ سکلز، میڈم!"
   },
   {
    "who": "girl",
@@ -141,16 +174,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Pachaas hazar ka attitude, sau rupay ka chashma!",
-   "ur": "پچاس ہزار کا ایٹیٹیوڈ، سو روپے کا چشمہ!"
+   "say": "Itwar Bazaar ka VIP!",
+   "ur": "اتوار بازار کا وی آئی پی!"
   }
+ ],
+ "hook": "ORIGINAL HAI?",
+ "question": "Aap ke dost ka \"original\" saaman kitne ka hota hai? 👇",
+ "tags": [
+  "Fashion",
+  "Chashma"
  ]
 }

@@ -1,16 +1,10 @@
 {
  "id": "ep022",
- "title": "VIP Bhai ne udhaar lauta diya... note kis ka tha? 😂",
- "hook": "UDHAAR WAPAS?",
- "question": "Aap ka udhaar kis dost ne abhi tak nahi lautaya? Tag! 👇",
- "tags": [
-  "Udhaar",
-  "Paise"
- ],
+ "title": "VIP Bhai ne udhaar lauta diya... note pe kya likha tha? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -23,13 +17,16 @@
    "fx": [
     "jump"
    ],
+   "sfx": [
+    "boing"
+   ],
    "listener": {
     "pose": "cross",
     "eyes": "sus",
     "expr": "frown"
    },
-   "say": "Lo, tumhara udhaar! VIP promise kabhi nahi tootta!",
-   "ur": "لو، تمہارا ادھار! وی آئی پی پرامس کبھی نہیں ٹوٹتا!",
+   "say": "Lo, tumhara udhaar wapas! VIP promise kabhi nahi tootta!",
+   "ur": "لو، تمہارا ادھار واپس! وی آئی پی پرامس کبھی نہیں ٹوٹتا!",
    "events": [
     {
      "do": "appear",
@@ -47,16 +44,38 @@
   },
   {
    "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "fx": [
+    "jump"
+   ],
+   "cam": "speaker",
+   "sfx": [
+    "boing"
+   ],
+   "listener": {
+    "pose": "idle",
+    "expr": "smug"
+   },
+   "say": "Sach mein? Ek saal baad hi sahi!",
+   "ur": "سچ میں؟ ایک سال بعد ہی سہی!"
+  },
+  {
+   "who": "girl",
    "pose": "think",
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
    "listener": {
     "pose": "hands_hips",
     "expr": "smug"
    },
-   "say": "Is note pe to mera naam likha hai...",
-   "ur": "اس نوٹ پہ تو میرا نام لکھا ہے..."
+   "say": "Ruko... is note pe to mera naam likha hai.",
+   "ur": "رکو... اس نوٹ پہ تو میرا نام لکھا ہے۔"
   },
   {
    "who": "girl",
@@ -69,13 +88,9 @@
    "cam": "punch",
    "voice": "shout",
    "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "chime",
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -84,8 +99,8 @@
      "sweat"
     ]
    },
-   "say": "Yeh mere purse se nikala hai!",
-   "ur": "یہ میرے پرس سے نکالا ہے!"
+   "say": "Yeh mere purse se nikala hai tum ne!",
+   "ur": "یہ میرے پرس سے نکالا ہے تم نے!"
   },
   {
    "who": "vip",
@@ -105,8 +120,30 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Paisa ghoom ke wapas aata hai!",
-   "ur": "پیسہ گھوم کے واپس آتا ہے!"
+   "say": "Paisa ghoom ke wapas aata hai, sunna nahi?",
+   "ur": "پیسہ گھوم کے واپس آتا ہے، سنا نہیں؟"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "fx": [
+    "anger"
+   ],
+   "voice": "shout",
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Mere paise, mujhe hi lauta rahe ho?",
+   "ur": "میرے پیسے، مجھے ہی لوٹا رہے ہو؟"
   },
   {
    "who": "vip",
@@ -121,8 +158,8 @@
      "anger"
     ]
    },
-   "say": "Hisaab barabar! Ab tum mujhe udhaar do!",
-   "ur": "حساب برابر! اب تم مجھے ادھار دو!"
+   "say": "Haan, hisaab barabar! Ab tum mujhe udhaar do.",
+   "ur": "ہاں، حساب برابر! اب تم مجھے ادھار دو۔"
   },
   {
    "gag": "chappal",
@@ -139,9 +176,6 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
@@ -150,5 +184,11 @@
    "say": "VIP promise: tumhara paisa, tumhari jeb se!",
    "ur": "وی آئی پی پرامس: تمہارا پیسہ، تمہاری جیب سے!"
   }
+ ],
+ "hook": "UDHAAR WAPAS?",
+ "question": "Aap ka udhaar kis dost ne abhi tak nahi lautaya? Tag! 👇",
+ "tags": [
+  "Udhaar",
+  "Paise"
  ]
 }

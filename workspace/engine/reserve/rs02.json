@@ -1,160 +1,147 @@
 {
  "id": "rs02",
- "title": "VIP Bhai ne Ammi ke liye chai banayi... ghoont liya to? 😂",
- "hook": "CHAI YA SHARBAT?",
- "question": "Aap ke ghar sabse buri chai kaun banata hai? 👇",
+ "title": "VIP Bhai ne khana banaya... phir kitchen ka haal? 😂",
+ "hook": "MASTER CHEF?",
+ "question": "Ghar mein sabse bura khana kaun banata hai? Tag karo! 👇",
  "tags": [
-  "Chai",
-  "Ammi"
+  "Khana",
+  "Desi"
  ],
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
    "who": "vip",
-   "pose": "hands_hips",
-   "eyes": "normal",
-   "expr": "smug",
+   "say": "Aaj main biryani banaunga! Master chef style!",
+   "ur": "آج میں بریانی بناؤں گا! ماسٹر شیف اسٹائل!",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "grin",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
    "voice": "cool",
-   "cam": "speaker",
    "fx": [
     "jump"
    ],
-   "listener": {
-    "pose": "cross",
-    "eyes": "sus",
-    "expr": "frown"
-   },
-   "say": "Ammi ke liye VIP special chai banayi!",
-   "ur": "امی کے لیے وی آئی پی سپیشل چائے بنائی!"
-  },
-  {
-   "who": "vip",
-   "pose": "offer",
-   "eyes": "normal",
-   "expr": "smug",
-   "voice": "cool",
    "sfx": [
-    [
-     "pop",
-     0.0
-    ],
-    [
-     "whoosh",
-     0.6
-    ]
-   ],
-   "listener": {
-    "pose": "offer",
-    "eyes": "wide"
-   },
-   "say": "Pehle tum taste karo!",
-   "ur": "پہلے تم ٹیسٹ کرو!",
-   "events": [
-    {
-     "do": "appear",
-     "who": "vip",
-     "item": "chai"
-    },
-    {
-     "do": "give",
-     "item": "chai",
-     "from": "vip",
-     "to": "girl",
-     "at": 0.6
-    }
+    "chime"
    ]
   },
   {
    "who": "girl",
-   "pose": "hold_up",
-   "eyes": "wide",
-   "expr": "shout",
-   "fx": [
-    "shake"
-   ],
-   "cam": "punch",
-   "voice": "shout",
-   "sfx": [
-    "scratch",
-    [
-     "boing",
-     0.25
-    ]
-   ],
-   "pad": 0.35,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat"
-    ]
-   },
-   "say": "Thoo! Is mein namak hai! Cheeni nahi!",
-   "ur": "تھو! اس میں نمک ہے! چینی نہیں!"
-  },
-  {
-   "who": "vip",
-   "pose": "scratch",
-   "eyes": "wide",
-   "expr": "nervous",
-   "fx": [
-    "sweat"
-   ],
-   "voice": "panic",
-   "cam": "speaker",
-   "sfx": [
-    "trombone"
-   ],
-   "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "expr": "frown"
-   },
-   "say": "Dono safed hain! Main kaise pehchanta?",
-   "ur": "دونوں سفید ہیں! میں کیسے پہچانتا؟"
-  },
-  {
-   "who": "girl",
-   "pose": "hands_hips",
-   "eyes": "angry",
-   "expr": "shout",
-   "fx": [
-    "anger"
-   ],
-   "voice": "shout",
-   "dx": -110,
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous",
-    "fx": [
-     "sweat",
-     "tremble"
-    ]
-   },
-   "say": "Aur yeh patti hai ya mitti?",
-   "ur": "اور یہ پتی ہے یا مٹی؟"
-  },
-  {
-   "who": "vip",
-   "pose": "shrug",
-   "eyes": "normal",
+   "say": "Tumhe to chai bhi nahi banani aati!",
+   "ur": "تمہیں تو چائے بھی نہیں بنانی آتی!",
+   "pose": "cross",
+   "eyes": "sus",
    "expr": "grin",
    "cam": "speaker",
    "listener": {
-    "pose": "hands_hips",
-    "eyes": "angry",
-    "fx": [
-     "anger"
-    ]
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
    },
-   "say": "Desi organic chai! Seedha khet se!",
-   "ur": "دیسی آرگینک چائے! سیدھا کھیت سے!"
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Maine YouTube pe poori video dekhi hai, madam!",
+   "ur": "میں نے یوٹیوب پہ پوری ویڈیو دیکھی ہے، میڈم!",
+   "pose": "point",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "cool"
+  },
+  {
+   "who": "girl",
+   "say": "To biryani kahan hai? Aur yeh dhuan kaisa?",
+   "ur": "تو بریانی کہاں ہے؟ اور یہ دھواں کیسا؟",
+   "pose": "think",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Video aadhi dekhi thi... chawal jal gaye.",
+   "ur": "ویڈیو آدھی دیکھی تھی... چاول جل گئے۔",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "punch",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "sfx": [
+    "trombone"
+   ],
+   "glasses": "up"
+  },
+  {
+   "who": "girl",
+   "say": "Ammi ki nayi degchi bhi jala di?",
+   "ur": "امی کی نئی دیگچی بھی جلا دی؟",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110
+  },
+  {
+   "who": "vip",
+   "say": "Shhh! Kehna degchi khud hi kaali thi!",
+   "ur": "شش! کہنا دیگچی خود ہی کالی تھی!",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "glasses": "up"
   },
   {
    "gag": "chappal",
@@ -162,25 +149,22 @@
   },
   {
    "who": "girl",
+   "say": "Hahaha! Master chef nahi, disaster chef!",
+   "ur": "ہاہاہا! ماسٹر شیف نہیں، ڈیزاسٹر شیف!",
    "pose": "belly",
    "eyes": "happy",
    "expr": "laugh",
+   "cam": "wide",
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "voice": "laugh",
    "fx": [
     "laugh"
    ],
-   "voice": "laugh",
-   "cam": "wide",
-   "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
-   "listener": {
-    "pose": "scratch",
-    "eyes": "wide",
-    "expr": "nervous"
-   },
-   "say": "VIP special: namkeen chai, chappal free!",
-   "ur": "وی آئی پی سپیشل: نمکین چائے، چپل فری!"
+   "pad": 0.6
   }
  ]
 }

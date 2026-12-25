@@ -4,7 +4,7 @@ CHARACTERS
 - vip = VIP Bhai: tall stickman in a black suit, tie and black sunglasses. Overconfident show-off, always bragging ("VIP log ..."), lies to look cool, then gets caught and panics. Scared of Ammi and Abbu.
 - girl = his smart friend (stylish girl, black top, cargo pants). Sharp, sarcastic, always exposes his lie and roasts him. Ends the video laughing at him.
 
-WRITE ONE NEW EPISODE (20-28 seconds) as pure JSON. Desi everyday situation (ghar, mohalla, exam, shaadi, rishta, bijli, load shedding, cricket, mobile, khana, Eid, paise, school, online shopping, gym, dieting etc). Structure:
+WRITE ONE NEW EPISODE (25-35 seconds) as pure JSON. Desi everyday situation (ghar, mohalla, exam, shaadi, rishta, bijli, load shedding, cricket, mobile, khana, Eid, paise, school, online shopping, gym, dieting etc). Structure:
 1. VIP brags about something (hook in the very first line).
 2. Girl gets curious or suspicious.
 3. 2-3 lines of build-up.
@@ -12,7 +12,7 @@ WRITE ONE NEW EPISODE (20-28 seconds) as pure JSON. Desi everyday situation (gha
 5. VIP panics with a silly excuse.
 6. Optional gag beat: Ammi/Abbu's flying chappal hits him ("chappal") OR the electricity goes ("lightsout").
 7. Last line: girl laughs and roasts him with a short punchline.
-Total 6 to 8 spoken lines, each line SHORT (max 9 words). Cut any line that is not a setup or a joke. Clean family-friendly humour, no politics, no religion jokes, no insults about real people or groups, no brands except generic words.
+Total 8 to 10 spoken lines, each line SHORT (max 10 words). Clean family-friendly humour, no politics, no religion jokes, no insults about real people or groups, no brands except generic words.
 
 Each spoken line needs BOTH:
 - "say": the line in Roman Urdu (used for captions), e.g. "Dekho! Aaj mere paas paanch hazaar hain!"
@@ -50,17 +50,10 @@ JOKE RULES (most important):
 - The LAST line is a short quotable roast that calls back his first brag (e.g. first line "Main ne khud biryani banayi" -> last line "Chef VIP: khana dukaan ka, naam apna!"). Never end with only "Hahaha".
 - No filler lines. Every line either builds the brag, raises suspicion, reveals, or makes a joke.
 
-COMEDY CRAFT (v6):
-- Misdirection: the setup makes us believe the brag, then ONE big visual reversal destroys it.
-- Rule of three in the excuse or the list ("Chips mein, gol gappon mein, aur ek aur gol gappon mein!").
-- Exaggerated reactions: shout on the reveal (cam "punch"), panic with sweat, girl laughs at the end.
-- Use sfx ONLY on the reveal / fail / punchline (scratch, boing, trombone, rimshot); none on normal lines.
-- Start with the brag in the first spoken line (no slow intro).
-
 VIRAL RULES: the first line must make people stop scrolling (shocking brag or question). Pick a situation NOT similar to the used titles above. Punchline short and quotable.
 Also add "question": one short Roman Urdu comment/tag question for the caption (e.g. "Aap ke dost mein bhi VIP Bhai hai? Tag karo! 👇"), and "tags": 2-3 topic hashtag words without # (e.g. ["Diet","Gym"]).
 
 Reply with ONLY the JSON object: {"title": "...", "hook": "...", "question": "...", "tags": [...], "beats": [ ... ]}. "title": a curiosity title in Roman Urdu, max 60 characters, that sets up the brag and hides the twist with "..." and ends with 😂, e.g. "VIP Bhai ne iPhone dikhaya... dabbe mein kya nikla? 😂". Do NOT reveal the punchline in the title.
-"hook": a short ALL CAPS QUESTION that names the conflict, shown big in the first second, max 20 characters, e.g. "BIRYANI YA BURGER?" or "10,000 EIDI?".
+"hook": 1-3 word ALL CAPS teaser shown big in the first second, max 18 characters, e.g. "IPHONE YA DHOKA?".
 
 {{FEEDBACK}}

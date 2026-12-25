@@ -1,16 +1,10 @@
 {
  "id": "ep015",
- "title": "Shaadi mein VIP Bhai VIP guest... video mein kya tha? 😂",
- "hook": "VIP GUEST YA BHOOKA?",
- "question": "Shaadi mein aap pehle khana dhoondte ho ya dulha? 👇",
- "tags": [
-  "Shaadi",
-  "Khana"
- ],
+ "title": "Shaadi mein VIP Bhai VIP guest tha... video mein kya dikha? 😂",
  "beats": [
   {
    "walk_in": "vip",
-   "dur": 0.45,
+   "dur": 1.6,
    "cam": "wide"
   },
   {
@@ -22,6 +16,9 @@
    "cam": "speaker",
    "fx": [
     "jump"
+   ],
+   "sfx": [
+    "boing"
    ],
    "listener": {
     "pose": "cross",
@@ -37,12 +34,43 @@
    "eyes": "sus",
    "expr": "frown",
    "cam": "speaker",
+   "sfx": [
+    "dundun"
+   ],
    "listener": {
     "pose": "hands_hips",
     "expr": "smug"
    },
-   "say": "Video dekhi maine... tum stage pe nahi the.",
-   "ur": "ویڈیو دیکھی میں نے... تم سٹیج پہ نہیں تھے۔",
+   "say": "Sach? Stage pe dulhe ke saath the?",
+   "ur": "سچ؟ سٹیج پہ دولہے کے ساتھ تھے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Haan! Sabse aage, sabse pehle!",
+   "ur": "ہاں! سب سے آگے، سب سے پہلے!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "expr": "smug"
+   },
+   "say": "Video mein to tum kuch aur kar rahe the...",
+   "ur": "ویڈیو میں تو تم کچھ اور کر رہے تھے...",
    "events": [
     {
      "do": "appear",
@@ -63,12 +91,8 @@
    "voice": "shout",
    "sfx": [
     "scratch",
-    [
-     "boing",
-     0.25
-    ]
+    "boing"
    ],
-   "pad": 0.35,
    "listener": {
     "pose": "hands_up",
     "eyes": "wide",
@@ -99,8 +123,8 @@
     "eyes": "angry",
     "expr": "frown"
    },
-   "say": "Woh VIP line thi! Boti wali!",
-   "ur": "وہ وی آئی پی لائن تھی! بوٹی والی!"
+   "say": "Woh VIP line thi... boti wali.",
+   "ur": "وہ وی آئی پی لائن تھی... بوٹی والی۔"
   },
   {
    "who": "girl",
@@ -121,8 +145,8 @@
      "tremble"
     ]
    },
-   "say": "Teen plate le ke bhaage the!",
-   "ur": "تین پلیٹ لے کے بھاگے تھے!"
+   "say": "Teen plate le ke bhaage the tum!",
+   "ur": "تین پلیٹ لے کے بھاگے تھے تم!"
   },
   {
    "who": "vip",
@@ -137,8 +161,8 @@
      "anger"
     ]
    },
-   "say": "Ek meri, ek Ammi ki, ek... kal ke liye!",
-   "ur": "ایک میری، ایک امی کی، ایک... کل کے لیے!"
+   "say": "Ek meri, ek tumhari, ek Ammi ki!",
+   "ur": "ایک میری، ایک تمہاری، ایک امی کی!"
   },
   {
    "who": "girl",
@@ -151,16 +175,19 @@
    "voice": "laugh",
    "cam": "wide",
    "pad": 0.6,
-   "sfx": [
-    "rimshot"
-   ],
    "listener": {
     "pose": "scratch",
     "eyes": "wide",
     "expr": "nervous"
    },
-   "say": "Shaadi ka asli VIP: Boti VIP!",
+   "say": "Shaadi ka asli VIP: boti VIP!",
    "ur": "شادی کا اصلی وی آئی پی: بوٹی وی آئی پی!"
   }
+ ],
+ "hook": "VIP GUEST?",
+ "question": "Shaadi mein aap pehle khana dhoondte ho ya dulha? 👇",
+ "tags": [
+  "Shaadi",
+  "Khana"
  ]
 }

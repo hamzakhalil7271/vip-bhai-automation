@@ -267,7 +267,7 @@ def build(ep, vdir):
         b = dict(b)
         if 'say' in b:
             a = load_audio(os.path.join(vdir, f"l{b['line']:02d}.mp3")); clips[i] = a
-            b['dur'] = len(a) / M.SR + b.get('pad', .15)
+            b['dur'] = len(a) / M.SR + b.get('pad', .25)
         b['t0'] = t; t += b['dur']; beats.append(b)
     return beats, clips, t
 
@@ -433,8 +433,8 @@ def main(epf, vdir, out):
                                 dr.ellipse((ex_ - rr * .16, ey_ - rr * .2, ex_ + rr * .16, ey_ + rr * .2), fill=(255, 255, 255))
                                 dr.ellipse((ex_ - rr * .06 + sx * 4, ey_ - rr * .06, ex_ + rr * .06 + sx * 4, ey_ + rr * .06), fill=(0, 0, 0))
         if t < T:
-            if b.get('say') and lt <= b['dur'] - b.get('pad', .15):
-                ch_ = chunks(b['say']); dur = b['dur'] - b.get('pad', .15)
+            if b.get('say') and lt <= b['dur'] - b.get('pad', .25):
+                ch_ = chunks(b['say']); dur = b['dur'] - b.get('pad', .25)
                 lens = [sum(len(w) + 1 for w in q) for q in ch_]; tot = sum(lens); acc = 0; ci = len(ch_) - 1
                 for kk, L in enumerate(lens):
                     if lt < (acc + L) / tot * dur: ci = kk; break
@@ -449,7 +449,7 @@ def main(epf, vdir, out):
             if t < 2.8:
                 y = int(110 - 220 * (1 - eout(t / .4)))
                 dr.rounded_rectangle((70, y, W - 70, y + 110), 30, fill=(20, 20, 20)); dr.text((W / 2, y + 55), TITLE, font=TF2, fill=(255, 222, 40), anchor='mm')
-            if HOOK and .03 < t < max(HOOK_END, 1.5):
+            if HOOK and .03 < t < HOOK_END:
                 hk = eout(t / .22) * (1 + .06 * math.sin(t * 14)); f = font(max(40, int(HOOK_SZ * hk)))
                 dr.text((W / 2, 560), HOOK, font=f, fill=(255, 222, 40), anchor='mm', stroke_width=14, stroke_fill=(0, 0, 0))
         else:
@@ -464,22 +464,12 @@ def main(epf, vdir, out):
     ff.stdin.close(); ff.wait(); os.remove(wav)
     # prepend the teaser (cut from the rendered story) so the first second shows the twist
     body = out + '.body.mp4'; os.replace(out, body)
-    # the teaser carries the hook question big at the bottom, so the very first frame names the conflict
-    dtx = ''
-    if HOOK:
-        hf = out + '.hook.txt'; open(hf, 'w', encoding='utf-8').write(HOOK)
-        hsz = 120
-        while hsz > 60 and ImageDraw.Draw(Image.new('RGB', (1, 1))).textlength(HOOK, font=font(hsz)) > W - 140: hsz -= 4
-        esc = lambda s: s.replace('\\', '/').replace(':', '\\:').replace("'", "\\'")
-        dtx = (f",drawtext=fontfile='{esc(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'Baloo2.ttf'))}':textfile='{esc(hf)}'"
-               f":fontsize={hsz}:fontcolor=0xFFDE28:borderw=12:bordercolor=black:x=(w-text_w)/2:y=h*0.80")
     fc = (f"[0:v]split[v1][v2];[0:a]asplit[a1][a2];"
-          f"[v1]trim=start={T0:.3f}:duration={TEASE},setpts=PTS-STARTPTS{dtx}[tv];[a1]atrim=start={T0:.3f}:duration={TEASE},asetpts=PTS-STARTPTS,afade=t=out:st={TEASE - .12:.2f}:d=0.12[ta];"
+          f"[v1]trim=start={T0:.3f}:duration={TEASE},setpts=PTS-STARTPTS[tv];[a1]atrim=start={T0:.3f}:duration={TEASE},asetpts=PTS-STARTPTS,afade=t=out:st={TEASE - .12:.2f}:d=0.12[ta];"
           f"[v2]setpts=PTS-STARTPTS[mv];[a2]asetpts=PTS-STARTPTS[ma];[tv][ta][mv][ma]concat=n=2:v=1:a=1[v][a]")
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', body, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16',
                     '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], check=True)
     os.remove(body); total += TEASE
-    if HOOK and os.path.exists(out + '.hook.txt'): os.remove(out + '.hook.txt')
     print('RENDERED', out, round(total, 1))
 
 TYPE = None
