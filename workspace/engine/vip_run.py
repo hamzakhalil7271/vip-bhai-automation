@@ -173,7 +173,8 @@ SHARE = [
     'VIP Bhai ko aik mashwara dein 👇',
 ]
 
-def write_episode(used_titles):
+def write_episode(used_titles, shape_no=None, strict=False):
+    """strict: only a script that the judge really scored 7 or more is good enough, else an error."""
     sys.path.insert(0, str(FAIDA / '_pipeline' / 'authoring'))
     from mfm_authoring import provider as pv
     fcfg = rj(FAIDA / '_state' / 'pipeline.json', {})
@@ -184,7 +185,7 @@ def write_episode(used_titles):
     prompt = (ENGINE / 'writer_prompt.txt').read_text(encoding='utf-8')
     prompt = prompt.replace('{{USED}}', '\n'.join('- ' + t for t in used_titles[-60:]) or '- (none)')
     prompt = prompt.replace('{{EX1}}', json.dumps(ex1, ensure_ascii=False)).replace('{{EX2}}', json.dumps(ex2, ensure_ascii=False))
-    prompt = prompt.replace('{{SHAPE}}', SHAPES[len(used_titles) % len(SHAPES)])
+    prompt = prompt.replace('{{SHAPE}}', SHAPES[(len(used_titles) if shape_no is None else shape_no) % len(SHAPES)])
     work = STATE / 'writer-work'; work.mkdir(parents=True, exist_ok=True)
     feedback = ''; best = None
     for attempt in range(1, 4):
@@ -200,16 +201,17 @@ def write_episode(used_titles):
             log(f'writer attempt {attempt} invalid: {e}'); continue
         score, fix = judge_episode(pv, binary, model, ep, work)
         log(f'writer attempt {attempt}: "{ep["title"]}" funny score {score}/10')
+        if strict and fix is None: raise RuntimeError('no real judge score')
         if best is None or score > best[0]: best = (score, ep)
         if score >= 7: log(f'writer ok: {ep["title"]}'); return ep
         feedback = ('YOUR LAST SCRIPT WAS REJECTED AS NOT FUNNY ENOUGH (' + str(score) + '/10). Editor notes: ' + fix +
                     '\nWrite a DIFFERENT, funnier episode that fixes this.')
-    if best and best[0] >= 6: log(f'writer ok (best try {best[0]}/10): {best[1]["title"]}'); return best[1]
+    if best and best[0] >= 6 and not strict: log(f'writer ok (best try {best[0]}/10): {best[1]["title"]}'); return best[1]
     raise RuntimeError('AI writer failed 3 times')
 
 JUDGE = """You are a strict comedy editor for a Pakistani Urdu family comedy Shorts channel (VIP Bhai, a show-off who gets exposed by his smart friend).
 Score this 25-35 second script from 1 to 10 for how funny and share-worthy it is for a Pakistani audience. Be harsh: 5 = average, 7 = good enough to post, 9 = viral.
-Check: is the situation relatable daily life? Is the twist a visible surprise? Is VIP's excuse funny? Is the last line a quotable roast that calls back the first brag? Any boring filler lines? Does it make sense?
+Check: is the situation relatable daily life? Is the twist a visible surprise? Is VIP's excuse funny? Is the last line a short, quotable punchline that fits this story shape? Any boring filler lines? Does it make sense?
 Reply with ONLY JSON: {"score": <1-10>, "fix": "<one or two sentences on what would make it funnier>"}
 
 SCRIPT:
@@ -222,9 +224,23 @@ def judge_episode(pv, binary, model, ep, work):
         j = pv.extract_json_object(res.get('text') or '')
         return max(1, min(10, int(float(j.get('score', 0))))), str(j.get('fix') or '')[:400]
     except Exception as e:
-        log(f'judge failed ({e}); accepting the script'); return 7, ''
+        log(f'judge failed ({e}); accepting the script'); return 7, None
 
 # ---------------- episode selection ----------------
+MIX_WRITER_SECONDS = 360     # the writer gets this long while queued episodes are left, so a slow AI never delays a post
+
+def mixed_episode(titles, seconds=None):
+    """A fresh AI episode between the queued ones, or None (then the queued episode is used as always)."""
+    import threading
+    box = {}
+    def work():
+        try: box['ep'] = write_episode(titles, shape_no=len(titles) // 2, strict=True)
+        except BaseException as e: box['err'] = f'{type(e).__name__}: {e}'
+    t = threading.Thread(target=work, daemon=True); t.start(); t.join(seconds or MIX_WRITER_SECONDS)
+    ep = box.get('ep')
+    if ep: ep['id'] = f"ai{now():%Y%m%d%H%M}"; return ep
+    log(f"mixed writer gave no episode ({box.get('err') or 'too slow'}); using the queue"); return None
+
 def next_episode():
     used = rj(STATE / 'used.json', {'ids': [], 'titles': []})
     def unused(folder):
@@ -238,7 +254,7 @@ def next_episode():
         if ep: log('using a reserve episode after a failed build'); return ep
     if not os.environ.get('VIP_FORCE_WRITER'):
         ep = unused('backlog')
-        if ep: return ep
+        if ep: return (mixed_episode(used['titles']) if len(used['titles']) % 2 else None) or ep
     try:
         ep = write_episode(used['titles'])
         ep['id'] = f"ai{now():%Y%m%d%H%M}"
