@@ -153,6 +153,26 @@ def ask_llm(pv, binary, model, prompt, work, timeout):
     if txt: return {'ok': True, 'text': txt, 'via': 'gemini'}
     res = pv._run_cli(binary, model, prompt, work, timeout); res['via'] = 'opencode'; return res
 
+# one story shape per episode, in turn, so the episodes do not all follow the same plot
+SHAPES = [
+    'BRAG AND FAIL: VIP brags in line 1, the girl gets suspicious, his brag falls apart in front of us, he defends it with proud dumb logic, she closes with a roast.',
+    'BAD PLAN: VIP explains a "genius" plan to fix a small home problem. It works for a moment, then goes wrong in a way we can see. The girl had warned him in line 2.',
+    'TABLES TURN: The girl is the one who brags or hides something this time. VIP catches her, enjoys it too much, and then his own mistake comes out.',
+    'MISUNDERSTANDING: Both talk about the same thing but mean two different things (e.g. he means the biscuit box, she means a gift). The reveal shows what it really was.',
+    'COUNTDOWN: Something must be done before Ammi, Abbu or the guests arrive. Every line makes it worse. End exactly when time is over.',
+    'CHALLENGE: The girl gives VIP a tiny challenge (one hour without phone, eat one green chilli). He is sure he will win. Show how he cheats and gets caught.',
+    'KIND TWIST: VIP hides something and looks guilty. The girl exposes it, and it was something nice he did for her or Ammi. He gets shy, then ruins it with one silly line.',
+    'EXPERT ADVICE: VIP teaches a daily-life skill as an "expert" (haggling, making chai, talking to a rishta aunty). The girl follows it word by word and the result is a disaster for him.',
+]
+# last caption line, chosen by the slug
+SHARE = [
+    'Jis dost ki yeh aadat hai, usko tag karein! 😂',
+    'Agli kahani kis baat par banayein? Comment karein!',
+    'Apne ghar walon ko dikhayein aur un ka reaction batayein 😄',
+    'Sab se mazay ki line kaun si lagi?',
+    'VIP Bhai ko aik mashwara dein 👇',
+]
+
 def write_episode(used_titles):
     sys.path.insert(0, str(FAIDA / '_pipeline' / 'authoring'))
     from mfm_authoring import provider as pv
@@ -164,6 +184,7 @@ def write_episode(used_titles):
     prompt = (ENGINE / 'writer_prompt.txt').read_text(encoding='utf-8')
     prompt = prompt.replace('{{USED}}', '\n'.join('- ' + t for t in used_titles[-60:]) or '- (none)')
     prompt = prompt.replace('{{EX1}}', json.dumps(ex1, ensure_ascii=False)).replace('{{EX2}}', json.dumps(ex2, ensure_ascii=False))
+    prompt = prompt.replace('{{SHAPE}}', SHAPES[len(used_titles) % len(SHAPES)])
     work = STATE / 'writer-work'; work.mkdir(parents=True, exist_ok=True)
     feedback = ''; best = None
     for attempt in range(1, 4):
@@ -290,7 +311,7 @@ def build(date, slot, ep=None):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '3', '-i', str(video), '-frames:v', '1', '-q:v', '3', str(out / f'{slug}-cover.jpg')])
     # pack for the publisher's metadata builder
     q = ep.get('question') or 'Aap ke saath kabhi aisa hua? Comment mein batayein!'
-    caption = [ep['title'] if '😂' in ep['title'] else ep['title'] + ' 😂', q, 'Jis dost ki yeh aadat hai, usko tag karein! 😂']
+    caption = [ep['title'] if '😂' in ep['title'] else ep['title'] + ' 😂', q, SHARE[sum(map(ord, slug)) % len(SHARE)]]
     wj(ROOT / '_pipeline' / 'packs' / slug / 'script.json', {'title': ep['title'], 'slug': slug,
         'post': {'caption': caption, 'hashtags': ' '.join(['#VIPBhai', '#Comedy', '#Funny', '#Urdu', '#Pakistan'] + ['#' + x for x in ep.get('tags', [])] + ['#Shorts'])}})
     mk = {'state': 'built', 'slug': slug, 'output_dir': str(out), 'title': ep['title'], 'episode_id': ep['id'], 'built': now().isoformat(),

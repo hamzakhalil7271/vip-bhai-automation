@@ -4,14 +4,9 @@ CHARACTERS
 - vip = VIP Bhai: tall stickman in a black suit, tie and black sunglasses. Overconfident show-off, always bragging ("VIP log ..."), lies to look cool, then gets caught and panics. Scared of Ammi and Abbu.
 - girl = his smart friend (stylish girl, black top, cargo pants). Sharp, sarcastic, always exposes his lie and roasts him. Ends the video laughing at him.
 
-WRITE ONE NEW EPISODE (25-35 seconds) as pure JSON. Desi everyday situation (ghar, mohalla, exam, shaadi, rishta, bijli, load shedding, cricket, mobile, khana, Eid, paise, school, online shopping, gym, dieting etc). Structure:
-1. VIP brags about something (hook in the very first line).
-2. Girl gets curious or suspicious.
-3. 2-3 lines of build-up.
-4. The twist: his brag turns out to be fake / a funny fail.
-5. VIP panics with a silly excuse.
-6. Optional gag beat: Ammi/Abbu's flying chappal hits him ("chappal") OR the electricity goes ("lightsout").
-7. Last line: girl laughs and roasts him with a short punchline.
+WRITE ONE NEW EPISODE (25-35 seconds) as pure JSON. Desi everyday situation (ghar, mohalla, exam, shaadi, rishta, bijli, load shedding, cricket, mobile, khana, Eid, paise, school, online shopping, gym, dieting etc). STORY SHAPE FOR THIS EPISODE (follow it, every episode uses another shape):
+{{SHAPE}}
+The characters stay the same. VIP may lose, win by luck, or turn out to be kind. Use the chappal or lights gag only if the shape needs it, and not the way old episodes did.
 Total 8 to 10 spoken lines, each line SHORT (max 10 words). Clean family-friendly humour, no politics, no religion jokes, no insults about real people or groups, no brands except generic words.
 
 Each spoken line needs BOTH:
