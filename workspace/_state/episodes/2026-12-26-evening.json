@@ -1,0 +1,222 @@
+{
+ "id": "ep011",
+ "title": "Rishte wale VIP Bhai se impress... asal baat kya thi? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Rishte wale mujhe dekh ke impress ho gaye!",
+   "ur": "رشتے والے مجھے دیکھ کے امپریس ہو گئے!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Sach? Kya bola unhon ne?",
+   "ur": "سچ؟ کیا بولا انہوں نے؟",
+   "line": 1,
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Bole, larka chai bohat achi laata hai!",
+   "ur": "بولے، لڑکا چائے بہت اچھی لاتا ہے!",
+   "line": 2,
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "chai"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Ruko... tum hi chai le ke gaye the?",
+   "ur": "رکو... تم ہی چائے لے کے گئے تھے؟",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Haan, tray mein, poore style se!",
+   "ur": "ہاں، ٹرے میں، پورے سٹائل سے!",
+   "line": 4,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Pagal! Woh tumhe naukar samajh rahe the!",
+   "ur": "پاگل! وہ تمہیں نوکر سمجھ رہے تھے!",
+   "line": 5,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Isi liye unhon ne pachaas rupay tip di!",
+   "ur": "اسی لیے انہوں نے پچاس روپے ٹپ دی!",
+   "line": 6,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "cam": "wide",
+   "listener": {},
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Rishta nahi, chai wale ki naukri pakki!",
+   "ur": "رشتہ نہیں، چائے والے کی نوکری پکی!",
+   "line": 7,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "RISHTA PAKKA?",
+ "question": "Rishte walon ke saamne aap ne kya kiya tha? 👇",
+ "tags": [
+  "Rishta",
+  "Shaadi"
+ ]
+}

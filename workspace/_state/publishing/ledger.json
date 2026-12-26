@@ -1250,6 +1250,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "97a418931501a5359d369c50f41c7135ff2d9238bf1fb668a4e0e87a599b78a7|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-26",
+      "slot": "evening",
+      "sha256": "97a418931501a5359d369c50f41c7135ff2d9238bf1fb668a4e0e87a599b78a7",
+      "slug": "rishte-wale-vip-bhai-se-impress-asal-baat-kya-thi",
+      "post_id": "pmEjYwrvi4c",
+      "url": "https://youtube.com/shorts/pmEjYwrvi4c",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-26T21:07:16+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "3SQJfLVl-zeIIk90lDfyV2eYZbM",
+        "id": "pmEjYwrvi4c",
+        "snippet": {
+          "publishedAt": "2026-12-26T16:07:14Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "Rishte wale VIP Bhai se impress... asal baat kya thi? 😂",
+          "description": "Rishte wale VIP Bhai se impress... asal baat kya thi? 😂\n\nRishte walon ke saamne aap ne kya kiya tha? 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Rishta #Shaadi #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pmEjYwrvi4c/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pmEjYwrvi4c/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pmEjYwrvi4c/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Pakistan",
+            "Rishta",
+            "Shaadi",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "Rishte wale VIP Bhai se impress... asal baat kya thi? 😂",
+            "description": "Rishte wale VIP Bhai se impress... asal baat kya thi? 😂\n\nRishte walon ke saamne aap ne kya kiya tha? 👇\n\nJis dost ki yeh aadat hai, usko tag karein! 😂\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Rishta #Shaadi #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
