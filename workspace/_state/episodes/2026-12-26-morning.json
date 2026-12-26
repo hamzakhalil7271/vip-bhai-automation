@@ -1,0 +1,224 @@
+{
+ "id": "ep010",
+ "title": "VIP Bhai diet pe hai... jeb mein kya mila? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Main ab strict diet pe hun, sirf salad!",
+   "ur": "میں اب سخت ڈائٹ پہ ہوں، صرف سلاد!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Wah! Kitne din se?",
+   "ur": "واہ! کتنے دن سے؟",
+   "line": 1,
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Poore do ghante se! Iron will hai mera.",
+   "ur": "پورے دو گھنٹے سے! آئرن ول ہے میرا۔",
+   "line": 2,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Phir tumhari jeb se cheese ki khushboo kyun aa rahi hai?",
+   "ur": "پھر تمہاری جیب سے چیز کی خوشبو کیوں آ رہی ہے؟",
+   "line": 3,
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Kaun si jeb? Meri koi jeb nahi hai!",
+   "ur": "کون سی جیب؟ میری کوئی جیب نہیں ہے!",
+   "line": 4,
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "open"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "burger"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Yeh haath mein kya hai? Double cheese burger!",
+   "ur": "یہ ہاتھ میں کیا ہے؟ ڈبل چیز برگر!",
+   "line": 5,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Yeh... salad hai, burger ke kapde pehne hue.",
+   "ur": "یہ... سلاد ہے، برگر کے کپڑے پہنے ہوئے۔",
+   "line": 6,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Salad mein double cheese? Sharam karo!",
+   "ur": "سلاد میں ڈبل چیز؟ شرم کرو!",
+   "line": 7,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Diet VIP: din mein salad, raat ko burger!",
+   "ur": "ڈائٹ وی آئی پی: دن میں سلاد، رات کو برگر!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "SIRF SALAD?",
+ "question": "Aap ka diet kitne din chalta hai? Sach batao! 👇",
+ "tags": [
+  "Diet",
+  "Burger"
+ ]
+}
