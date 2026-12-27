@@ -186,6 +186,9 @@ def write_episode(used_titles, shape_no=None, strict=False):
     prompt = prompt.replace('{{USED}}', '\n'.join('- ' + t for t in used_titles[-60:]) or '- (none)')
     prompt = prompt.replace('{{EX1}}', json.dumps(ex1, ensure_ascii=False)).replace('{{EX2}}', json.dumps(ex2, ensure_ascii=False))
     prompt = prompt.replace('{{SHAPE}}', SHAPES[(len(used_titles) if shape_no is None else shape_no) % len(SHAPES)])
+    try:
+        import winner; winner.STATE = str(STATE / 'winners.json'); prompt = winner.hint('UCc2UsBNlNAcFsU0CkFYg2Nw', hooks=False) + prompt
+    except Exception as e: log(f'winner hint skipped: {e!r}')
     work = STATE / 'writer-work'; work.mkdir(parents=True, exist_ok=True)
     feedback = ''; best = None
     for attempt in range(1, 4):
