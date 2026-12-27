@@ -1318,6 +1318,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "c304268b6d821a348cf806c618f974bf84ba6ce24342567ba9d402132caead78|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-27",
+      "slot": "morning",
+      "sha256": "c304268b6d821a348cf806c618f974bf84ba6ce24342567ba9d402132caead78",
+      "slug": "vip-bhai-ka-gali-cricket-mein-chakka-ball-kahan-ga",
+      "post_id": "P80f17MFKfE",
+      "url": "https://youtube.com/shorts/P80f17MFKfE",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-27T17:10:04+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "gFFx79iZ3Bq-OZtUWWsIxQA78IY",
+        "id": "P80f17MFKfE",
+        "snippet": {
+          "publishedAt": "2026-12-27T12:10:03Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ka gali cricket mein chakka... ball kahan gayi? 😂",
+          "description": "VIP Bhai ka gali cricket mein chakka... ball kahan gayi? 😂\n\nGali cricket mein khirki kis ne todi thi? Tag karo! 👇\n\nVIP Bhai ko aik mashwara dein 👇\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Cricket #Gali #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/P80f17MFKfE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/P80f17MFKfE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/P80f17MFKfE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Cricket",
+            "Funny",
+            "FunnyUrdu",
+            "Gali",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ka gali cricket mein chakka... ball kahan gayi? 😂",
+            "description": "VIP Bhai ka gali cricket mein chakka... ball kahan gayi? 😂\n\nGali cricket mein khirki kis ne todi thi? Tag karo! 👇\n\nVIP Bhai ko aik mashwara dein 👇\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Cricket #Gali #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }

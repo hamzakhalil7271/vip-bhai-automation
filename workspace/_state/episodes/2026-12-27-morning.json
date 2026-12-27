@@ -1,0 +1,220 @@
+{
+ "id": "ep012",
+ "title": "VIP Bhai ka gali cricket mein chakka... ball kahan gayi? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Aaj gali mein main ne aisa chakka maara!",
+   "ur": "آج گلی میں میں نے ایسا چھکا مارا!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Kitna door gayi ball?",
+   "ur": "کتنی دور گئی بال؟",
+   "line": 1,
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Seedhi aasmaan mein! Aaj tak wapas nahi aayi.",
+   "ur": "سیدھی آسمان میں! آج تک واپس نہیں آئی۔",
+   "line": 2,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Achha? Aur Uncle ki khirki kis ne todi?",
+   "ur": "اچھا؟ اور انکل کی کھڑکی کس نے توڑی؟",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Kaun si khirki? Main to ghar pe tha!",
+   "ur": "کون سی کھڑکی؟ میں تو گھر پہ تھا!",
+   "line": 4,
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "open"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Abhi to bola chakka tum ne maara!",
+   "ur": "ابھی تو بولا چھکا تم نے مارا!",
+   "line": 5,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh... ball ne khud direction badli!",
+   "ur": "وہ... بال نے خود ڈائریکشن بدلی!",
+   "line": 6,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "UNCLE KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "cam": "wide",
+   "listener": {},
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Ball aasmaan mein nahi, Uncle ke ghar mein!",
+   "ur": "بال آسمان میں نہیں، انکل کے گھر میں!",
+   "line": 7,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "CHAKKA YA DHOKA?",
+ "question": "Gali cricket mein khirki kis ne todi thi? Tag karo! 👇",
+ "tags": [
+  "Cricket",
+  "Gali"
+ ]
+}
