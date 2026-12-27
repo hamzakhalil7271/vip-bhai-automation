@@ -1,0 +1,170 @@
+{
+ "id": "ep040",
+ "title": "VIP Bhai ka phool kabhi nahi murjhata... raaz kya hai? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Ek mahina ho gaya, mera phool aaj bhi taaza hai!",
+   "ur": "ایک مہینہ ہو گیا، میرا پھول آج بھی تازہ ہے!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "rose"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Roz pani, dhoop, aur raat ko kahani!",
+   "ur": "روز پانی، دھوپ، اور رات کو کہانی!"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "wide",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "say": "Haan! Kal pariyon wali pe muskuraya bhi tha!",
+   "ur": "ہاں! کل پریوں والی پہ مسکرایا بھی تھا!",
+   "events": [
+    {
+     "do": "give",
+     "item": "rose",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ]
+   },
+   "say": "VIP... yeh phool to plastic ka hai!",
+   "ur": "وی آئی پی... یہ پھول تو پلاسٹک کا ہے!"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Isi liye kabhi shikayat nahi ki, bohat sabr wala hai!",
+   "ur": "اسی لیے کبھی شکایت نہیں کی، بہت صبر والا ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Aur woh kone wala asli paudha kahan gaya?",
+   "ur": "اور وہ کونے والا اصلی پودا کہاں گیا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Woh sookh gaya... main samjha woh naqli hai!",
+   "ur": "وہ سوکھ گیا... میں سمجھا وہ نقلی ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Naqli ko kahani sunayi, asli ko pani nahi!",
+   "ur": "نقلی کو کہانی سنائی، اصلی کو پانی نہیں!"
+  }
+ ],
+ "hook": "KAMAAL KA MAALI?",
+ "question": "Aap ke ghar ke paudhon ka khayal kaun rakhta hai? 👇",
+ "tags": [
+  "Phool",
+  "Garden"
+ ]
+}

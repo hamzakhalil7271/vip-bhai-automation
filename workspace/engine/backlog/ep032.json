@@ -1,0 +1,160 @@
+{
+ "id": "ep032",
+ "title": "VIP Bhai ka roz ka burger... asal mein kaun khata hai? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "VIP! Tumhare do burger the, ek kahan gaya?",
+   "ur": "وی آئی پی! تمہارے دو برگر تھے، ایک کہاں گیا؟",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "burger"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Kha liya! VIP ki bhook bhi VIP hai!",
+   "ur": "کھا لیا! وی آئی پی کی بھوک بھی وی آئی پی ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Itni jaldi? Munh pe ketchup tak nahi!",
+   "ur": "اتنی جلدی؟ منہ پہ کیچپ تک نہیں!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Phir chowkidar uncle ke haath mein kis ka burger hai?",
+   "ur": "پھر چوکیدار انکل کے ہاتھ میں کس کا برگر ہے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Woh... burger khud chal ke gaya hoga!",
+   "ur": "وہ... برگر خود چل کے گیا ہوگا!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Uncle ne bataya, tum roz un ko khilate ho!",
+   "ur": "انکل نے بتایا، تم روز ان کو کھلاتے ہو!"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Aahista bolo! Meri show-off wali izzat ka sawal hai!",
+   "ur": "آہستہ بولو! میری شو آف والی عزت کا سوال ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "wide",
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "normal",
+    "expr": "smile"
+   },
+   "say": "Pehli dafa jhoot pakda, aur dil khush hua!",
+   "ur": "پہلی دفعہ جھوٹ پکڑا، اور دل خوش ہوا!"
+  }
+ ],
+ "hook": "BURGER KAHAN?",
+ "question": "Aap ka kaun sa dost chhup ke neki karta hai? Tag karo! 👇",
+ "tags": [
+  "Burger",
+  "Dosti"
+ ]
+}

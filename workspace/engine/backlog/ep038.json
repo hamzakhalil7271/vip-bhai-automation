@@ -1,0 +1,167 @@
+{
+ "id": "ep038",
+ "title": "VIP Bhai ki bari business call... line pe kaun tha? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Haan, das truck bhej do! Aaj hi chahiye!",
+   "ur": "ہاں، دس ٹرک بھیج دو! آج ہی چاہیے!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Itni bari deal? Kis se baat ho rahi hai?",
+   "ur": "اتنی بڑی ڈیل؟ کس سے بات ہو رہی ہے؟"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "To phir yeh phone abhi baj kyun raha hai?",
+   "ur": "تو پھر یہ فون ابھی بج کیوں رہا ہے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Yeh... call ke andar doosri call hai!",
+   "ur": "یہ... کال کے اندر دوسری کال ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Screen pe likha hai: Ammi, saatvi dafa!",
+   "ur": "سکرین پہ لکھا ہے: امی، ساتویں دفعہ!"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Ammi bhi partner hain... dahi department ki!",
+   "ur": "امی بھی پارٹنر ہیں... دہی ڈیپارٹمنٹ کی!"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Ji Ammi... aadha kilo dahi... ji, abhi laya!",
+   "ur": "جی امی... آدھا کلو دہی... جی، ابھی لایا!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Das truck ki deal, aadha kilo dahi pe khatam!",
+   "ur": "دس ٹرک کی ڈیل، آدھا کلو دہی پہ ختم!"
+  }
+ ],
+ "hook": "BARI DEAL?",
+ "question": "Aap ne kabhi jhooti phone call ki hai? Sach batao! 👇",
+ "tags": [
+  "PhoneCall",
+  "Ammi"
+ ]
+}

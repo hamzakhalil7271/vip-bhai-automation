@@ -1,0 +1,207 @@
+{
+ "id": "ep039",
+ "title": "VIP Bhai ka jaadu... note gayab hua, phir? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "VIP jaadugar hai! Zara ek note dena.",
+   "ur": "وی آئی پی جادوگر ہے! ذرا ایک نوٹ دینا۔",
+   "events": [
+    {
+     "do": "appear",
+     "who": "girl",
+     "item": "money"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Yeh lo. Lekin wapas chahiye!",
+   "ur": "یہ لو۔ لیکن واپس چاہیے!",
+   "events": [
+    {
+     "do": "give",
+     "item": "money",
+     "from": "girl",
+     "to": "vip",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "wide",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "say": "Dekho dekho... aabra ka daabra... gayab!",
+   "ur": "دیکھو دیکھو... آبرا کا ڈابرا... غائب!",
+   "events": [
+    {
+     "do": "drop",
+     "who": "vip"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Waah! Ab wapas lao.",
+   "ur": "واہ! اب واپس لاؤ۔"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Wapas? Woh hissa to doosri video mein tha...",
+   "ur": "واپس؟ وہ حصہ تو دوسری ویڈیو میں تھا..."
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Matlab tum aadha jaadu seekh ke aaye ho?",
+   "ur": "مطلب تم آدھا جادو سیکھ کے آئے ہو؟"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "wide",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Aasteen jhaado, jaadugar sahab!",
+   "ur": "آستین جھاڑو، جادوگر صاحب!"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "wide",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "say": "Arre! Note khud wapas aa gaya, asli jaadu!",
+   "ur": "ارے! نوٹ خود واپس آ گیا، اصلی جادو!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "money"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Haath ki safai thi, aasteen ne gawahi de di!",
+   "ur": "ہاتھ کی صفائی تھی، آستین نے گواہی دے دی!"
+  }
+ ],
+ "hook": "ASLI JAADU?",
+ "question": "Aap ko kaun sa jaadu aata hai? Comment karo! 👇",
+ "tags": [
+  "Jaadu",
+  "Magic"
+ ]
+}

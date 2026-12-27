@@ -1,0 +1,190 @@
+{
+ "id": "ep031",
+ "title": "VIP Bhai ne doobte hue ko bachaya... woh kaun tha? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Aaj maine kisi ko apni aankhon ke saamne doobte dekha!",
+   "ur": "آج میں نے کسی کو اپنی آنکھوں کے سامنے ڈوبتے دیکھا!"
+  },
+  {
+   "who": "girl",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "think",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Haaye! Kahan? Nehar mein?",
+   "ur": "ہائے! کہاں؟ نہر میں؟"
+  },
+  {
+   "who": "vip",
+   "pose": "think",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Jagah garam thi, gehri thi, aur waqt do second!",
+   "ur": "جگہ گرم تھی، گہری تھی، اور وقت دو سیکنڈ!"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Do ungliyan daal deen! Par woh aadha toot gaya...",
+   "ur": "دو انگلیاں ڈال دیں! پر وہ آدھا ٹوٹ گیا..."
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Toot gaya? Kaun tha woh bechara?",
+   "ur": "ٹوٹ گیا؟ کون تھا وہ بیچارہ؟"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "panic",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "open"
+   },
+   "say": "Mera biscuit! Is chai ke cup mein!",
+   "ur": "میرا بسکٹ! اس چائے کے کپ میں!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "chai"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "wide",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Main rone wali thi, aur yeh biscuit nikla?",
+   "ur": "میں رونے والی تھی، اور یہ بسکٹ نکلا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Doosra biscuit bheja tha bachane... woh bhi gaya!",
+   "ur": "دوسرا بسکٹ بھیجا تھا بچانے... وہ بھی گیا!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Poori rescue team chai mein, hero ki ungli geeli!",
+   "ur": "پوری ریسکیو ٹیم چائے میں، ہیرو کی انگلی گیلی!"
+  }
+ ],
+ "hook": "BACHAO!",
+ "question": "Aap ka bhi kabhi chai mein kuch dooba hai? 👇",
+ "tags": [
+  "Chai",
+  "Biscuit"
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "ep028",
+ "title": "VIP Bhai ka voice note... galti se kahan gaya? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Dost ko voice note bheja, Abbu ki poori naqal utari!",
+   "ur": "دوست کو وائس نوٹ بھیجا، ابو کی پوری نقل اتاری!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "wide",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "say": "Suno zara: \"Beta, pankha band karo, bill aata hai!\"",
+   "ur": "سنو ذرا: بیٹا، پنکھا بند کرو، بل آتا ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Bilkul Abbu! Phir dost ne kya kaha?",
+   "ur": "بالکل ابو! پھر دوست نے کیا کہا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "think",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Ajeeb baat hai... pachees logon ne sun liya.",
+   "ur": "عجیب بات ہے... پچیس لوگوں نے سن لیا۔",
+   "events": [
+    {
+     "do": "give",
+     "item": "phone",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ]
+   },
+   "say": "Pachees? Yeh dost nahi, family group hai!",
+   "ur": "پچیس؟ یہ دوست نہیں، فیملی گروپ ہے!"
+  },
+  {
+   "who": "vip",
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "voice": "panic",
+   "cam": "speaker",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "say": "Delete karo! Delete! Woh button kahan hota hai?",
+   "ur": "ڈیلیٹ کرو! ڈیلیٹ! وہ بٹن کہاں ہوتا ہے؟"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Abbu ka jawab aaya: naqal achi hai, ab ghar aao.",
+   "ur": "ابو کا جواب آیا: نقل اچھی ہے، اب گھر آؤ۔"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Naqal do second ki, class do ghante ki!",
+   "ur": "نقل دو سیکنڈ کی، کلاس دو گھنٹے کی!"
+  }
+ ],
+ "hook": "KIS KO BHEJA?",
+ "question": "Aap ne kabhi ghalat group mein message bheja hai? 👇",
+ "tags": [
+  "VoiceNote",
+  "FamilyGroup"
+ ]
+}

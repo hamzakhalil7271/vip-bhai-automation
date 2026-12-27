@@ -1,0 +1,163 @@
+{
+ "id": "ep037",
+ "title": "VIP Bhai ka shortcut... do ghante baad kahan pohanche? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Map band karo! VIP ko shortcut pata hai!",
+   "ur": "میپ بند کرو! وی آئی پی کو شارٹ کٹ پتا ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "wide",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Do ghante ho gaye! Dawat wala ghar kahan hai?",
+   "ur": "دو گھنٹے ہو گئے! دعوت والا گھر کہاں ہے؟"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Yeh gali teesri dafa aa rahi hai.",
+   "ur": "یہ گلی تیسری دفعہ آ رہی ہے۔"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Gali ko hum pasand aa gaye hain, madam!",
+   "ur": "گلی کو ہم پسند آ گئے ہیں، میڈم!"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "wide",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "say": "Lo, pohanch gaye! Kya shandaar kamra hai!",
+   "ur": "لو، پہنچ گئے! کیا شاندار کمرہ ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "VIP! Yeh to tumhara apna ghar hai!",
+   "ur": "وی آئی پی! یہ تو تمہارا اپنا گھر ہے!"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Dekha? Itna tez shortcut, wapas bhi aa gaye!",
+   "ur": "دیکھا؟ اتنا تیز شارٹ کٹ، واپس بھی آ گئے!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Do ghante ka safar, apne hi sofe tak!",
+   "ur": "دو گھنٹے کا سفر، اپنے ہی صوفے تک!"
+  }
+ ],
+ "hook": "SHORTCUT?",
+ "question": "Aap ke group mein shortcut wala VIP kaun hai? Tag karo! 👇",
+ "tags": [
+  "Shortcut",
+  "Raasta"
+ ]
+}

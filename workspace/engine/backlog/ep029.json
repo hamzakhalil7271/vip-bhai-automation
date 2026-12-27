@@ -1,0 +1,175 @@
+{
+ "id": "ep029",
+ "title": "VIP Bhai ke das alarm... subah kaun utha? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Subah paanch baje uthne ke liye das alarm lagaye!",
+   "ur": "صبح پانچ بجے اٹھنے کے لیے دس الارم لگائے!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "VIP neend hai, madam, is ka protocol hota hai!",
+   "ur": "وی آئی پی نیند ہے، میڈم، اس کا پروٹوکول ہوتا ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "To aaj subah paanch baje uth gaye?",
+   "ur": "تو آج صبح پانچ بجے اٹھ گئے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "think",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Main to nahi... lekin baaki sab uth gaye.",
+   "ur": "میں تو نہیں... لیکن باقی سب اٹھ گئے۔"
+  },
+  {
+   "who": "girl",
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Baaki sab? Kaun kaun?",
+   "ur": "باقی سب؟ کون کون؟"
+  },
+  {
+   "who": "vip",
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown",
+    "fx": [
+     "anger"
+    ]
+   },
+   "say": "Ammi, Abbu, padosi, aur padosi ka murgha!",
+   "ur": "امی، ابو، پڑوسی، اور پڑوسی کا مرغا!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Murgha bhi tumhare alarm se utha?",
+   "ur": "مرغا بھی تمہارے الارم سے اٹھا؟"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Haan! Ab woh roz mujh se time poochta hai!",
+   "ur": "ہاں! اب وہ روز مجھ سے ٹائم پوچھتا ہے!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Alarm VIP ka, jaagna poore mohalle ka!",
+   "ur": "الارم وی آئی پی کا، جاگنا پورے محلے کا!"
+  }
+ ],
+ "hook": "DAS ALARM?",
+ "question": "Aap kitne alarm laga kar bhi nahi uthte? 👇",
+ "tags": [
+  "Alarm",
+  "Neend"
+ ]
+}

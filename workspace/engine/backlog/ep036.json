@@ -1,0 +1,159 @@
+{
+ "id": "ep036",
+ "title": "Rickshaw wale se VIP Bhai ki behes... kitne pe maana? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Aaj rickshaw wale ko main ne bhaav taav sikha diya!",
+   "ur": "آج رکشہ والے کو میں نے بھاؤ تاؤ سکھا دیا!"
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug"
+   },
+   "say": "Achha? Us ne kitne maange the?",
+   "ur": "اچھا؟ اس نے کتنے مانگے تھے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Do sau! Main ne kaha, itna? Bilkul nahi!",
+   "ur": "دو سو! میں نے کہا، اتنا؟ بالکل نہیں!"
+  },
+  {
+   "who": "vip",
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "wide",
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "say": "Aadha ghanta behes hui... aakhir teen sau pe maan gaya!",
+   "ur": "آدھا گھنٹہ بحث ہوئی... آخر تین سو پہ مان گیا!",
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "money"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "voice": "shout",
+   "cam": "punch",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ]
+   },
+   "say": "Us ne do sau maange, tum ne teen sau diye?",
+   "ur": "اس نے دو سو مانگے، تم نے تین سو دیے؟"
+  },
+  {
+   "who": "vip",
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "voice": "cool",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Haan! Do sau pe ada hua tha, main ne hila diya!",
+   "ur": "ہاں! دو سو پہ اڑا ہوا تھا، میں نے ہلا دیا!"
+  },
+  {
+   "who": "vip",
+   "pose": "think",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "listener": {
+    "pose": "idle",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "say": "Bola: sahab, kal bhi aap hi behes karna!",
+   "ur": "بولا: صاحب، کل بھی آپ ہی بحث کرنا!"
+  },
+  {
+   "who": "girl",
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "voice": "laugh",
+   "cam": "wide",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous"
+   },
+   "say": "Behes VIP jeeta, paise rickshaw wala!",
+   "ur": "بحث وی آئی پی جیتا، پیسے رکشہ والا!"
+  }
+ ],
+ "hook": "KITNA KIRAYA?",
+ "question": "Rickshaw wale se aap kitne kam karwate ho? 👇",
+ "tags": [
+  "Rickshaw",
+  "Kiraya"
+ ]
+}
