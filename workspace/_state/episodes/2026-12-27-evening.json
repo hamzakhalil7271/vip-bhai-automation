@@ -1,0 +1,219 @@
+{
+ "id": "ep013",
+ "title": "VIP Bhai ka 5G phone... video kab chali? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Mera phone 5G hai, video ek second mein!",
+   "ur": "میرا فون فائیو جی ہے، ویڈیو ایک سیکنڈ میں!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Achha? Chalao zara, abhi!",
+   "ur": "اچھا؟ چلاؤ ذرا، ابھی!",
+   "line": 1,
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Dekho... bas aa rahi hai... aa rahi hai...",
+   "ur": "دیکھو... بس آ رہی ہے... آ رہی ہے...",
+   "line": 2,
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Yeh gola to do minute se ghoom raha hai!",
+   "ur": "یہ گولہ تو دو منٹ سے گھوم رہا ہے!",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "WiFi wale Uncle so gaye hain shayad.",
+   "ur": "وائی فائی والے انکل سو گئے ہیں شاید۔",
+   "line": 4,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Matlab tum padosi ka WiFi chura rahe ho!",
+   "ur": "مطلب تم پڑوسی کا وائی فائی چرا رہے ہو!",
+   "line": 5,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Chura nahi raha, share kar raha hun!",
+   "ur": "چرا نہیں رہا، شیئر کر رہا ہوں!",
+   "line": 6,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Uncle ko pata chala to 5G se 0G!",
+   "ur": "انکل کو پتا چلا تو فائیو جی سے زیرو جی!",
+   "line": 7,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Free WiFi wala VIP!",
+   "ur": "فری وائی فائی والا وی آئی پی!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "SUPER FAST?",
+ "question": "Aap bhi padosi ka WiFi use karte ho? Sach batao! 👇",
+ "tags": [
+  "WiFi",
+  "Mobile"
+ ]
+}

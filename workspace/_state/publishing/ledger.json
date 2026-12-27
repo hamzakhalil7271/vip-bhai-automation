@@ -1386,6 +1386,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "c9b13ce8e84f359d59ff215c670f90727ec39a65aee4b115388b3dc36e0d27ec|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-27",
+      "slot": "evening",
+      "sha256": "c9b13ce8e84f359d59ff215c670f90727ec39a65aee4b115388b3dc36e0d27ec",
+      "slug": "vip-bhai-ka-5g-phone-video-kab-chali",
+      "post_id": "jly4Crg4aLQ",
+      "url": "https://youtube.com/shorts/jly4Crg4aLQ",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-27T21:15:31+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "w8EXPKIpPtyUoPZGRz2HNqshaCY",
+        "id": "jly4Crg4aLQ",
+        "snippet": {
+          "publishedAt": "2026-12-27T16:15:28Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ka 5G phone... video kab chali? 😂",
+          "description": "VIP Bhai ka 5G phone... video kab chali? 😂\n\nAap bhi padosi ka WiFi use karte ho? Sach batao! 👇\n\nApne ghar walon ko dikhayein aur un ka reaction batayein 😄\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #WiFi #Mobile #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/jly4Crg4aLQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/jly4Crg4aLQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/jly4Crg4aLQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Mobile",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai",
+            "WiFi"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ka 5G phone... video kab chali? 😂",
+            "description": "VIP Bhai ka 5G phone... video kab chali? 😂\n\nAap bhi padosi ka WiFi use karte ho? Sach batao! 👇\n\nApne ghar walon ko dikhayein aur un ka reaction batayein 😄\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #WiFi #Mobile #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
