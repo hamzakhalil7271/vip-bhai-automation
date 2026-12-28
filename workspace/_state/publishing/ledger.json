@@ -1454,6 +1454,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "fd0e60cb29f873d246d655c98cdc38c9e5a4918e987196a95c4b22b7a336efda|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-28",
+      "slot": "morning",
+      "sha256": "fd0e60cb29f873d246d655c98cdc38c9e5a4918e987196a95c4b22b7a336efda",
+      "slug": "shaadi-mein-vip-bhai-vip-guest-tha-video-mein-kya-",
+      "post_id": "RET50TML1CU",
+      "url": "https://youtube.com/shorts/RET50TML1CU",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-28T17:26:25+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "jNh9NRpSaiW2o70rVHbFgFleJr0",
+        "id": "RET50TML1CU",
+        "snippet": {
+          "publishedAt": "2026-12-28T12:26:23Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "Shaadi mein VIP Bhai VIP guest tha... video mein kya dikha? 😂",
+          "description": "Shaadi mein VIP Bhai VIP guest tha... video mein kya dikha? 😂\n\nShaadi mein aap pehle khana dhoondte ho ya dulha? 👇\n\nAgli kahani kis baat par banayein? Comment karein!\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Shaadi #Khana #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RET50TML1CU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RET50TML1CU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RET50TML1CU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Khana",
+            "Pakistan",
+            "Shaadi",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "Shaadi mein VIP Bhai VIP guest tha... video mein kya dikha? 😂",
+            "description": "Shaadi mein VIP Bhai VIP guest tha... video mein kya dikha? 😂\n\nShaadi mein aap pehle khana dhoondte ho ya dulha? 👇\n\nAgli kahani kis baat par banayein? Comment karein!\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Shaadi #Khana #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
