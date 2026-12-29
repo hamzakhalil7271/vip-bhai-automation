@@ -1,0 +1,217 @@
+{
+ "id": "ep018",
+ "title": "VIP Bhai ki nayi bike... bilkul awaaz nahi karti? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Maine nayi bike li hai, bilkul awaaz nahi karti!",
+   "ur": "میں نے نئی بائیک لی ہے، بالکل آواز نہیں کرتی!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Wah! Start karo, ghumao mujhe!",
+   "ur": "واہ! سٹارٹ کرو، گھماؤ مجھے!",
+   "line": 1,
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Start karne ki zaroorat hi nahi, VIP tech!",
+   "ur": "سٹارٹ کرنے کی ضرورت ہی نہیں، وی آئی پی ٹیک!",
+   "line": 2,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Na petrol, na chaabi, na awaaz?",
+   "ur": "نہ پیٹرول، نہ چابی، نہ آواز؟",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Is mein to pedal lage hain! Yeh cycle hai!",
+   "ur": "اس میں تو پیڈل لگے ہیں! یہ سائیکل ہے!",
+   "line": 4,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Yeh... eco bike hai. Pairon se chalti hai.",
+   "ur": "یہ... ایکو بائیک ہے۔ پیروں سے چلتی ہے۔",
+   "line": 5,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aur ghanti bhi tum khud bajate ho!",
+   "ur": "اور گھنٹی بھی تم خود بجاتے ہو!",
+   "line": 6,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Tring tring! VIP aa raha hai!",
+   "ur": "ٹرنگ ٹرنگ! وی آئی پی آ رہا ہے!",
+   "line": 7,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Cycle wala VIP, petrol ki bachat!",
+   "ur": "سائیکل والا وی آئی پی، پیٹرول کی بچت!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "NAYI BIKE?",
+ "question": "Aap ki pehli \"bike\" kaun si thi? Comment karo! 👇",
+ "tags": [
+  "Bike",
+  "Mohalla"
+ ]
+}
