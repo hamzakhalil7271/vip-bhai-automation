@@ -1590,6 +1590,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "071c08a66b47587089c4a94bbc373f3176cc2fad83d1383ba950efc4719df3a0|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-29",
+      "slot": "morning",
+      "sha256": "071c08a66b47587089c4a94bbc373f3176cc2fad83d1383ba950efc4719df3a0",
+      "slug": "vip-bhai-ki-bade-star-ke-saath-selfie-ghaur-se-dek",
+      "post_id": "JgXYXnAiZDo",
+      "url": "https://youtube.com/shorts/JgXYXnAiZDo",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-29T17:22:34+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "jG-Q158664B2Bl5moJAPULNGZUE",
+        "id": "JgXYXnAiZDo",
+        "snippet": {
+          "publishedAt": "2026-12-29T12:22:32Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ki bade star ke saath selfie... ghaur se dekho 😂",
+          "description": "VIP Bhai ki bade star ke saath selfie... ghaur se dekho 😂\n\nAap ne kabhi kisi star ke saath selfie li hai? 👇\n\nApne ghar walon ko dikhayein aur un ka reaction batayein 😄\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Selfie #Star #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/JgXYXnAiZDo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/JgXYXnAiZDo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/JgXYXnAiZDo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Pakistan",
+            "Selfie",
+            "Shorts",
+            "Star",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ki bade star ke saath selfie... ghaur se dekho 😂",
+            "description": "VIP Bhai ki bade star ke saath selfie... ghaur se dekho 😂\n\nAap ne kabhi kisi star ke saath selfie li hai? 👇\n\nApne ghar walon ko dikhayein aur un ka reaction batayein 😄\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Selfie #Star #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }

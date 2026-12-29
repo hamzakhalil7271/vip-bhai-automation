@@ -1,0 +1,230 @@
+{
+ "id": "ep017",
+ "title": "VIP Bhai ki bade star ke saath selfie... ghaur se dekho 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Kal mall mein bade star ke saath selfie li!",
+   "ur": "کل مال میں بڑے سٹار کے ساتھ سیلفی لی!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Haaye! Dikhao dikhao, jaldi!",
+   "ur": "ہائے! دکھاؤ دکھاؤ، جلدی!",
+   "line": 1,
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Dekho, mere kandhe pe haath bhi rakha!",
+   "ur": "دیکھو، میرے کندھے پہ ہاتھ بھی رکھا!",
+   "line": 2,
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    },
+    {
+     "do": "give",
+     "item": "phone",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Yeh star bilkul hil kyun nahi raha?",
+   "ur": "یہ سٹار بالکل ہل کیوں نہیں رہا؟",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Yeh to mom ka putla hai, mall wala!",
+   "ur": "یہ تو موم کا پتلا ہے، مال والا!",
+   "line": 4,
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "chime",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Bohat shareef star tha, chup chaap tha.",
+   "ur": "بہت شریف سٹار تھا، چپ چاپ تھا۔",
+   "line": 5,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aur kandhe pe haath tum ne khud rakhwaya!",
+   "ur": "اور کندھے پہ ہاتھ تم نے خود رکھوایا!",
+   "line": 6,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "Star bhi VIP ko pehchanta hai!",
+   "ur": "سٹار بھی وی آئی پی کو پہچانتا ہے!",
+   "line": 7,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Putle ka sabse bara fan: VIP!",
+   "ur": "پتلے کا سب سے بڑا فین: وی آئی پی!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "STAR KE SAATH?",
+ "question": "Aap ne kabhi kisi star ke saath selfie li hai? 👇",
+ "tags": [
+  "Selfie",
+  "Star"
+ ]
+}
