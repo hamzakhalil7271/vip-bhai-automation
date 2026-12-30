@@ -1,0 +1,225 @@
+{
+ "id": "ep019",
+ "title": "Ammi ko pata hi nahi VIP Bhai raat bhar... peeche kaun? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Ammi ko pata hi nahi, main raat bhar game khelta hun!",
+   "ur": "امی کو پتا ہی نہیں، میں رات بھر گیم کھیلتا ہوں!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    }
+   ],
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Pakka? Ammi ko sab pata hota hai.",
+   "ur": "پکا؟ امی کو سب پتا ہوتا ہے۔",
+   "line": 1,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "VIP ninja hun! Kambal ke andar, awaaz zero!",
+   "ur": "وی آئی پی نِنجا ہوں! کمبل کے اندر، آواز زیرو!",
+   "line": 2,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Aur phone ki roshni? Kambal chamakta hoga.",
+   "ur": "اور فون کی روشنی؟ کمبل چمکتا ہوگا۔",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Brightness bhi zero! VIP planning!",
+   "ur": "برائٹنس بھی زیرو! وی آئی پی پلاننگ!",
+   "line": 4,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "VIP... zara peeche dekho!",
+   "ur": "وی آئی پی... ذرا پیچھے دیکھو!",
+   "line": 5,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Ammi! Main padh raha tha... game mein!",
+   "ur": "امی! میں پڑھ رہا تھا... گیم میں!",
+   "line": 6,
+   "pose": "hands_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "tremble"
+   ],
+   "listener": {
+    "pose": "cheeks",
+    "eyes": "wide",
+    "expr": "open"
+   },
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "cam": "wide",
+   "listener": {},
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Ninja VIP, Ammi ne ek chappal mein pakda!",
+   "ur": "نِنجا وی آئی پی، امی نے ایک چپل میں پکڑا!",
+   "line": 7,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "AMMI KO PATA?",
+ "question": "Aap bhi raat ko chhup ke phone chalate ho? 👇",
+ "tags": [
+  "Ammi",
+  "Gaming"
+ ]
+}
