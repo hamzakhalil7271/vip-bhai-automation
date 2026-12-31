@@ -1,0 +1,245 @@
+{
+ "id": "ep021",
+ "title": "Mehmaan aaye to VIP Bhai ne biscuit bachaye... dabba khola to? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Mehmaan aaye, par main ne saare biscuit bacha liye!",
+   "ur": "مہمان آئے، پر میں نے سارے بسکٹ بچا لیے!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Shabash! Kahan rakhe hain?",
+   "ur": "شاباش! کہاں رکھے ہیں؟",
+   "line": 1,
+   "pose": "cheeks",
+   "eyes": "happy",
+   "expr": "smile",
+   "cam": "speaker",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "idle",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Is dabbe mein, VIP locker!",
+   "ur": "اس ڈبے میں، وی آئی پی لاکر!",
+   "line": 2,
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "box"
+    },
+    {
+     "do": "give",
+     "item": "box",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Itna halka kyun hai yeh dabba?",
+   "ur": "اتنا ہلکا کیوں ہے یہ ڈبہ؟",
+   "line": 3,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Is mein to sirf khaali cover hai!",
+   "ur": "اس میں تو صرف خالی کور ہے!",
+   "line": 4,
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ],
+    "glasses": "up"
+   },
+   "events": [
+    {
+     "do": "reveal",
+     "from": "girl",
+     "to": "girl",
+     "item": "cover",
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    "chime",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Bachaye the na... mehmaanon se.",
+   "ur": "بچائے تھے نا... مہمانوں سے۔",
+   "line": 5,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aur khud saare kha gaye!",
+   "ur": "اور خود سارے کھا گئے!",
+   "line": 6,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "events": [
+    {
+     "do": "drop",
+     "who": "girl"
+    }
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Sabse safe jagah... VIP ka pet!",
+   "ur": "سب سے سیف جگہ... وی آئی پی کا پیٹ!",
+   "line": 7,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Biscuit locker ki chaabi: VIP ka pet!",
+   "ur": "بسکٹ لاکر کی چابی: وی آئی پی کا پیٹ!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "BISCUIT BACHAYE?",
+ "question": "Mehmaanon wale biscuit kaun khata hai aap ke ghar? 👇",
+ "tags": [
+  "Mehmaan",
+  "Biscuit"
+ ]
+}
