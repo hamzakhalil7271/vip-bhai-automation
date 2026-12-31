@@ -1930,6 +1930,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "1509330378d1d95c70d26130593d8af92516021bd38ba35e181724f8c718726a|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2026-12-31",
+      "slot": "evening",
+      "sha256": "1509330378d1d95c70d26130593d8af92516021bd38ba35e181724f8c718726a",
+      "slug": "vip-bhai-ne-udhaar-lauta-diya-note-pe-kya-likha-th",
+      "post_id": "VjgkVJXALIc",
+      "url": "https://youtube.com/shorts/VjgkVJXALIc",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2026-12-31T21:31:35+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "n2RhNxu4PFpM9kdEqO2-kMQUDyA",
+        "id": "VjgkVJXALIc",
+        "snippet": {
+          "publishedAt": "2026-12-31T16:31:32Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai ne udhaar lauta diya... note pe kya likha tha? 😂",
+          "description": "VIP Bhai ne udhaar lauta diya... note pe kya likha tha? 😂\n\nAap ka udhaar kis dost ne abhi tak nahi lautaya? Tag! 👇\n\nVIP Bhai ko aik mashwara dein 👇\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Udhaar #Paise #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/VjgkVJXALIc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/VjgkVJXALIc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/VjgkVJXALIc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Paise",
+            "Pakistan",
+            "Shorts",
+            "Udhaar",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai ne udhaar lauta diya... note pe kya likha tha? 😂",
+            "description": "VIP Bhai ne udhaar lauta diya... note pe kya likha tha? 😂\n\nAap ka udhaar kis dost ne abhi tak nahi lautaya? Tag! 👇\n\nVIP Bhai ko aik mashwara dein 👇\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Udhaar #Paise #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
