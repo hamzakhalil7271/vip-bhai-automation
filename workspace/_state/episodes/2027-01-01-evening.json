@@ -1,0 +1,224 @@
+{
+ "id": "ep025",
+ "title": "VIP Bhai ne poora kamra saaf kiya... bed ke neeche? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Paanch minute mein poora kamra chamka diya!",
+   "ur": "پانچ منٹ میں پورا کمرہ چمکا دیا!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Paanch minute? Yeh kamra to kabaadkhana tha!",
+   "ur": "پانچ منٹ؟ یہ کمرہ تو کباڑخانہ تھا!",
+   "line": 1,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "VIP speed! Ammi bhi hairaan hain.",
+   "ur": "وی آئی پی سپیڈ! امی بھی حیران ہیں۔",
+   "line": 2,
+   "pose": "glasses",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "think",
+    "eyes": "sus",
+    "expr": "frown"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Phir bed ke neeche se awaaz kyun aa rahi hai?",
+   "ur": "پھر بیڈ کے نیچے سے آواز کیوں آ رہی ہے؟",
+   "line": 3,
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Saare kapde, joote, plate sab bed ke neeche!",
+   "ur": "سارے کپڑے، جوتے، پلیٹ سب بیڈ کے نیچے!",
+   "line": 4,
+   "pose": "point",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "hands_up",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "scratch",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh... unka apna kamra hai, alag.",
+   "ur": "وہ... ان کا اپنا کمرہ ہے، الگ۔",
+   "line": 5,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aur yeh pichle hafte wala burger bhi!",
+   "ur": "اور یہ پچھلے ہفتے والا برگر بھی!",
+   "line": 6,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "girl",
+     "item": "burger"
+    }
+   ]
+  },
+  {
+   "gag": "chappal",
+   "dur": 1.9,
+   "text": "AMMI KI CHAPPAL!",
+   "who": "girl",
+   "pose": "cheeks",
+   "eyes": "shockhands",
+   "expr": "open",
+   "cam": "wide",
+   "listener": {},
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "thud",
+     0.65
+    ],
+    [
+     "boing",
+     0.75
+    ]
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Safai VIP: kamra saaf, bed ke neeche bazaar!",
+   "ur": "صفائی وی آئی پی: کمرہ صاف، بیڈ کے نیچے بازار!",
+   "line": 7,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "SAAF KAMRA?",
+ "question": "Aap bhi safai mein sab bed ke neeche daalte ho? 👇",
+ "tags": [
+  "Safai",
+  "Ammi"
+ ]
+}
