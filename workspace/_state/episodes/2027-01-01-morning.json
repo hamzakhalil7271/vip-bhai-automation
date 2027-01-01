@@ -1,0 +1,225 @@
+{
+ "id": "ep023",
+ "title": "VIP Bhai ne khud phone repair kiya... ab kaisa chalta hai? 😂",
+ "beats": [
+  {
+   "walk_in": "vip",
+   "dur": 1.6,
+   "cam": "wide"
+  },
+  {
+   "who": "vip",
+   "say": "Maine khud phone khol ke repair kar diya!",
+   "ur": "میں نے خود فون کھول کے ریپیئر کر دیا!",
+   "line": 0,
+   "pose": "hands_hips",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "speaker",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [
+    "jump"
+   ],
+   "listener": {
+    "pose": "cross",
+    "eyes": "sus",
+    "expr": "frown"
+   },
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Shop wale ne bola tha teen hazar lagenge!",
+   "ur": "شاپ والے نے بولا تھا تین ہزار لگیں گے!",
+   "line": 1,
+   "pose": "point",
+   "eyes": "sus",
+   "expr": "open",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "glasses",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   }
+  },
+  {
+   "who": "vip",
+   "say": "VIP engineer ne muft mein kar diya, lo!",
+   "ur": "وی آئی پی انجینئر نے مفت میں کر دیا، لو!",
+   "line": 2,
+   "pose": "offer",
+   "eyes": "normal",
+   "expr": "smug",
+   "cam": "wide",
+   "glasses": "on",
+   "voice": "cool",
+   "fx": [],
+   "listener": {
+    "pose": "offer",
+    "eyes": "wide",
+    "expr": "smile"
+   },
+   "events": [
+    {
+     "do": "appear",
+     "who": "vip",
+     "item": "phone"
+    },
+    {
+     "do": "give",
+     "item": "phone",
+     "from": "vip",
+     "to": "girl",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Is ki screen to ulti lagi hai!",
+   "ur": "اس کی سکرین تو الٹی لگی ہے!",
+   "line": 3,
+   "pose": "hold_up",
+   "eyes": "wide",
+   "expr": "shout",
+   "cam": "punch",
+   "voice": "shout",
+   "fx": [
+    "shake"
+   ],
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat"
+    ],
+    "glasses": "up"
+   },
+   "sfx": [
+    "chime",
+    "boing"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Naya feature hai! Ab selfie peeche se aati hai.",
+   "ur": "نیا فیچر ہے! اب سیلفی پیچھے سے آتی ہے۔",
+   "line": 4,
+   "pose": "scratch",
+   "eyes": "wide",
+   "expr": "nervous",
+   "cam": "speaker",
+   "glasses": "up",
+   "voice": "panic",
+   "fx": [
+    "sweat"
+   ],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "frown"
+   },
+   "sfx": [
+    "trombone"
+   ]
+  },
+  {
+   "who": "girl",
+   "say": "Aur yeh do screw bach kaise gaye?",
+   "ur": "اور یہ دو سکرو بچ کیسے گئے؟",
+   "line": 5,
+   "pose": "think",
+   "eyes": "sus",
+   "expr": "frown",
+   "cam": "speaker",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "normal",
+    "expr": "smug",
+    "glasses": "on"
+   },
+   "sfx": [
+    "dundun"
+   ]
+  },
+  {
+   "who": "vip",
+   "say": "Woh extra hain... agle repair ke liye!",
+   "ur": "وہ ایکسٹرا ہیں... اگلے ریپیئر کے لیے!",
+   "line": 6,
+   "pose": "shrug",
+   "eyes": "normal",
+   "expr": "grin",
+   "cam": "speaker",
+   "glasses": "on",
+   "fx": [],
+   "listener": {
+    "pose": "hands_hips",
+    "eyes": "angry",
+    "expr": "smile",
+    "fx": [
+     "anger"
+    ]
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Ab teen hazar ka naya phone lena padega!",
+   "ur": "اب تین ہزار کا نیا فون لینا پڑے گا!",
+   "line": 7,
+   "pose": "hands_hips",
+   "eyes": "angry",
+   "expr": "shout",
+   "cam": "wide",
+   "voice": "shout",
+   "fx": [
+    "anger"
+   ],
+   "dx": -110,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "fx": [
+     "sweat",
+     "tremble"
+    ],
+    "glasses": "up"
+   }
+  },
+  {
+   "who": "girl",
+   "say": "Muft ka engineer, mehnga pada!",
+   "ur": "مفت کا انجینئر، مہنگا پڑا!",
+   "line": 8,
+   "pose": "belly",
+   "eyes": "happy",
+   "expr": "laugh",
+   "cam": "wide",
+   "voice": "laugh",
+   "fx": [
+    "laugh"
+   ],
+   "pad": 0.6,
+   "listener": {
+    "pose": "scratch",
+    "eyes": "wide",
+    "expr": "nervous",
+    "glasses": "up"
+   }
+  }
+ ],
+ "hook": "KHUD REPAIR?",
+ "question": "Aap ke ghar ka \"engineer\" kaun hai? Tag karo! 👇",
+ "tags": [
+  "Mobile",
+  "Repair"
+ ]
+}
