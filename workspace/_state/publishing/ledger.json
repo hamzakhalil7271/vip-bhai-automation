@@ -2134,6 +2134,74 @@
           "selfDeclaredMadeForKids": false
         }
       }
+    },
+    "7c1cc5faa40e3f8284d49c7e1c30277e944d817288687bb2f5004b35f0577994|youtube": {
+      "status": "published",
+      "platform": "youtube",
+      "date": "2027-01-02",
+      "slot": "morning",
+      "sha256": "7c1cc5faa40e3f8284d49c7e1c30277e944d817288687bb2f5004b35f0577994",
+      "slug": "vip-bhai-bhooton-se-nahi-darta-phir-bijli-gayi",
+      "post_id": "k6qbPufGR_w",
+      "url": "https://youtube.com/shorts/k6qbPufGR_w",
+      "state": "upload=uploaded processing=processing",
+      "detail": "",
+      "attempts": 1,
+      "updated": "2027-01-02T17:06:19+05:00",
+      "raw": {
+        "kind": "youtube#video",
+        "etag": "aNMUSxlpWaxegFdF-UCL5X0YEsw",
+        "id": "k6qbPufGR_w",
+        "snippet": {
+          "publishedAt": "2027-01-02T12:06:17Z",
+          "channelId": "UCc2UsBNlNAcFsU0CkFYg2Nw",
+          "title": "VIP Bhai bhooton se nahi darta... phir bijli gayi 😂",
+          "description": "VIP Bhai bhooton se nahi darta... phir bijli gayi 😂\n\nBijli jaane pe aap ki bhi cheekh nikalti hai? 👇\n\nVIP Bhai ko aik mashwara dein 👇\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Bhoot #Bijli #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/k6qbPufGR_w/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/k6qbPufGR_w/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/k6qbPufGR_w/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "VIP Bhai",
+          "tags": [
+            "Bhoot",
+            "Bijli",
+            "Comedy",
+            "Funny",
+            "FunnyUrdu",
+            "Pakistan",
+            "Shorts",
+            "Urdu",
+            "VIPBhai"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "localized": {
+            "title": "VIP Bhai bhooton se nahi darta... phir bijli gayi 😂",
+            "description": "VIP Bhai bhooton se nahi darta... phir bijli gayi 😂\n\nBijli jaane pe aap ki bhi cheekh nikalti hai? 👇\n\nVIP Bhai ko aik mashwara dein 👇\n\nVIP Bhai — roz nayi funny kahani. Shaam 5 baje aur raat 9 baje. Follow zaroor karein!\n\n#VIPBhai #Comedy #FunnyUrdu #Funny #Urdu #Pakistan #Bhoot #Bijli #Shorts"
+          }
+        },
+        "status": {
+          "uploadStatus": "uploaded",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false
+        }
+      }
     }
   }
 }
